@@ -1,0 +1,1358 @@
+{
+ "145": {
+  "at": "2026-12-01T09:38:32.965Z",
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分（分母 12）：[3(3x＋2)－4(x－1)]/12＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(9x + 6 − 4x + 4)</span><span class=\"fd\">12</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(5x + 10)</span><span class=\"fd\">12</span></span></span>。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "5x＋5"
+    },
+    {
+     "k": "②",
+     "t": "5x＋10"
+    },
+    {
+     "k": "③",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x + 5</span><span class=\"fd\">12</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x + 10</span><span class=\"fd\">12</span></span></span>"
+    }
+   ],
+   "point": "分式的化簡",
+   "stem": [
+    {
+     "type": "p",
+     "v": "將 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 2</span><span class=\"fd\">4</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x − 1</span><span class=\"fd\">3</span></span></span> 化簡後，"
+    },
+    {
+     "type": "p",
+     "v": "可得到下列哪一個式子？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "通分取最小公倍數 12"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3(3x＋2)−4(x−1)"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "−4×(−1)＝＋4，減號後要變號"
+    }
+   ]
+  }
+ },
+ "146": {
+  "at": "2026-12-01T09:38:25.337Z",
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "原題是算式而非等式，不能兩邊同乘 4，步驟一即開始錯誤（正確結果為 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">9x</span><span class=\"fd\">4</span></span></span>）。選 ①。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "步驟一：將式子同乘以 4，得 3x＋2－2(1－3x)"
+    },
+    {
+     "k": "②",
+     "t": "步驟二：去括號得 3x＋2－2＋6x"
+    },
+    {
+     "k": "③",
+     "t": "步驟三：化簡得 9x"
+    },
+    {
+     "k": "④",
+     "t": "過程皆正確。"
+    }
+   ],
+   "point": "分數式化簡的步驟檢查",
+   "stem": [
+    {
+     "type": "p",
+     "v": "下列化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 2</span><span class=\"fd\">4</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1 − 3x</span><span class=\"fd\">2</span></span></span> 的過程，"
+    },
+    {
+     "type": "p",
+     "v": "從哪一個步驟開始出現錯誤？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "式子不能「同乘」，方程式才能"
+    },
+    {
+     "tag": "記憶法",
+     "v": "化簡式子要保留分母"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "把化簡當成解方程式，就從步驟一錯"
+    }
+   ]
+  }
+ },
+ "147": {
+  "at": "2026-12-01T09:38:17.258Z",
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分：[2(x－1)－3(3x＋1)＋6]/6＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(2x − 2 − 9x − 3 + 6)</span><span class=\"fd\">6</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(−7x + 1)</span><span class=\"fd\">6</span></span></span>。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "−7x＋1"
+    },
+    {
+     "k": "②",
+     "t": "−7x－4"
+    },
+    {
+     "k": "③",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−7x + 7</span><span class=\"fd\">6</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−7x + 1</span><span class=\"fd\">6</span></span></span>"
+    }
+   ],
+   "point": "分數式的化簡",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x − 1</span><span class=\"fd\">3</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 1</span><span class=\"fd\">2</span></span></span>＋1，"
+    },
+    {
+     "type": "p",
+     "v": "可得下列哪一個結果？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "通分：分母 6，分子乘上倍數"
+    },
+    {
+     "tag": "記憶法",
+     "v": "2(x−1)−3(3x＋1)＋6"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "常數 1 化成 6/6，分子加 6"
+    }
+   ]
+  }
+ },
+ "152": {
+  "at": "2026-12-01T09:38:08.505Z",
+  "fields": {
+   "answer": "③",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分（分母 6）：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">2(x − 1) − 3(3x + 1) + 12</span><span class=\"fd\">6</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">2x − 2 − 9x − 3 + 12</span><span class=\"fd\">6</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">−7x + 7</span><span class=\"fd\">6</span></span></span>，選 ③。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "−7x+7"
+    },
+    {
+     "k": "②",
+     "t": "−7x+13"
+    },
+    {
+     "k": "③",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−7x + 7</span><span class=\"fd\">6</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−7x + 1</span><span class=\"fd\">6</span></span></span>"
+    }
+   ],
+   "point": "分式的化簡",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x − 1</span><span class=\"fd\">3</span></span></span> − <span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 1</span><span class=\"fd\">2</span></span></span> + 2，"
+    },
+    {
+     "type": "p",
+     "v": "可得下列哪一個結果？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "常數 2 也要通分成 12/6"
+    },
+    {
+     "tag": "記憶法",
+     "v": "2(x−1)−3(3x＋1)＋12"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "把 2 寫成 2/6 是常見錯誤"
+    }
+   ]
+  }
+ },
+ "153": {
+  "at": "2026-12-01T09:38:02.699Z",
+  "fields": {
+   "answer": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">13x + 14</span><span class=\"fd\">12</span></span></span>",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分（分母 12）：3(3x+2)−4(−x+1)+12 = 13x+14，故為 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">13x + 14</span><span class=\"fd\">12</span></span></span>。"
+    }
+   ],
+   "point": "分式的加減",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡下列式子："
+    },
+    {
+     "type": "p",
+     "v": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 2</span><span class=\"fd\">4</span></span></span> − <span class=\"m\"><span class=\"frac\"><span class=\"fn\">−x + 1</span><span class=\"fd\">3</span></span></span> + 1 = <span class=\"blank\"></span>"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "常數 1 通分成 12/12"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3(3x＋2)−4(−x＋1)＋12"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "−4×(−x)＝＋4x"
+    }
+   ]
+  }
+ },
+ "154": {
+  "at": "2026-12-01T09:37:55.212Z",
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分（分母 12）：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">9x + 3 − 20x + 12 + 12</span><span class=\"fd\">12</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">−11x + 27</span><span class=\"fd\">12</span></span></span> = −<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span></span>x+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">9</span><span class=\"fd\">4</span></span></span>，選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "−11x+27"
+    },
+    {
+     "k": "②",
+     "t": "−11x+15"
+    },
+    {
+     "k": "③",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−11x + 15</span><span class=\"fd\">12</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "−<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11</span><span class=\"fd\">12</span></span></span>x+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">9</span><span class=\"fd\">4</span></span></span>"
+    }
+   ],
+   "point": "分式化簡",
+   "stem": [
+    {
+     "type": "p",
+     "v": "將 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 1</span><span class=\"fd\">4</span></span></span> − <span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x − 3</span><span class=\"fd\">3</span></span></span> + 1 化簡後，"
+    },
+    {
+     "type": "p",
+     "v": "可得到下列哪一個式子？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "通分後分子 −11x＋27"
+    },
+    {
+     "tag": "記憶法",
+     "v": "可再拆成 −11/12 x＋27/12＝9/4"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "1 要化成 12/12，不是 1/12"
+    }
+   ]
+  }
+ },
+ "155": {
+  "at": "2026-12-01T09:37:46.629Z",
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "通分得 [2(x－4)－3(−3x＋1)＋6]/6＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(2x − 8 + 9x − 3 + 6)</span><span class=\"fd\">6</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">(11x − 5)</span><span class=\"fd\">6</span></span></span>。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "11x－5"
+    },
+    {
+     "k": "②",
+     "t": "11x－10"
+    },
+    {
+     "k": "③",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11x + 1</span><span class=\"fd\">6</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11x − 5</span><span class=\"fd\">6</span></span></span>"
+    }
+   ],
+   "point": "分數式的化簡",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x − 4</span><span class=\"fd\">3</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−3x + 1</span><span class=\"fd\">2</span></span></span>＋1，"
+    },
+    {
+     "type": "p",
+     "v": "可得下列哪一個結果？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分母 6，常數 1 寫成 6/6"
+    },
+    {
+     "tag": "記憶法",
+     "v": "2(x−4)−3(−3x＋1)＋6"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "−3×(−3x)＝＋9x"
+    }
+   ]
+  }
+ },
+ "156": {
+  "at": "2026-12-01T09:37:39.145Z",
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "逐步檢查：步驟一把「式子」同乘以 4，但化簡只能改寫式子、不能乘以 4 改變其值，應保留分母 4，寫成 (3x＋5－2(－4x＋3))／4。因此從步驟一開始出錯，選 ①。"
+    },
+    {
+     "type": "p",
+     "v": "步驟二、三的去括號與合併計算本身無誤，但建立在錯誤的步驟一之上。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "步驟一"
+    },
+    {
+     "k": "②",
+     "t": "步驟二"
+    },
+    {
+     "k": "③",
+     "t": "步驟三"
+    },
+    {
+     "k": "④",
+     "t": "過程無誤"
+    }
+   ],
+   "point": "化簡過程的判斷",
+   "stem": [
+    {
+     "type": "p",
+     "v": "以下是風間化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 5</span><span class=\"fd\">4</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">−4x + 3</span><span class=\"fd\">2</span></span></span> 的過程："
+    },
+    {
+     "type": "p",
+     "v": "步驟一：將式子同乘以 4，得 3x＋5－2(－4x＋3)"
+    },
+    {
+     "type": "p",
+     "v": "步驟二：去括號得 3x＋5＋8x－6"
+    },
+    {
+     "type": "p",
+     "v": "步驟三：化簡得 11x－1"
+    },
+    {
+     "type": "p",
+     "v": "關於風間的化簡過程，"
+    },
+    {
+     "type": "p",
+     "v": "從哪一步驟開始出現錯誤？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "式子化簡不能乘掉分母"
+    },
+    {
+     "tag": "記憶法",
+     "v": "保留分母 4：(3x＋5−2(−4x＋3))/4"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "把式子當方程式同乘 4 是第一步就錯"
+    }
+   ]
+  }
+ },
+ "158": {
+  "at": "2026-12-01T09:37:16.365Z",
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "步驟一：同乘 4 得 3x＋2－2(1－3x)，正確。步驟二：去括號 3x＋2－2＋6x，正確。步驟三：3x＋6x＝9x，2－2＝0，化簡得 9x，正確。過程皆正確。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "步驟一"
+    },
+    {
+     "k": "②",
+     "t": "步驟二"
+    },
+    {
+     "k": "③",
+     "t": "步驟三"
+    },
+    {
+     "k": "④",
+     "t": "過程皆正確"
+    }
+   ],
+   "point": "化簡過程的判斷",
+   "stem": [
+    {
+     "type": "p",
+     "v": "下列化簡<span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 2</span><span class=\"fd\">4</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1 − 3x</span><span class=\"fd\">2</span></span></span>的過程，"
+    },
+    {
+     "type": "p",
+     "v": "從哪一個步驟開始出現錯誤？"
+    },
+    {
+     "type": "p",
+     "v": "步驟一：將式子同乘以 4，得 3x＋2－2(1－3x)"
+    },
+    {
+     "type": "p",
+     "v": "步驟二：去括號得 3x＋2－2＋6x"
+    },
+    {
+     "type": "p",
+     "v": "步驟三：化簡得 9x"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "每一行都驗算，再判斷對錯"
+    },
+    {
+     "tag": "記憶法",
+     "v": "同乘 4 後：3x＋2−2(1−3x)＝3x＋6x＝9x，計算無誤"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "嚴格說化簡式子不能同乘 4（見第 146 題），本題依答案卷選 ④"
+    }
+   ]
+  }
+ },
+ "160": {
+  "at": "2026-12-01T09:38:47.367Z",
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "步驟一：分子應為 3x＋1－(5x－2) = 3x＋1－5x＋2 = －2x＋3，裕凱寫成 3x＋1－5x－2，錯誤從步驟一開始。選 ①。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "步驟一出錯"
+    },
+    {
+     "k": "②",
+     "t": "步驟二出錯"
+    },
+    {
+     "k": "③",
+     "t": "步驟三出錯"
+    },
+    {
+     "k": "④",
+     "t": "完全正確"
+    }
+   ],
+   "point": "分數的加減化簡步驟",
+   "stem": [
+    {
+     "type": "p",
+     "v": "裕凱在做<span class=\"m\"><span class=\"frac\"><span class=\"fn\">3x + 1</span><span class=\"fd\">4</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x − 2</span><span class=\"fd\">4</span></span></span>的步驟如附圖，"
+    },
+    {
+     "type": "p",
+     "v": "請問裕凱的作法正確嗎？"
+    },
+    {
+     "type": "p",
+     "v": "如果有錯誤，他從哪一步驟開始出錯？"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "ar": 0.96,
+       "src": "u31-image10.png",
+       "w": 287
+      }
+     }
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分子相減，後面整個要加括號"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3x＋1−(5x−2)＝−2x＋3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "−(5x−2) 裡的 −2 要變 ＋2"
+    }
+   ]
+  }
+ },
+ "162": {
+  "at": "2026-12-01T09:38:56.278Z",
+  "fields": {
+   "answer": "②",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "x 的係數為 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>。選 ②。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>"
+    },
+    {
+     "k": "②",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>"
+    },
+    {
+     "k": "③",
+     "t": "−<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>"
+    },
+    {
+     "k": "④",
+     "t": "−<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>"
+    }
+   ],
+   "point": "一次項係數",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x − 3</span><span class=\"fd\">6</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">2x + 1</span><span class=\"fd\">3</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span></span>x 後，"
+    },
+    {
+     "type": "p",
+     "v": "可得 x 的一次項係數為何？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "只要找 x 係數，就只算 x 的部分"
+    },
+    {
+     "tag": "記憶法",
+     "v": "1/6 − 2/3 ＋ 2/3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "第二項 (2x＋1)/3 的 x 係數是 2/3"
+    }
+   ]
+  }
+ },
+ "166": {
+  "at": "2026-12-01T09:39:06.363Z",
+  "fields": {
+   "answer": "−2x",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "2x−3−4x+3 = −2x。"
+    }
+   ],
+   "point": "分配律與同類項",
+   "stem": [
+    {
+     "type": "p",
+     "v": "化簡下列式子："
+    },
+    {
+     "type": "p",
+     "v": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>(8x − 12) − <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">5</span></span></span>(20x − 15) = <span class=\"blank\"></span>"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分數乘括號，先約分再展開"
+    },
+    {
+     "tag": "記憶法",
+     "v": "(1/4)×8x＝2x，−(1/5)×(−15)＝＋3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "常數 −3 和 ＋3 抵消"
+    }
+   ]
+  }
+ },
+ "514": {
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設不及格 b 人，及格 b＋10 人：70(b＋10)＋52b＝64(2b＋10)，得 b＝10，全班 30 人。選 ①。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "30 人"
+    },
+    {
+     "k": "②",
+     "t": "36 人"
+    },
+    {
+     "k": "③",
+     "t": "42 人"
+    },
+    {
+     "k": "④",
+     "t": "48 人"
+    }
+   ],
+   "point": "平均與人數",
+   "stem": [
+    {
+     "type": "p",
+     "v": "某次數學小考，全班平均成績為 64 分，"
+    },
+    {
+     "type": "p",
+     "v": "及格同學的平均成績為 70 分，"
+    },
+    {
+     "type": "p",
+     "v": "不及格同學的平均成績為 52 分，"
+    },
+    {
+     "type": "p",
+     "v": "且及格人數比不及格人數多 10 人，則全班共有多少人？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "總分＝平均×人數"
+    },
+    {
+     "tag": "記憶法",
+     "v": "70(b＋10)＋52b＝64(2b＋10)"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "全班人數是 2b＋10"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:02:47.016Z"
+ },
+ "515": {
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "合併 15 人，B 方案免費 3 人（小孩 300 元）。設中中有 a 位大人：原價 T＝500(5＋a)＋300(10－a)＝5500＋200a；900－0.1T＝270，得 T＝6300，a＝4，大人共 9 人。選 ①。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "9 人"
+    },
+    {
+     "k": "②",
+     "t": "7 人"
+    },
+    {
+     "k": "③",
+     "t": "6 人"
+    },
+    {
+     "k": "④",
+     "t": "4 人"
+    }
+   ],
+   "point": "方案比較與人數",
+   "stem": [
+    {
+     "type": "p",
+     "v": "哥吉拉吃到飽餐廳新開幕，為增加來客人數，"
+    },
+    {
+     "type": "p",
+     "v": "特別推出消費方案如右。"
+    },
+    {
+     "type": "p",
+     "v": "已知平平家有 3 位小孩、5 位大人；"
+    },
+    {
+     "type": "p",
+     "v": "中中家有 7 位，兩家人相約到此餐廳用餐，"
+    },
+    {
+     "type": "p",
+     "v": "兩家人合併結帳，發現方案 A 比方案 B 貴 270 元，"
+    },
+    {
+     "type": "p",
+     "v": "問共有幾個大人？"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "ar": 0.75,
+       "src": "u33-image19.png",
+       "w": 226
+      }
+     }
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "兩方案的差＝270 元"
+    },
+    {
+     "tag": "記憶法",
+     "v": "先列出兩方案的總價"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "合併結帳要算 15 人"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:02:59.049Z"
+ },
+ "517": {
+  "fields": {
+   "answer": "(1) 2000×30＋600×(x－30)；(2) (2000＋600)×30×0.8＋600×(x－30)×0.8；(3) 50 筒",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "甲：60000＋600(x－30)；乙：0.8(60000＋600x)。相等得 x＝50。"
+    }
+   ],
+   "point": "兩家店的付款方案比較",
+   "stem": [
+    {
+     "type": "p",
+     "v": "學校打算購買一些羽球拍和羽球作為校慶運動會的獎品，"
+    },
+    {
+     "type": "p",
+     "v": "現有甲、乙兩家店出售同樣品牌的羽球拍和羽球，他們的定價都相同；"
+    },
+    {
+     "type": "p",
+     "v": "一副球拍定價為 2000 元，一筒羽球定價為 600 元。"
+    },
+    {
+     "type": "p",
+     "v": "但兩家店優惠方案不同："
+    },
+    {
+     "type": "p",
+     "v": "甲店每買一副球拍贈一筒球，單買羽球，每筒原價；"
+    },
+    {
+     "type": "p",
+     "v": "乙店全部按定價的八折出售，"
+    },
+    {
+     "type": "p",
+     "v": "已知學校需球拍 30 副，羽球買 x 筒（x 大於 30 筒），則："
+    },
+    {
+     "type": "p",
+     "v": "(1) 如果全部球拍和球筒只能在甲店購買，試依題意列一元一次式（不必化簡）。"
+    },
+    {
+     "type": "p",
+     "v": "(2) 如果全部球拍和球筒只能在乙店購買，試依題意列一元一次式（不必化簡）。"
+    },
+    {
+     "type": "p",
+     "v": "(3) 承上，購買羽球多少筒時，兩家付款一樣多？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "先列出兩家店的總價"
+    },
+    {
+     "tag": "記憶法",
+     "v": "甲：贈 30 筒，多的才付錢"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "乙全部打八折，球拍也要打"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:03:25.795Z"
+ },
+ "520": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "有研究報告指出，1880 年至 2020 年全球平均氣溫上升趨勢約為每十年上升 0.08℃。"
+    },
+    {
+     "type": "p",
+     "v": "已知 2020 年全球平均氣溫為 14.88℃，"
+    },
+    {
+     "type": "p",
+     "v": "假設未來的全球平均氣溫上升趨勢與上述趨勢相同，"
+    },
+    {
+     "type": "p",
+     "v": "且每年上升的度數相同，"
+    },
+    {
+     "type": "p",
+     "v": "則預估 2020 年之後第 x 年的全球平均氣溫為多少℃？"
+    },
+    {
+     "type": "p",
+     "v": "(以 x 表示)"
+    }
+   ],
+   "answer": "②",
+   "diff": "中",
+   "point": "代數式列式（每年上升）",
+   "exp": [
+    {
+     "type": "p",
+     "v": "每十年上升 0.08℃，每年上升 0.08÷10 = 0.008℃。2020 年後第 x 年為 14.88+0.008x，選 ②。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "每十年 0.08 → 每年 0.008"
+    },
+    {
+     "tag": "記憶法",
+     "v": "第 x 年上升 0.008x"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "不要用每十年的量去乘 x"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "14.88+0.08x"
+    },
+    {
+     "k": "②",
+     "t": "14.88+0.008x"
+    },
+    {
+     "k": "③",
+     "t": "14.88+0.08[x+(2020−1880)]"
+    },
+    {
+     "k": "④",
+     "t": "14.88+0.008[x+(2020−1880)]"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:03:40.607Z"
+ },
+ "522": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "承第 24 題，王老師考量住宿費用後，"
+    },
+    {
+     "type": "p",
+     "v": "最後決定兩種房型都訂，已知他訂的 3 人房比 4 人房多 8 間，"
+    },
+    {
+     "type": "p",
+     "v": "且他強調這樣總價會比全部訂 4 人房的總價省下 31200 元，"
+    },
+    {
+     "type": "p",
+     "v": "請問 3 人房和 4 人房分別訂幾間？（此題取消）"
+    }
+   ],
+   "answer": "②",
+   "diff": "難",
+   "point": "分房方案與費用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "⚠ 待確認全部訂 4 人房需 260÷4＝65 間，費用 65×4800＝312000 元。設 4 人房 y 間、3 人房 y＋8 間：3600(y＋8)＋4800y＝312000－31200，得 y＝30，3 人房 38 間。選 ②。 注意：38 間 3 人房加 30 間 4 人房只能住 234 人，與第 24 題的 260 人不合；但只有 ② 符合「省下 31200 元」的條件，故依此選 ②，請老師再確認題目數據。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "3 人房比 4 人房多 8 間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3600(y＋8)＋4800y＝312000−31200"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "題目數據與第 24 題不完全吻合，請老師確認"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "3 人房 34 間，4 人房 28 間"
+    },
+    {
+     "k": "②",
+     "t": "3 人房 38 間，4 人房 30 間"
+    },
+    {
+     "k": "③",
+     "t": "3 人房 40 間，4 人房 32 間"
+    },
+    {
+     "k": "④",
+     "t": "3 人房 42 間，4 人房 34 間"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:04:13.713Z"
+ },
+ "523": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "右昌停車場為 24 小時營業，"
+    },
+    {
+     "type": "p",
+     "v": "其收費方式如附表所示。"
+    },
+    {
+     "type": "p",
+     "v": "已知小月某日 12:00 進場停車，"
+    },
+    {
+     "type": "p",
+     "v": "停了 x 小時後離場，x 為整數。"
+    },
+    {
+     "type": "p",
+     "v": "若小月離場的時間介於當日的 20:00～24:00 間，"
+    },
+    {
+     "type": "p",
+     "v": "則小月的停車費用為多少元？"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "u33-image22.png",
+       "w": 344,
+       "ar": 1.19
+      }
+     }
+    }
+   ],
+   "answer": "④",
+   "diff": "中",
+   "point": "停車費計算",
+   "exp": [
+    {
+     "type": "p",
+     "v": "12:00～20:00 共 8 小時，30×8 = 240 元，但該時段最多收 200 元，收 200 元。20:00 之後停 (x−8) 小時，費用 10(x−8) 元（未超過 100 元上限）。合計 200+10x−80 = 10x+120，選 ④。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分段算，每段有上限"
+    },
+    {
+     "tag": "記憶法",
+     "v": "12:00～20:00 最多 200 元"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "20:00 後才按 10 元計算"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "10x+100"
+    },
+    {
+     "k": "②",
+     "t": "10x+200"
+    },
+    {
+     "k": "③",
+     "t": "10x+240"
+    },
+    {
+     "k": "④",
+     "t": "10x+120"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:01:22.651Z"
+ },
+ "527": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "雯祺到 24 小時自助洗衣店烘衣，"
+    },
+    {
+     "type": "p",
+     "v": "該店依使用時段採不同收費方式，如表所示。"
+    },
+    {
+     "type": "p",
+     "v": "已知雯祺於 21：30 開始烘衣，共使用了 x 小時（x 為整數），"
+    },
+    {
+     "type": "p",
+     "v": "若雯祺在當天 23：00～隔日 03：00 間完成烘衣，"
+    },
+    {
+     "type": "p",
+     "v": "則雯祺本次的烘衣費用為多少元？"
+    },
+    {
+     "type": "p",
+     "v": "使用時段 06：00～23：00，收費 20 元／半小時；"
+    },
+    {
+     "type": "p",
+     "v": "23：00～06：00，收費 10 元／半小時；"
+    },
+    {
+     "type": "p",
+     "v": "若使用時間跨越兩時段，則分段計費。"
+    }
+   ],
+   "answer": "④",
+   "diff": "難",
+   "point": "分段計費的代數式",
+   "exp": [
+    {
+     "type": "p",
+     "v": "21：30～23：00 為 1.5 小時（3 個半小時）：3×20＝60 元。23：00 起再用 x－1.5 小時，每半小時 10 元：2(x－1.5)×10＝20x－30 元。合計 60＋20x－30＝20x＋30 元。選 ④。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分段：23:00 前與 23:00 後"
+    },
+    {
+     "tag": "記憶法",
+     "v": "前段 1.5 小時 60 元"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "後段每半小時 10 元，x−1.5 小時"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "10x＋40"
+    },
+    {
+     "k": "②",
+     "t": "20x＋10"
+    },
+    {
+     "k": "③",
+     "t": "10x＋20"
+    },
+    {
+     "k": "④",
+     "t": "20x＋30"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:01:59.327Z"
+ },
+ "528": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "阿矯目前使用的手機費率計算方式如下："
+    },
+    {
+     "type": "p",
+     "v": "「月租費 200 元可抵通話費 300 秒，超過 300 秒的部分，每秒以 0.3 元計算。」"
+    },
+    {
+     "type": "p",
+     "v": "現有另一家桃樂絲電信推出免月租費的新方案，但每秒通話費 0.5 元。"
+    },
+    {
+     "type": "p",
+     "v": "則阿矯每月通話時間<span class=\"blank\"></span>秒時，"
+    },
+    {
+     "type": "p",
+     "v": "桃樂絲電信的免月租費新方案會和原來費率計算方式的價錢相同。"
+    }
+   ],
+   "answer": "550",
+   "diff": "中",
+   "point": "通話費的應用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設通話 t 秒（t＞300）：原方案 200＋0.3(t－300)＝0.3t＋110，新方案 0.5t。0.5t＝0.3t＋110，t＝550。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "超過的部分才另外計費"
+    },
+    {
+     "tag": "記憶法",
+     "v": "200＋0.3(t−300)＝0.5t"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "月租已抵 300 秒，要先扣掉"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:02:26.010Z"
+ },
+ "529": {
+  "fields": {
+   "answer": "SPF20",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">SPF − 1</span><span class=\"fd\">SPF</span></span></span> = 0.95，SPF − 1 = 0.95 SPF，0.05 SPF = 1，SPF = 20。"
+    }
+   ],
+   "point": "百分率與 SPF 換算",
+   "stem": [
+    {
+     "type": "p",
+     "v": "防曬產品中有許多標示，其中 SPF 指標是針對紫外線對於皮膚會曬傷或曬紅的防護標示，"
+    },
+    {
+     "type": "p",
+     "v": "其數值相對紫外線的防護率換算方式如下："
+    },
+    {
+     "type": "p",
+     "v": "防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">SPF − 1</span><span class=\"fd\">SPF</span></span></span> × 100% 請回答下列問題："
+    },
+    {
+     "type": "p",
+     "v": "(1) 豪棒棒生技公司宣稱開發出防護率 95% 的產品，請問該產品的 SPF 標示為多少？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "把防護率代入公式"
+    },
+    {
+     "tag": "記憶法",
+     "v": "(SPF−1)/SPF＝0.95"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "95% 要化成 0.95 再列式"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:00:29.277Z"
+ },
+ "530": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "防曬產品中有許多標示，"
+    },
+    {
+     "type": "p",
+     "v": "SPF 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">SPF − 1</span><span class=\"fd\">SPF</span></span></span> × 100%。"
+    },
+    {
+     "type": "p",
+     "v": "(2) 另一款防曬用品的文宣內容：「第二代防曬乳液比第一代提供多一倍的防護率！」"
+    },
+    {
+     "type": "p",
+     "v": "（第一代 SPF20，第二代 SPF40）"
+    },
+    {
+     "type": "p",
+     "v": "請問內容是否合理？"
+    },
+    {
+     "type": "p",
+     "v": "請說明您的理由。"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "u33-image25.png",
+       "w": 344,
+       "ar": 2.07
+      }
+     }
+    }
+   ],
+   "answer": "不合理",
+   "diff": "難",
+   "point": "百分率與 SPF 換算",
+   "exp": [
+    {
+     "type": "p",
+     "v": "SPF20 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">19</span><span class=\"fd\">20</span></span></span> = 95%；SPF40 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">39</span><span class=\"fd\">40</span></span></span> = 97.5%。防護率只多 2.5 個百分點，並非一倍，所以文宣內容不合理。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "兩種產品都代入公式算防護率"
+    },
+    {
+     "tag": "記憶法",
+     "v": "SPF20 → 95%，SPF40 → 97.5%"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "SPF 變 2 倍，防護率不會變 2 倍"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:01:03.689Z"
+ }
+}
