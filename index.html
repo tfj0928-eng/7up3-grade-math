@@ -168,6 +168,9 @@ sup{font-size:.7em;line-height:0}
 .tip.t2{background:var(--t2-bg)} .tip.t2 b{background:var(--t2);color:var(--surface)}
 .tip.t3{background:var(--t3-bg)} .tip.t3 b{background:var(--t3);color:var(--surface)}
 .edit-btn{border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;height:38px;padding:0 14px;font-size:15px;cursor:pointer;white-space:nowrap}
+.grp-tag{font-size:12.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 8px;line-height:22px}
+.grp-head{font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:6px 12px;margin-top:4px}
+.q.in-grp{border-left:4px solid var(--accent)}
 .edited-tag{font-size:12px;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 6px;line-height:20px}
 #edit-mode[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
 .q.editing{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
@@ -320,6 +323,7 @@ sup{font-size:.7em;line-height:0}
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const starSvg = '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>';
   const secIdx = name => DATA.sections.findIndex(s => s.name === name);
+  const QB = id => DATA.byId[+id];
 
   function loadBundle(i){
     if (bundles[i]) return Promise.resolve(bundles[i]);
@@ -367,12 +371,13 @@ sup{font-size:.7em;line-height:0}
       `<button class="opt" data-k="${o.k}" ${key ? '' : 'disabled'}><span class="k">${o.k}</span>${o.t ? `<span class="t">${o.t}</span>` : ''}</button>`).join('') + '</div>' : '';
     const tips = q.tips.length ? '<div class="tips">' + q.tips.map(t =>
       `<div class="tip ${{'口訣':'t1','記憶法':'t2','易錯提醒':'t3'}[t.tag] || 't1'}"><b>${t.tag}</b><span>${t.v}</span></div>`).join('') + '</div>' : '';
-    return `<article class="q" id="q${q.id}" data-id="${q.id}">
+    return `<article class="q${q.grp ? ' in-grp' : ''}" id="q${q.id}" data-id="${q.id}">
       <div class="q-top">
         <span class="qno">#${String(q.id).padStart(4, '0')}</span>
         <span class="src">${esc(q.source || q.schoolFull)}</span>
         <span class="qlabel">${esc(q.qlabel)}</span>
         <span class="diff ${q.diff}">${q.diff}</span>
+        ${q.grp ? `<span class="grp-tag">題組 ${q.gpos}／${q.gn}</span>` : ''}
         ${editMode && q._edited ? '<span class="edited-tag">已編修</span>' : ''}
         <span class="acts">
           ${editMode ? '<button class="edit-btn">編修</button>' : ''}
@@ -484,7 +489,7 @@ sup{font-size:.7em;line-height:0}
     return fields;
   }
   function preview(art){
-    const q = DATA.questions[+art.dataset.id - 1];
+    const q = QB(art.dataset.id);
     const tmp = Object.assign({}, q, readForm(art, q));
     const opts = tmp.options && !tmp.options[0].pic ? '<div class="opts" style="--cols:1">' + tmp.options.map(o => `<div class="opt"><span class="k">${o.k}</span><span class="t">${o.t}</span></div>`).join('') + '</div>' : '';
     art.querySelector('.ed-pv').innerHTML = stemHTML(tmp) + opts +
@@ -492,7 +497,7 @@ sup{font-size:.7em;line-height:0}
   }
   function snapshot(q){ return JSON.parse(JSON.stringify({stem: q.stem, options: q.options, answer: q.answer, exp: q.exp, tips: q.tips, point: q.point, diff: q.diff})); }
   function applyOne(q, fields){ if (!q._orig) q._orig = snapshot(q); Object.assign(q, fields); q._edited = true; q._hay = null; }
-  function applyEdits(){ for (const [id, e] of Object.entries(EDITS)) { const q = DATA.questions[+id - 1]; if (q && e && e.fields) applyOne(q, e.fields); } }
+  function applyEdits(){ for (const [id, e] of Object.entries(EDITS)) { const q = QB(id); if (q && e && e.fields) applyOne(q, e.fields); } }
   // 存檔：先寫進頁面資料庫（公開分享時也能存），再嘗試寫進 edits.json（未登入的訪客也看得到）
   async function saveEdits(next, art, id, fields){
     const st = art.querySelector('.ed-status'), btns = art.querySelectorAll('.ed-acts button');
@@ -578,6 +583,7 @@ sup{font-size:.7em;line-height:0}
         html += `<div class="kw-head"><b>${esc(head)}</b>${n} 題</div>`;
         lastHead = head;
       }
+      if (q.grp && q.gpos === 1) html += `<div class="grp-head">題組（共 ${q.gn} 題）：上下題連著看，後面的題目會用到前面的條件</div>`;
       html += card(q);
     }
     if (!list.length) html = `<div class="empty-state">${state.onlyStar && !stars.size ? '還沒有標記任何題目。按題目右上角的星號，把想再練的題目標記起來。' : '沒有符合條件的題目。'}<br><button class="chip" id="reset" style="margin-top:10px">清除篩選</button></div>`;
@@ -628,7 +634,7 @@ sup{font-size:.7em;line-height:0}
       document.querySelectorAll('.filters .chip').forEach(c => { if (c.id !== 'show-all') c.setAttribute('aria-pressed', 'false'); }); render(); return; }
     if (t.classList.contains('figsw')) {
       const k = t.dataset.fk; flipped.has(k) ? flipped.delete(k) : flipped.add(k);
-      const art = t.closest('.q'); const q = DATA.questions[+art.dataset.id - 1];
+      const art = t.closest('.q'); const q = QB(art.dataset.id);
       const ans = art.querySelector('.ans').hidden;
       const tmp = document.createElement('div'); tmp.innerHTML = card(q); const fresh = tmp.firstElementChild;
       art.querySelector('.stem').replaceWith(fresh.querySelector('.stem'));
@@ -637,7 +643,7 @@ sup{font-size:.7em;line-height:0}
     }
     const art = t.closest('.q');
     if (!art) return;
-    const id = +art.dataset.id, q = DATA.questions[id - 1];
+    const id = +art.dataset.id, q = QB(id);
     if (t.classList.contains('edit-btn')) { editing.add(id); rerender(art, q); return; }
     if (t.classList.contains('ed-cancel')) { editing.delete(id); rerender(art, q); return; }
     if (t.classList.contains('ed-save')) {
@@ -679,7 +685,7 @@ sup{font-size:.7em;line-height:0}
   $('#ed').addEventListener('change', e => { state.ed = e.target.value; render(); });
 
   Promise.all([fetch('data.json').then(r => r.json()), fetch('edits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, ed]) => {
-    DATA = d; EDITS = ed && typeof ed === 'object' ? ed : {}; applyEdits(); if (!(topic >= 0 && topic < d.sections.length)) topic = 0;
+    DATA = d; DATA.byId = {}; d.questions.forEach(q => { DATA.byId[q.id] = q; }); EDITS = ed && typeof ed === 'object' ? ed : {}; applyEdits(); if (!(topic >= 0 && topic < d.sections.length)) topic = 0;
     stats(); render();
     (async () => {
       if (!window.claude || !window.claude.use) return;
@@ -690,7 +696,7 @@ sup{font-size:.7em;line-height:0}
           // 在資料庫裡的編修（公開分享期間存的）蓋過 edits.json
           const snap = await db.collection('edits').get();
           let n = 0;
-          snap.docs.forEach(d => { const v = d.data(); const id = +d.id.slice(1); if (v && v.fields && DATA.questions[id - 1]) { EDITS[id] = v; applyOne(DATA.questions[id - 1], v.fields); n++; } });
+          snap.docs.forEach(d => { const v = d.data(); const id = +d.id.slice(1); if (v && v.fields && QB(id)) { EDITS[id] = v; applyOne(QB(id), v.fields); n++; } });
           if (n) render();
         }
         let ok = false;

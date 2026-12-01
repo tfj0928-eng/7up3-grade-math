@@ -681,6 +681,1148 @@
    ]
   }
  },
+ "456": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "小雨去爬山，"
+    },
+    {
+     "type": "p",
+     "v": "她以每小時 4 公里的速率上山，以每小時 7 公里的速率下山，"
+    },
+    {
+     "type": "p",
+     "v": "已知來回總共花費了 11 小時，"
+    },
+    {
+     "type": "p",
+     "v": "則山路的距離為<span class=\"blank\"></span>公里。"
+    }
+   ],
+   "answer": "28",
+   "diff": "中",
+   "point": "上山下山的行程",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離 d 公里：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">4</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">7</span></span></span>＝11，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11d</span><span class=\"fd\">28</span></span></span>＝11，d＝28。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "時間＝距離÷速率，上下相加"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/4＋d/7＝11"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "山路一樣長，速率不同"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:43:19.989Z"
+ },
+ "457": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "貓貓上山採藥，上山、下山的路徑相同，"
+    },
+    {
+     "type": "p",
+     "v": "來回共需要 5 小時，"
+    },
+    {
+     "type": "p",
+     "v": "如果貓貓上山每小時可走 4 公里，"
+    },
+    {
+     "type": "p",
+     "v": "下山每小時可走 6 公里，則這條山路長多少公里？"
+    }
+   ],
+   "answer": "④",
+   "diff": "中",
+   "point": "行程問題（往返時間）",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設山路長 x 公里，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">4</span></span></span> + <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">6</span></span></span> = 5，通分得 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x</span><span class=\"fd\">12</span></span></span> = 5，x = 12。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "上山時間＋下山時間＝總時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "x/4＋x/6＝5"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "不能用平均速率 5 計算"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "14 公里"
+    },
+    {
+     "k": "②",
+     "t": "13 公里"
+    },
+    {
+     "k": "③",
+     "t": "15 公里"
+    },
+    {
+     "k": "④",
+     "t": "12 公里"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:43:12.273Z"
+ },
+ "458": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "「甲沿同一山路上山及下山共花費 18 小時，"
+    },
+    {
+     "type": "p",
+     "v": "只知他上山每小時走 3 公里，下山每小時走 4 公里，"
+    },
+    {
+     "type": "p",
+     "v": "求山路長為多少公里？」"
+    },
+    {
+     "type": "p",
+     "v": "阿輝解此題時，列出一個一元一次方程式 3x = 4(18−x)，"
+    },
+    {
+     "type": "p",
+     "v": "請問式中 x 代表什麼？"
+    }
+   ],
+   "answer": "上山所走的時間（小時）",
+   "diff": "中",
+   "point": "行程問題的未知數意義",
+   "exp": [
+    {
+     "type": "p",
+     "v": "山路長相同：上山 3x 公里，下山 4(18−x) 公里，因此 x 為上山所花的時間（小時）。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "看方程式兩邊代表什麼量"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3x 是上山路程，所以 x 是上山時間"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "x 不是山路長度"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:43:01.253Z"
+ },
+ "459": {
+  "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "總時間 16:30－08:00＝8.5 小時。設距離 d 公里：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">3</span></span></span>＋0.5＋1＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">4</span></span></span>＝8.5，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">7d</span><span class=\"fd\">12</span></span></span>＝7，d＝12。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "無解"
+    },
+    {
+     "k": "②",
+     "t": "9"
+    },
+    {
+     "k": "③",
+     "t": "10"
+    },
+    {
+     "k": "④",
+     "t": "12 公里"
+    }
+   ],
+   "point": "爬山的行程問題",
+   "stem": [
+    {
+     "type": "p",
+     "v": "小八貓與烏薩奇相約周日的早上 08:00 整，"
+    },
+    {
+     "type": "p",
+     "v": "開始爬位於台北市的象山，兩隻小可愛上山時的速率為每小時 3 公里，"
+    },
+    {
+     "type": "p",
+     "v": "但在路途中肚子餓了，休息了半小時野餐後，才往山頂繼續前進，"
+    },
+    {
+     "type": "p",
+     "v": "到了山頂後他們開心地互相拍照，待了整整一小時後才原路折返下山，"
+    },
+    {
+     "type": "p",
+     "v": "下山時的速率為每小時 4 公里，到達出口山底時剛好是 16:30，"
+    },
+    {
+     "type": "p",
+     "v": "請問山底到山頂的距離為多少公里？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "總時間要扣掉休息和拍照"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/3＋0.5＋1＋d/4＝8.5"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "8:00 到 16:30 是 8.5 小時"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:42:46.398Z"
+ },
+ "460": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "小樂每天放學後都會沿著同一條自行車道騎車來回運動。"
+    },
+    {
+     "type": "p",
+     "v": "已知他去程每小時可騎 12 公里，回程每小時可騎 18 公里，"
+    },
+    {
+     "type": "p",
+     "v": "若去程與回程所花的時間相差 20 分鐘，則這條自行車道的長度為多少公里？"
+    }
+   ],
+   "answer": "③",
+   "diff": "中",
+   "point": "行程問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設長度 d 公里，時間差 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">12</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">18</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>，即 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">36</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>，得 d＝12。選 ③。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "時間差：慢的時間−快的時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/12−d/18＝1/3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "20 分鐘要化成 1/3 小時"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "6 公里"
+    },
+    {
+     "k": "②",
+     "t": "9 公里"
+    },
+    {
+     "k": "③",
+     "t": "12 公里"
+    },
+    {
+     "k": "④",
+     "t": "18 公里"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:42:32.714Z"
+ },
+ "461": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "一日，見二蟲鬥草間，觀之，興正濃，忽有龐然大物，拔山倒樹而來，蓋一癩蝦蟆也。"
+    },
+    {
+     "type": "p",
+     "v": "舌以每秒 12 公分一吐，而二蟲盡為所吞後以每秒 8 公分縮回，共花費 5 秒。"
+    },
+    {
+     "type": "p",
+     "v": "問癩蝦蟆與二蟲距離<span class=\"blank\"></span>公分。"
+    },
+    {
+     "type": "p",
+     "v": "（癩蝦蟆一次吞食兩蟲，且所花時間僅為舌頭吐縮時間和，不計吞蟲時間）"
+    }
+   ],
+   "answer": "24",
+   "diff": "難",
+   "point": "行程與距離（蝦蟆吐舌）",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離為 D 公分，伸出時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>，縮回時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span> = 5，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5D</span><span class=\"fd\">24</span></span></span> = 5，D = 24。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "吐舌＋縮回的時間和"
+    },
+    {
+     "tag": "記憶法",
+     "v": "D/12＋D/8＝5"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "兩段距離一樣，速率不同"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:42:23.961Z"
+ },
+ "462": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "華華週末沿愛河河畔快走運動，來回路程相同，"
+    },
+    {
+     "type": "p",
+     "v": "去程每小時快走 7 公里，回程每小時快走 8 公里，"
+    },
+    {
+     "type": "p",
+     "v": "扣除折返的休息時間，一共快走了 3 小時，則："
+    },
+    {
+     "type": "p",
+     "v": "(1) 若華華單趟路程 x 公里，試依題意列一元一次方程式（不必化簡）。"
+    },
+    {
+     "type": "p",
+     "v": "(2) 承上，請問華華來回一共快走了幾公里？"
+    }
+   ],
+   "answer": "(1) <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span>＝3；(2) 22.4 公里",
+   "diff": "難",
+   "point": "來回行程的列式與計算",
+   "exp": [
+    {
+     "type": "p",
+     "v": "(1) 去程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span> 小時，回程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span> 小時，合計 3 小時。(2) 解得 x＝11.2 公里，來回共 22.4 公里。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "單趟 x，去回時間相加"
+    },
+    {
+     "tag": "記憶法",
+     "v": "x/7＋x/8＝3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "問來回共幾公里，答案要乘 2"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:44:16.950Z"
+ },
+ "463": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "七年級學生戶外教學去爬虎頭山，"
+    },
+    {
+     "type": "p",
+     "v": "隊伍從學校出發，以每小時 6 公里的速度前進。"
+    },
+    {
+     "type": "p",
+     "v": "走了 1 公里後，小林老師回學校的警衛室拿遺忘的錢包，"
+    },
+    {
+     "type": "p",
+     "v": "他以每小時 8 公里的速度回校，"
+    },
+    {
+     "type": "p",
+     "v": "取了錢包後又以同樣的速度（每小時 8 公里）追趕隊伍，"
+    },
+    {
+     "type": "p",
+     "v": "結果在距離山頂 2 公里的地方追上了隊伍，"
+    },
+    {
+     "type": "p",
+     "v": "求學校到山頂的路程為多少公里？"
+    }
+   ],
+   "answer": "④",
+   "diff": "中",
+   "point": "行程問題（追及）",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小林回校花 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> 小時，此時隊伍走了 1 + 6 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> 公里。設追趕時間 t 小時：8t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> + 6t，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span>。追上點距學校 8 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span> = 7 公里，距山頂 2 公里，故總路程為 7 + 2 = 9 公里，選 ④。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "先算老師回校時隊伍走多遠"
+    },
+    {
+     "tag": "記憶法",
+     "v": "追及：老師路程＝隊伍領先＋隊伍再走"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "最後要加上距離山頂的 2 公里"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "5 公里"
+    },
+    {
+     "k": "②",
+     "t": "6 公里"
+    },
+    {
+     "k": "③",
+     "t": "8 公里"
+    },
+    {
+     "k": "④",
+     "t": "9 公里"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:43:31.715Z"
+ },
+ "464": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "已知小芬慢跑的速率為每小時 8 公里、"
+    },
+    {
+     "type": "p",
+     "v": "小德慢跑的速率為每小時 12 公里，"
+    },
+    {
+     "type": "p",
+     "v": "兩人從河濱公園出發，沿著河濱步道慢跑，"
+    },
+    {
+     "type": "p",
+     "v": "小芬先跑 15 分鐘後小德才出發，"
+    },
+    {
+     "type": "p",
+     "v": "小德出發多少小時能追上小芬？"
+    }
+   ],
+   "answer": "①",
+   "diff": "中",
+   "point": "追及問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小芬先跑 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span> = 2 公里。設小德出發 t 小時追上：12t = 8(t+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>)，4t = 2，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>，選 ①。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "追及：先跑的領先距離÷速率差"
+    },
+    {
+     "tag": "記憶法",
+     "v": "小芬先跑 1/4 小時，領先 2 公里"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "15 分鐘要化成 1/4 小時"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>"
+    },
+    {
+     "k": "②",
+     "t": "1"
+    },
+    {
+     "k": "③",
+     "t": "2"
+    },
+    {
+     "k": "④",
+     "t": "3"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:43:42.330Z"
+ },
+ "465": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "已知甲、乙兩人的慢跑速率分別為每小時 8 公里、每小時 10 公里，"
+    },
+    {
+     "type": "p",
+     "v": "兩人從愛河之心公園同地點同方向同路線出發，"
+    },
+    {
+     "type": "p",
+     "v": "沿著河濱步道慢跑，"
+    },
+    {
+     "type": "p",
+     "v": "甲先跑 15 分鐘後，乙才出發，"
+    },
+    {
+     "type": "p",
+     "v": "請問乙出發多久後能追上甲？"
+    }
+   ],
+   "answer": "①",
+   "diff": "中",
+   "point": "追及問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "甲先跑 15 分鐘，領先 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>＝2 公里。兩人速率差 2 公里/小時，追上需 2÷2＝1 小時＝60 分鐘。選 ①。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "領先距離÷速率差＝追上時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "領先 2 公里，速差 2"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "答案要換成分鐘"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "60 分鐘"
+    },
+    {
+     "k": "②",
+     "t": "45 分鐘"
+    },
+    {
+     "k": "③",
+     "t": "30 分鐘"
+    },
+    {
+     "k": "④",
+     "t": "15 分鐘"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:44:26.927Z"
+ },
+ "466": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "甲每分鐘走 100 公尺，乙每分鐘走 80 公尺，丙每分鐘走 60 公尺。"
+    },
+    {
+     "type": "p",
+     "v": "三人同時出發，甲自 A 地向 B 地行進，乙、丙自 B 地向 A 地行進；"
+    },
+    {
+     "type": "p",
+     "v": "已知甲先遇到乙後 3 分鐘再遇到丙。"
+    },
+    {
+     "type": "p",
+     "v": "試問甲與丙是出發<span class=\"blank\"></span>分鐘後相遇。"
+    }
+   ],
+   "answer": "27",
+   "diff": "中",
+   "point": "追及相遇時間",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設 A、B 距離 D 公尺。甲遇乙：t₁＝D÷(100＋80)，甲遇丙：t₂＝D÷(100＋60)。t₂－t₁＝3，D(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">160</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">180</span></span></span>)＝3，D＝4320，t₂＝4320÷160＝27 分鐘。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "相遇：時間＝距離÷速率和"
+    },
+    {
+     "tag": "記憶法",
+     "v": "D/160−D/180＝3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "遇乙和遇丙速率和不同"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:44:35.891Z"
+ },
+ "467": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "已知小芬慢跑的速率為每小時 6 公里、"
+    },
+    {
+     "type": "p",
+     "v": "阿德慢跑的速率為每小時 9 公里，"
+    },
+    {
+     "type": "p",
+     "v": "兩人從校門口出發，沿著後勁溪步道慢跑，"
+    },
+    {
+     "type": "p",
+     "v": "小芬先跑 10 分鐘後阿德才出發，"
+    },
+    {
+     "type": "p",
+     "v": "阿德出發多久後能追上小芬？"
+    }
+   ],
+   "answer": "20 分鐘",
+   "diff": "難",
+   "point": "追及問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小芬先跑 10 分鐘（<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>小時）領先 6×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>＝1 公里。設阿德出發 t 小時追上：9t＝6(t＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>)，3t＝1，t＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>小時＝20 分鐘。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "追及：先跑領先 1 公里"
+    },
+    {
+     "tag": "記憶法",
+     "v": "9t＝6(t＋1/6)"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "答案 1/3 小時＝20 分鐘"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:44:46.086Z"
+ },
+ "468": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "已知舊草嶺環狀線自行車道全長 20 公里，"
+    },
+    {
+     "type": "p",
+     "v": "小皓與阿璋採反方向同時從福隆火車站出發，"
+    },
+    {
+     "type": "p",
+     "v": "若小皓騎自行車的速率為每小時 8 公里，"
+    },
+    {
+     "type": "p",
+     "v": "而阿璋騎自行車的速率為每小時 7 公里，"
+    },
+    {
+     "type": "p",
+     "v": "請問：(1) 兩人相遇時一共騎了幾公里？"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "u33-image17.png",
+       "w": 301,
+       "ar": 1
+      }
+     }
+    }
+   ],
+   "answer": "20 公里",
+   "diff": "中",
+   "point": "環狀自行車道的相遇問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "反方向出發，相遇時兩人合騎的路程恰為環狀線全長 20 公里。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "反向繞圈相遇：兩人合走一圈"
+    },
+    {
+     "tag": "記憶法",
+     "v": "合騎路程＝環線全長"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "不是各騎一圈"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:44:57.677Z"
+ },
+ "469": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "剛到職工作的廣志為了自己的健康，"
+    },
+    {
+     "type": "p",
+     "v": "決定每日騎腳踏車上班，下班快走回家。"
+    },
+    {
+     "type": "p",
+     "v": "已知上、下班的路線相同，"
+    },
+    {
+     "type": "p",
+     "v": "但抵達的時間相差 0.125 小時，"
+    },
+    {
+     "type": "p",
+     "v": "若腳踏車平均時速 8 公里，快走平均時速 6 公里，"
+    },
+    {
+     "type": "p",
+     "v": "則上、下班的路線單程為多少公里？"
+    }
+   ],
+   "answer": "④",
+   "diff": "中",
+   "point": "往返速率與時間差",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設單程 d 公里，時間差 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">6</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">8</span></span></span> = 0.125 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">24</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，d = 3。選 ④。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "時間差：慢的−快的"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/6−d/8＝0.125"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "快走比較慢，時間比較長"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "6"
+    },
+    {
+     "k": "②",
+     "t": "5"
+    },
+    {
+     "k": "③",
+     "t": "4"
+    },
+    {
+     "k": "④",
+     "t": "3"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:45:22.824Z"
+ },
+ "470": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "有一台堆高機，其載貨的貨叉由底部上升到頂部，"
+    },
+    {
+     "type": "p",
+     "v": "再下降回到底部，共花 16 秒（不計所有停留時間）。"
+    },
+    {
+     "type": "p",
+     "v": "若貨叉上升的速率為每秒 35 公分，"
+    },
+    {
+     "type": "p",
+     "v": "下降的速率為每秒 45 公分，"
+    },
+    {
+     "type": "p",
+     "v": "則此堆高機貨叉底部到頂部的距離為多少公分？"
+    }
+   ],
+   "answer": "②",
+   "diff": "中",
+   "point": "速率與距離的應用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離為 d 公分：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">35</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">45</span></span></span>＝16，d(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">16</span><span class=\"fd\">315</span></span></span>)＝16，d＝315。選 ②。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "上升時間＋下降時間＝16"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/35＋d/45＝16"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "兩段距離相同"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "280"
+    },
+    {
+     "k": "②",
+     "t": "315"
+    },
+    {
+     "k": "③",
+     "t": "365"
+    },
+    {
+     "k": "④",
+     "t": "400"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:45:30.422Z"
+ },
+ "471": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "已知舊草嶺環狀線自行車道全長 20 公里，"
+    },
+    {
+     "type": "p",
+     "v": "小皓與阿璋採反方向同時從福隆火車站出發，"
+    },
+    {
+     "type": "p",
+     "v": "若小皓騎自行車的速率為每小時 8 公里，"
+    },
+    {
+     "type": "p",
+     "v": "而阿璋騎自行車的速率為每小時 7 公里，"
+    },
+    {
+     "type": "p",
+     "v": "請問：(2) 出發幾分鐘後兩人會相遇？"
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "u33-image17.png",
+       "w": 301,
+       "ar": 1
+      }
+     }
+    }
+   ],
+   "answer": "80 分鐘",
+   "diff": "難",
+   "point": "環狀自行車道的相遇時間",
+   "exp": [
+    {
+     "type": "p",
+     "v": "相遇時間 t = 20÷(8+7) = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">4</span><span class=\"fd\">3</span></span></span> 小時 = 80 分鐘。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "反向相遇：時間＝全長÷速率和"
+    },
+    {
+     "tag": "記憶法",
+     "v": "20÷(8＋7)"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "4/3 小時要換成 80 分鐘"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:45:48.658Z"
+ },
+ "472": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "索龍賽前規劃數公里的跑步訓練課程，"
+    },
+    {
+     "type": "p",
+     "v": "預計每小時跑 8 公里恰可完成訓練課程，"
+    },
+    {
+     "type": "p",
+     "v": "但訓練時，因體力不足，"
+    },
+    {
+     "type": "p",
+     "v": "從第 3 個小時起每小時改跑 6 公里，"
+    },
+    {
+     "type": "p",
+     "v": "結果比事先預計的時數多 1 小時整才完成訓練。"
+    },
+    {
+     "type": "p",
+     "v": "試問索龍在此次訓練課程中總共跑多少公里？"
+    }
+   ],
+   "answer": "③",
+   "diff": "中",
+   "point": "跑步的時數應用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設預計 T 小時，全程 8T 公里。實際前 2 小時跑 16 公里，之後 (T＋1－2) 小時每小時 6 公里，全程 16＋6(T－1)＝6T＋10。8T＝6T＋10，T＝5，全程 40 公里。選 ③。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "預計路程＝實際路程"
+    },
+    {
+     "tag": "記憶法",
+     "v": "8T＝16＋6(T−1)"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "實際時間是 T＋1，前 2 小時跑 8"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "5"
+    },
+    {
+     "k": "②",
+     "t": "16"
+    },
+    {
+     "k": "③",
+     "t": "40"
+    },
+    {
+     "k": "④",
+     "t": "42"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:46:09.151Z"
+ },
+ "474": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "中正紀念堂正面共有花崗石 84 階、大廳階梯 5 階，合計 89 階。"
+    },
+    {
+     "type": "p",
+     "v": "今天小華由花崗石階的底端往上走，每秒走 3 階；"
+    },
+    {
+     "type": "p",
+     "v": "小明由花崗石階的頂端往下走，"
+    },
+    {
+     "type": "p",
+     "v": "每秒走 4 階，則＿＿秒後兩人會相遇。"
+    }
+   ],
+   "answer": "12",
+   "diff": "中",
+   "point": "相遇問題",
+   "exp": [
+    {
+     "type": "p",
+     "v": "兩人相遇時共走完花崗石階 84 階：3t＋4t＝84，得 t＝12。選 12 秒。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "相向而行：兩人走的階數和＝總階數"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3t＋4t＝84"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "只算花崗石階 84 階，不含大廳 5 階"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:46:23.663Z"
+ },
+ "475": {
+  "fields": {
+   "stem": [
+    {
+     "type": "p",
+     "v": "今晚氣溫 25℃，皮卡丘看到窗外有閃電，"
+    },
+    {
+     "type": "p",
+     "v": "再過了五秒後才聽到雷聲，已知雷聲和閃電是一起發生，"
+    },
+    {
+     "type": "p",
+     "v": "而空氣中聲音傳播的速度（音速）與氣溫有關，當氣溫為 t℃ 時，"
+    },
+    {
+     "type": "p",
+     "v": "音速為每秒 (331＋0.6t) 公尺。"
+    },
+    {
+     "type": "p",
+     "v": "則打雷處與皮卡丘相距多少公尺？"
+    }
+   ],
+   "answer": "③",
+   "diff": "難",
+   "point": "音速的應用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "氣溫 25℃ 時音速為 331＋0.6×25＝346 公尺/秒，5 秒的距離為 346×5＝1730 公尺。選 ③。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "先算音速，再乘時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "331＋0.6×25＝346"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "距離＝音速×5 秒"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "346"
+    },
+    {
+     "k": "②",
+     "t": "1580"
+    },
+    {
+     "k": "③",
+     "t": "1730"
+    },
+    {
+     "k": "④",
+     "t": "2405"
+    }
+   ]
+  },
+  "at": "2026-12-01T10:46:33.326Z"
+ },
  "514": {
   "fields": {
    "answer": "①",
