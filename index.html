@@ -220,6 +220,10 @@ sup{font-size:.7em;line-height:0}
 #ink.on{pointer-events:auto;touch-action:none;cursor:crosshair}
 #ink.erase{cursor:none}
 #eraser-ring{position:fixed;z-index:36;width:28px;height:28px;margin:-14px 0 0 -14px;border:2px solid var(--muted);border-radius:50%;pointer-events:none;background:color-mix(in srgb,var(--surface) 40%,transparent)}
+#spot.drag{pointer-events:auto;touch-action:none;cursor:none}
+html{touch-action:manipulation}
+html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#ink{-webkit-tap-highlight-color:transparent}
 #spot{position:fixed;inset:0;z-index:40;pointer-events:none;background:radial-gradient(circle var(--r,160px) at var(--x,50%) var(--y,50%),transparent 0,transparent 86%,var(--dim) 100%)}
 
 @media (max-width:1100px){.tool span:not(.always){display:none}.tool{padding:0 9px}}
@@ -239,15 +243,15 @@ sup{font-size:.7em;line-height:0}
 </style>
 
 <header class="top wrap">
-  <div class="eyebrow">國中數學 · 七年級上學期 · 第三次段考 · 第 3 章 一元一次方程式</div>
+  <div class="eyebrow">國中數學 · 七年級上學期 · 第三次段考 · 跨版本</div>
   <h1><span class="tag">7上</span>第三次段考題庫</h1>
   <div class="stats" id="stats"><span>載入題目中…</span></div>
 </header>
 
 <div class="bar" id="bar">
   <div class="wrap row unit-row" id="units" role="group" aria-label="單元"></div>
-  <nav class="wrap row toc-row" id="topics" aria-label="題型目錄"></nav>
-  <div class="wrap row types" id="types" role="group" aria-label="題型"></div>
+  <nav class="wrap row toc-row" id="topics" aria-label="題型"></nav>
+  <div class="wrap row types" id="types" role="group" aria-label="關鍵字"></div>
 <div class="wrap tools" role="toolbar" aria-label="教學工具">
   <button class="tool" data-mode="none" aria-pressed="true" title="一般游標（Esc）"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.5L10 19z"/></svg><span>游標</span></button>
   <button class="tool" data-mode="pen" aria-pressed="false" title="畫筆（P）"><svg viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg><span>畫筆</span></button>
@@ -291,8 +295,8 @@ sup{font-size:.7em;line-height:0}
       <button class="chip d-中" data-diff="中" aria-pressed="false">中</button>
       <button class="chip d-難" data-diff="難" aria-pressed="false">難</button>
     </div>
-    <select class="ed" id="ed" aria-label="單元">
-      <option value="">全部單元</option><option value="3-1">3-1 代數式的化簡</option><option value="3-2">3-2 解一元一次方程式</option><option value="3-3">3-3 一元一次方程式的應用</option>
+    <select class="ed" id="ed" aria-label="搜尋範圍">
+      <option value="">搜尋全部單元</option>
     </select>
     <button class="chip" id="only-star" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>只看標記</button>
     <button class="chip" id="show-all" aria-pressed="false">顯示全部答案</button>
@@ -538,7 +542,7 @@ sup{font-size:.7em;line-height:0}
   function renderNav(){
     const sec = DATA.sections[topic];
     const curUnit = sec.unit;
-    const UNIT_NAMES = {'3-1': '代數式的化簡', '3-2': '解一元一次方程式', '3-3': '一元一次方程式的應用'};
+    const UNIT_NAMES = Object.fromEntries((DATA.units || []).map(u => [u.code, u.name]));
     const units = [...new Set(DATA.sections.map(s => s.unit).filter(Boolean))];
     // 第一行：單元；第二行：目前單元的主題
     $('#units').innerHTML = '<span class="row-label">單元</span>' + units.map(u => {
@@ -546,13 +550,13 @@ sup{font-size:.7em;line-height:0}
       const n = DATA.questions.filter(q => DATA.sections[secIdx(q.sec)].unit === u).length;
       return `<button class="unit-jump" data-topic="${first}" aria-pressed="${u === curUnit && !state.q}"><b>${esc(u)}</b>${esc(UNIT_NAMES[u] || '')}<span class="n">${n}</span></button>`;
     }).join('');
-    $('#topics').innerHTML = '<span class="row-label">目錄</span>' + DATA.sections.map((s, i) => {
+    $('#topics').innerHTML = '<span class="row-label">題型</span>' + DATA.sections.map((s, i) => {
       if (curUnit && s.unit !== curUnit) return '';
       const n = DATA.questions.filter(q => q.sec === s.name).length;
       return `<button class="topic" data-topic="${i}" aria-pressed="${i === topic && !state.q}">${esc(s.unit ? s.name.replace(s.unit + ' ', '') : s.name)}<span class="n">${n}</span></button>`;
     }).join('');
     const inTopic = DATA.questions.filter(q => q.sec === sec.name && matches(q, true));
-    $('#types').innerHTML = '<span class="row-label">題型</span>' +
+    $('#types').innerHTML = '<span class="row-label">關鍵字</span>' +
       `<button class="chip" data-type="" aria-pressed="${!state.type}">全部<span class="n">${inTopic.length}</span></button>` +
       sec.keywords.map(k => { const n = inTopic.filter(q => q.kw === k).length;
         return `<button class="chip" data-type="${esc(k)}" aria-pressed="${state.type === k}" ${n ? '' : 'disabled'}>${esc(k)}<span class="n">${n}</span></button>`; }).join('');
@@ -617,7 +621,7 @@ sup{font-size:.7em;line-height:0}
     const qs = DATA.questions;
     const schools = new Set(qs.map(q => q.schoolFull + q.year)).size;
     const c = k => qs.filter(q => q.diff === k).length;
-    $('#stats').innerHTML = `<span><b>${qs.length}</b> 題</span><span><b>3</b> 個單元・<b>${DATA.sections.length}</b> 個主題</span><span><b>${schools}</b> 份考卷</span><span>3-1・3-2・3-3</span><span>易 <b>${c('易')}</b> · 中 <b>${c('中')}</b> · 難 <b>${c('難')}</b></span>`;
+    $('#stats').innerHTML = `<span><b>${qs.length}</b> 題</span><span><b>${(DATA.units || []).length}</b> 個單元・<b>${DATA.sections.length}</b> 個題型</span><span><b>${schools}</b> 份考卷</span><span>${(DATA.units || []).map(u => esc(u.code)).join('・')}</span><span>易 <b>${c('易')}</b> · 中 <b>${c('中')}</b> · 難 <b>${c('難')}</b></span>`;
   }
   function toTop(){ const m = $('#main'); const y = m.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bar-h')) || 160) - 10; if (scrollY > y) window.scrollTo({top: y}); }
 
@@ -686,6 +690,7 @@ sup{font-size:.7em;line-height:0}
 
   Promise.all([fetch('data.json').then(r => r.json()), fetch('edits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, ed]) => {
     DATA = d; DATA.byId = {}; d.questions.forEach(q => { DATA.byId[q.id] = q; }); EDITS = ed && typeof ed === 'object' ? ed : {}; applyEdits(); if (!(topic >= 0 && topic < d.sections.length)) topic = 0;
+    $('#ed').insertAdjacentHTML('beforeend', (d.units || []).map(u => `<option value="${esc(u.code)}">只搜 ${esc(u.code)} ${esc(u.name)}</option>`).join(''));
     stats(); render();
     (async () => {
       if (!window.claude || !window.claude.use) return;
@@ -709,37 +714,52 @@ sup{font-size:.7em;line-height:0}
 </script>
 
 <script>
-/* 教學工具：畫筆、擦拭、聚光燈。筆跡跟著題目卡片走，捲動或篩選時會留在原本那一題上。 */
+/* 教學工具：畫筆、擦拭、聚光燈。筆跡跟著題目卡片走，捲動或篩選時會留在原本那一題上。
+   平板：座標一律以畫布本身的位置與大小換算（不用視窗寬高），避免 iPad 工具列伸縮或縮放時筆跡偏移；
+   用過 Apple Pencil 之後，手指在畫筆模式下改成捲動頁面，只有筆會畫線（防手掌誤觸）。 */
 (function(){
   const cv = document.getElementById('ink'), ctx = cv.getContext('2d');
   const spot = document.getElementById('spot'), ring = document.getElementById('eraser-ring');
   const undoBtn = document.getElementById('undo-btn'), clearBtn = document.getElementById('clear-btn');
   let mode = 'none', color = 'pen', size = 4, spotOn = false;
   let strokes = [], history = [], cur = null, raf = 0;
+  let penSeen = false, touchy = matchMedia('(pointer: coarse)').matches;
+  let pan = null;               // 手指捲動中的狀態
+  const touches = new Map();    // 目前在畫布上的手指
 
   const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const strokeColor = c => c === 'hl' ? cssVar('--hl') : cssVar(c === 'pen' ? '--pen' : c === 'blue' ? '--accent' : '--ink');
 
+  // 視窗座標 → 畫布座標（以畫布實際顯示的位置與大小為準）
+  let box = null;
+  function measure(){
+    const r = cv.getBoundingClientRect();
+    box = {l: r.left, t: r.top, kx: r.width ? cv.clientWidth / r.width : 1, ky: r.height ? cv.clientHeight / r.height : 1};
+    return box;
+  }
+  const local = (cx, cy) => { const b = box || measure(); return [(cx - b.l) * b.kx, (cy - b.t) * b.ky]; };
+
   // 每一筆都掛在起筆位置的那張題目卡片上；不在卡片上就掛在整頁
-  function anchorAt(x, y){
+  function anchorAt(cx, cy){
     for (const el of document.querySelectorAll('.q')) {
       const r = el.getBoundingClientRect();
-      if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return el.id;
+      if (cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom) return el.id;
     }
     return null;
   }
   function origin(a){
-    if (!a) return [-window.scrollX, -window.scrollY];
+    if (!a) return local(-window.scrollX, -window.scrollY);
     const el = document.getElementById(a);
     if (!el) return null;
     const r = el.getBoundingClientRect();
-    return [r.left, r.top];
+    return local(r.left, r.top);
   }
 
   function schedule(){ if (!raf) raf = requestAnimationFrame(draw); }
   function draw(){
     raf = 0;
-    const d = window.devicePixelRatio || 1, W = window.innerWidth, H = window.innerHeight;
+    measure();
+    const d = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
     if (cv.width !== Math.round(W*d) || cv.height !== Math.round(H*d)) { cv.width = Math.round(W*d); cv.height = Math.round(H*d); }
     ctx.setTransform(d,0,0,d,0,0);
     ctx.clearRect(0,0,W,H);
@@ -762,7 +782,8 @@ sup{font-size:.7em;line-height:0}
     clearBtn.disabled = !strokes.length;
   }
 
-  function eraseAt(x, y){
+  function eraseAt(cx, cy){
+    const [x, y] = local(cx, cy);
     let hit = false;
     for (let i = strokes.length - 1; i >= 0; i--) {
       const s = strokes[i], o = origin(s.a); if (!o) continue;
@@ -773,33 +794,86 @@ sup{font-size:.7em;line-height:0}
     }
     if (hit) schedule();
   }
+  function moveRing(cx, cy){ ring.style.left = cx + 'px'; ring.style.top = cy + 'px'; }
+  function moveSpot(cx, cy){
+    const r = spot.getBoundingClientRect();
+    spot.style.setProperty('--x', (cx - r.left) + 'px');
+    spot.style.setProperty('--y', (cy - r.top) + 'px');
+  }
+
+  // 這一下是「畫」還是「捲動」？
+  function wantsPan(e){
+    if (e.pointerType !== 'touch') return false;
+    return penSeen || touches.size > 1;
+  }
+  function cancelStroke(){
+    if (cur && !cur.erasing) {
+      const i = strokes.indexOf(cur); if (i > -1) strokes.splice(i, 1);
+      const j = history.findIndex(h => h.s === cur); if (j > -1) history.splice(j, 1);
+    }
+    cur = null; schedule();
+  }
 
   cv.addEventListener('pointerdown', e => {
     if (mode === 'none') return;
     e.preventDefault();
-    cv.setPointerCapture(e.pointerId);
-    if (mode === 'eraser') { cur = {erasing:true}; eraseAt(e.clientX, e.clientY); return; }
-    const a = anchorAt(e.clientX, e.clientY), o = origin(a);
-    cur = {a, c:color, w:size, pts:[[e.clientX-o[0], e.clientY-o[1]]]};
+    if (e.pointerType === 'pen') penSeen = true;
+    if (e.pointerType !== 'mouse') touchy = true;
+    if (e.pointerType === 'touch') touches.set(e.pointerId, e.clientY);
+    measure();
+    if (wantsPan(e)) {
+      if (touches.size > 1 && cur && cur.touch) cancelStroke();   // 第二根手指放下：改成捲動
+      pan = {id: e.pointerId, y: e.clientY, x: e.clientX};
+      try { cv.setPointerCapture(e.pointerId); } catch (_) {}
+      return;
+    }
+    if (cur) return;   // 已經有一支筆在畫，忽略其他觸點
+    try { cv.setPointerCapture(e.pointerId); } catch (_) {}
+    if (mode === 'eraser') { cur = {erasing:true, id:e.pointerId}; moveRing(e.clientX, e.clientY); eraseAt(e.clientX, e.clientY); return; }
+    const a = anchorAt(e.clientX, e.clientY), o = origin(a), [x, y] = local(e.clientX, e.clientY);
+    cur = {a, c:color, w:size, pts:[[x-o[0], y-o[1]]], id:e.pointerId, touch: e.pointerType === 'touch'};
     strokes.push(cur); history.push({t:'add', s:cur});
     schedule();
   });
   cv.addEventListener('pointermove', e => {
-    if (mode === 'eraser') { ring.style.left = e.clientX+'px'; ring.style.top = e.clientY+'px'; }
-    if (!cur) return;
+    if (mode === 'eraser' && e.pointerType !== 'touch' || (cur && cur.erasing && cur.id === e.pointerId)) moveRing(e.clientX, e.clientY);
+    if (spotOn) moveSpot(e.clientX, e.clientY);
+    if (pan && pan.id === e.pointerId) {
+      window.scrollBy(pan.x - e.clientX, pan.y - e.clientY);
+      pan.x = e.clientX; pan.y = e.clientY;
+      return;
+    }
+    if (!cur || cur.id !== e.pointerId) return;
     if (cur.erasing) { eraseAt(e.clientX, e.clientY); return; }
     const o = origin(cur.a); if (!o) return;
-    const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
-    for (const ev of (evs.length ? evs : [e])) cur.pts.push([ev.clientX-o[0], ev.clientY-o[1]]);
+    const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [];
+    for (const ev of (evs.length ? evs : [e])) { const [x, y] = local(ev.clientX, ev.clientY); cur.pts.push([x-o[0], y-o[1]]); }
     schedule();
   });
-  const end = () => { cur = null; schedule(); };
+  const end = e => {
+    touches.delete(e.pointerId);
+    if (pan && pan.id === e.pointerId) pan = null;
+    if (cur && cur.id === e.pointerId) { cur = null; schedule(); }
+  };
   cv.addEventListener('pointerup', end);
   cv.addEventListener('pointercancel', end);
-  cv.addEventListener('pointerleave', () => { if (mode === 'eraser') ring.hidden = true; });
+  cv.addEventListener('pointerleave', e => { if (mode === 'eraser' && e.pointerType === 'mouse') ring.hidden = true; });
   cv.addEventListener('pointerenter', () => { if (mode === 'eraser') ring.hidden = false; });
+  // iOS：擋掉長按放大鏡與選字
+  cv.addEventListener('touchstart', e => { if (mode !== 'none') e.preventDefault(); }, {passive:false});
   // 畫筆模式下滾輪仍可捲動頁面
   cv.addEventListener('wheel', e => { window.scrollBy(e.deltaX, e.deltaY); }, {passive:true});
+
+  // 聚光燈：滑鼠跟著游標；平板用手指或筆拖曳光圈
+  function syncSpotTouch(){ spot.classList.toggle('drag', spotOn && mode === 'none' && touchy); }
+  spot.addEventListener('pointerdown', e => { e.preventDefault(); try { spot.setPointerCapture(e.pointerId); } catch (_) {} moveSpot(e.clientX, e.clientY); });
+  spot.addEventListener('pointermove', e => { if (e.buttons || e.pointerType !== 'mouse') moveSpot(e.clientX, e.clientY); });
+  spot.addEventListener('touchstart', e => e.preventDefault(), {passive:false});
+  window.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' && !touchy) { touchy = true; syncSpotTouch(); } if (e.pointerType === 'pen') penSeen = true; }, {passive:true, capture:true});
+  window.addEventListener('pointermove', e => {
+    if (!spotOn || e.pointerType !== 'mouse' || e.target.closest?.('.tools')) return;
+    moveSpot(e.clientX, e.clientY);
+  }, {passive:true});
 
   function setMode(m){
     mode = m;
@@ -807,13 +881,18 @@ sup{font-size:.7em;line-height:0}
     document.getElementById('pen-opts').hidden = m !== 'pen';
     cv.classList.toggle('on', m !== 'none');
     cv.classList.toggle('erase', m === 'eraser');
-    ring.hidden = m !== 'eraser';
+    document.documentElement.classList.toggle('drawing', m !== 'none');
+    ring.hidden = m !== 'eraser' || touchy;
+    cur = null; pan = null; touches.clear();
+    syncSpotTouch();
   }
   function setSpot(on){
     spotOn = on;
     spot.hidden = !on;
     document.getElementById('spot-btn').setAttribute('aria-pressed', on);
     document.getElementById('spot-opts').hidden = !on;
+    if (on) { const r = spot.getBoundingClientRect(); spot.style.setProperty('--x', r.width/2 + 'px'); spot.style.setProperty('--y', r.height/2 + 'px'); }
+    syncSpotTouch();
   }
   function undo(){
     const h = history.pop(); if (!h) return;
@@ -847,12 +926,6 @@ sup{font-size:.7em;line-height:0}
     else if (b.id === 'clear-btn') clearAll();
   });
 
-  window.addEventListener('pointermove', e => {
-    if (!spotOn || e.target.closest?.('.tools')) return;
-    spot.style.setProperty('--x', e.clientX + 'px');
-    spot.style.setProperty('--y', e.clientY + 'px');
-  }, {passive:true});
-
   document.addEventListener('keydown', e => {
     const t = e.target;
     if (t.closest && t.closest('input, textarea, select, [contenteditable]')) return;
@@ -865,9 +938,12 @@ sup{font-size:.7em;line-height:0}
     else if (k === 'escape') { setMode('none'); setSpot(false); }
   });
 
+  const remeasure = () => { box = null; schedule(); };
   window.addEventListener('scroll', schedule, {passive:true});
-  window.addEventListener('resize', schedule);
-  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
+  window.addEventListener('resize', remeasure);
+  window.addEventListener('orientationchange', remeasure);
+  if (window.visualViewport) { visualViewport.addEventListener('resize', remeasure); visualViewport.addEventListener('scroll', remeasure); }
+  if ('ResizeObserver' in window) { const ro = new ResizeObserver(remeasure); ro.observe(document.body); ro.observe(cv); }
   new MutationObserver(schedule).observe(document.getElementById('main'), {childList:true});
   window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', schedule);
   new MutationObserver(schedule).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
