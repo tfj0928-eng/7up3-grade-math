@@ -171,6 +171,21 @@ sup{font-size:.7em;line-height:0}
 .grp-tag{font-size:12.5px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 8px;line-height:22px}
 .grp-head{font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:8px;padding:6px 12px;margin-top:4px}
 .q.in-grp{border-left:4px solid var(--accent)}
+.anim-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.anim{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:var(--accent);color:var(--surface);font-family:var(--f-body);font-size:16px;font-weight:700;text-decoration:none}
+.anim svg{width:18px;height:18px;fill:currentColor}
+.anim:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ed-field{display:grid;gap:4px}
+.ed-lab{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted);font-weight:500}
+.ed-mini{border:1px solid var(--accent);color:var(--accent);background:var(--surface);border-radius:999px;height:30px;padding:0 12px;font-size:13.5px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;white-space:nowrap}
+.ed-mini:focus-within,.ed-mini:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ed-dellink{border-color:var(--pen);color:var(--pen)}
+.ed-form label.ed-mini{display:inline-flex;color:var(--accent);font-size:13.5px}
+.ed-figline{font-size:12.5px;color:var(--muted);min-height:1em}
+.ed-links{display:grid;gap:8px}
+.ed-link{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px;align-items:center}
+@media (max-width:700px){.ed-link{grid-template-columns:minmax(0,1fr)}}
+.ed-note{margin:0;font-size:12.5px;color:var(--muted)}
 .edited-tag{font-size:12px;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 6px;line-height:20px}
 #edit-mode[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
 .q.editing{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
@@ -346,7 +361,7 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
   function fig(f, key, si){
     const showOrig = flipped.has(key) || !f.redraw;
     const e = showOrig ? f.orig : f.redraw;
-    const src = (bundles[si] || {})[e.src] || '';
+    const src = e.asset ? '/_blob/' + e.asset : e.data ? e.data : ((bundles[si] || {})[e.src] || '');
     const w = Math.round((e.w || 300) * 1.25);
     const sw = f.orig && f.redraw ? `<button class="figsw" data-fk="${key}">${showOrig ? '看重繪圖' : '看原圖'}</button>` : '';
     return `<figure class="fig"><img src="${src}" alt="${showOrig ? '原圖' : '重繪圖'}" style="width:${w}px">${sw}<span class="figlab">${showOrig ? '原圖' : '重繪'}</span></figure>`;
@@ -395,14 +410,23 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
       <div class="ans" ${open ? '' : 'hidden'}>
         <div class="a"><span class="lab">答案</span>${q.answer}</div>
         ${q.exp.length ? '<div class="exp-lab">解析</div>' + blocks(q.exp, q, 'e') : ''}
+        ${linksHTML(q)}
         ${tips}
       </div>
     </article>`;
   }
 
 
+  // 解答區的動畫解析網址（只接受 http/https）
+  const safeUrl = u => /^https?:\/\/\S+$/i.test((u || '').trim()) ? u.trim() : '';
+  function linksHTML(q){
+    const ls = (q.links || []).filter(l => safeUrl(l.u));
+    if (!ls.length) return '';
+    return '<div class="anim-links">' + ls.map(l => `<a class="anim" href="${esc(safeUrl(l.u))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>${esc(l.t || '動畫解析')}</a>`).join('') + '</div>';
+  }
+
   // ── 編修：把題目轉成好打的文字，存回 edits.json ──
-  let EDITS = {}, canEdit = false, artifactApi = null, dbApi = null, editMode = false;
+  let EDITS = {}, canEdit = false, artifactApi = null, dbApi = null, assetsApi = null, editMode = false;
   const editing = new Set();
   function nodeText(n){
     if (n.nodeType === 3) return n.nodeValue;
@@ -428,15 +452,26 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
     h = h.replace(/[＿_]{3,}/g, '<span class="blank"></span>');
     return h;
   }
-  const FIGRE = /^［圖(\d+)］$/;
+  const FIGRE = /^［圖\s*(\d+)(?:\s*寬\s*(\d+))?\s*］$/;
+  const editFigs = new Map();   // 題號 → {stem:[圖], exp:[圖]}，編修時上傳的新圖會加在後面
+  const figsOf = list => list.filter(b => b.type === 'fig');
+  function figW(f){ const e = f.v.orig || f.v.redraw || {}; return Math.round((e.w || 300) * 1.25); }
   function blocksToText(list){ let n = 0; return list.map(b => b.type === 'fig' ? `［圖${++n}］` : toText(b.v)).join('\n'); }
-  function textToBlocks(t, orig){
-    const figs = orig.filter(b => b.type === 'fig');
+  function textToBlocks(t, figs){
     return t.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
       const m = l.match(FIGRE);
-      if (m && figs[+m[1] - 1]) return figs[+m[1] - 1];
+      if (m && figs[+m[1] - 1]) {
+        const f = figs[+m[1] - 1];
+        if (!m[2]) return f;
+        const c = JSON.parse(JSON.stringify(f)), W = Math.max(60, Math.min(1200, +m[2]));
+        for (const k of ['orig', 'redraw']) if (c.v[k]) c.v[k].w = Math.round(W / 1.25);
+        return c;
+      }
       return {type: 'p', v: fromText(l)};
     });
+  }
+  function figList(figs){
+    return figs.length ? '<span class="ed-figs">' + figs.map((f, i) => `［圖${i + 1}］${figW(f)}px`).join('　') + '</span>' : '';
   }
   const TIPTAGS = ['口訣', '記憶法', '易錯提醒'];
   function editorCard(q){
@@ -451,16 +486,19 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
         <span class="edited-tag">編修中</span>
       </div>
       <div class="ed-form">
-        <p class="ed-help">一行是一段。分數寫 <code>{3/4}</code>，帶分數寫 <code>2{1/3}</code>；粗體 <code>**字**</code>；填空線 <code>＿＿＿</code>；線段 <code>‾AB‾</code>。<code>［圖1］</code> 代表圖片位置，可以上下移動或刪除。</p>
-        <label>題目<textarea data-f="stem" rows="${Math.min(10, q.stem.length + 2)}">${esc(blocksToText(q.stem))}</textarea></label>
+        <p class="ed-help">一行是一段。分數寫 <code>{3/4}</code>，帶分數寫 <code>2{1/3}</code>；次方 <code>x^{2}</code>；粗體 <code>**字**</code>；填空線 <code>＿＿＿</code>；線段 <code>‾AB‾</code>。<code>［圖1］</code> 代表圖片位置，可以上下移動或刪除；寫成 <code>［圖1 寬300］</code> 可調整顯示寬度。</p>
+        <div class="ed-field"><div class="ed-lab">題目${upBtn('stem')}</div><textarea data-f="stem" aria-label="題目" rows="${Math.min(12, q.stem.length + 3)}">${esc(blocksToText(q.stem))}</textarea><div class="ed-figline" data-figs="stem">${figList(figsOf(q.stem))}</div></div>
         ${textOpts ? `<label>選項（一行一個，開頭保留 ①②③④）<textarea data-f="options" rows="${q.options.length}">${esc(q.options.map(o => o.k + toText(o.t)).join('\n'))}</textarea></label>` : ''}
         <div class="ed-two">
-          <label>答案<textarea data-f="answer" rows="2">${esc(toText(q.answer))}</textarea></label>
+          <label>答案（可以寫多行）<textarea data-f="answer" rows="3">${esc(toText(q.answer))}</textarea></label>
           <label>難度<select data-f="diff">${['易', '中', '難'].map(d => `<option ${d === q.diff ? 'selected' : ''}>${d}</option>`).join('')}</select></label>
         </div>
         <label>考點<input data-f="point" value="${esc(q.point)}"></label>
-        <label>解析<textarea data-f="exp" rows="${Math.min(10, q.exp.length + 2)}">${esc(blocksToText(q.exp))}</textarea></label>
-        <div class="ed-tips">${TIPTAGS.map(t => `<label>${t}<input data-f="tip-${t}" value="${tip(t)}"></label>`).join('')}</div>
+        <div class="ed-field"><div class="ed-lab">解析${upBtn('exp')}</div><textarea data-f="exp" aria-label="解析" rows="${Math.min(12, q.exp.length + 3)}">${esc(blocksToText(q.exp))}</textarea><div class="ed-figline" data-figs="exp">${figList(figsOf(q.exp))}</div></div>
+        <div class="ed-field"><div class="ed-lab">動畫解析網址<button type="button" class="ed-mini ed-addlink">＋ 新增網址</button></div>
+          <div class="ed-links">${(q.links || []).map(linkRow).join('')}</div>
+          <p class="ed-note">不需要就不用加。學生看答案時，解析下方會出現按鈕，點了在新分頁打開。</p></div>
+        <div class="ed-tips">${TIPTAGS.map(t => `<label>${t}<textarea data-f="tip-${t}" rows="2">${tip(t)}</textarea></label>`).join('')}</div>
         <div class="ed-acts">
           <button class="ed-save">儲存</button>
           <button class="ed-cancel">取消</button>
@@ -471,15 +509,19 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
       </div>
     </article>`;
   }
+  function upBtn(f){ return `<label class="ed-mini ed-up">＋ 上傳圖片<input type="file" accept="image/*" data-up="${f}" hidden></label>`; }
+  function linkRow(l){ l = l || {}; return `<div class="ed-link"><input class="ed-lt" placeholder="按鈕文字（例：動畫解析）" value="${esc(l.t || '')}"><input class="ed-lu" type="url" inputmode="url" placeholder="https://…" value="${esc(l.u || '')}"><button type="button" class="ed-mini ed-dellink" aria-label="刪除這個網址">刪除</button></div>`; }
   function readForm(art, q){
     const v = f => art.querySelector(`[data-f="${f}"]`);
-    const base = q._orig || q;
+    const ef = editFigs.get(q.id) || {stem: figsOf(q.stem), exp: figsOf(q.exp)};
+    const links = [...art.querySelectorAll('.ed-link')].map(r => ({t: r.querySelector('.ed-lt').value.trim(), u: r.querySelector('.ed-lu').value.trim()})).filter(l => l.u);
     const fields = {
-      stem: textToBlocks(v('stem').value, base.stem),
+      links,
+      stem: textToBlocks(v('stem').value, ef.stem),
       answer: v('answer').value.trim().split('\n').map(fromText).filter(Boolean).join('<br>'),
       diff: v('diff').value,
       point: v('point').value.trim(),
-      exp: textToBlocks(v('exp').value, base.exp),
+      exp: textToBlocks(v('exp').value, ef.exp),
       tips: [...TIPTAGS.map(t => ({tag: t, v: fromText(v('tip-' + t).value)})).filter(t => t.v),
              ...q.tips.filter(t => !TIPTAGS.includes(t.tag))],
     };
@@ -497,9 +539,9 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
     const tmp = Object.assign({}, q, readForm(art, q));
     const opts = tmp.options && !tmp.options[0].pic ? '<div class="opts" style="--cols:1">' + tmp.options.map(o => `<div class="opt"><span class="k">${o.k}</span><span class="t">${o.t}</span></div>`).join('') + '</div>' : '';
     art.querySelector('.ed-pv').innerHTML = stemHTML(tmp) + opts +
-      `<div class="ans"><div class="a"><span class="lab">答案</span>${tmp.answer}</div>${tmp.exp.length ? '<div class="exp-lab">解析</div>' + blocks(tmp.exp, tmp, 'e') : ''}</div>`;
+      `<div class="ans"><div class="a"><span class="lab">答案</span>${tmp.answer}</div>${tmp.exp.length ? '<div class="exp-lab">解析</div>' + blocks(tmp.exp, tmp, 'e') : ''}${linksHTML(tmp)}</div>`;
   }
-  function snapshot(q){ return JSON.parse(JSON.stringify({stem: q.stem, options: q.options, answer: q.answer, exp: q.exp, tips: q.tips, point: q.point, diff: q.diff})); }
+  function snapshot(q){ return JSON.parse(JSON.stringify({stem: q.stem, options: q.options, answer: q.answer, exp: q.exp, tips: q.tips, point: q.point, diff: q.diff, links: q.links || []})); }
   function applyOne(q, fields){ if (!q._orig) q._orig = snapshot(q); Object.assign(q, fields); q._edited = true; q._hay = null; }
   function applyEdits(){ for (const [id, e] of Object.entries(EDITS)) { const q = QB(id); if (q && e && e.fields) applyOne(q, e.fields); } }
   // 存檔：先寫進頁面資料庫（公開分享時也能存），再嘗試寫進 edits.json（未登入的訪客也看得到）
@@ -648,12 +690,14 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
     const art = t.closest('.q');
     if (!art) return;
     const id = +art.dataset.id, q = QB(id);
-    if (t.classList.contains('edit-btn')) { editing.add(id); rerender(art, q); return; }
-    if (t.classList.contains('ed-cancel')) { editing.delete(id); rerender(art, q); return; }
+    if (t.classList.contains('edit-btn')) { editFigs.set(id, {stem: figsOf(q.stem), exp: figsOf(q.exp)}); editing.add(id); rerender(art, q); return; }
+    if (t.classList.contains('ed-cancel')) { editing.delete(id); editFigs.delete(id); rerender(art, q); return; }
+    if (t.classList.contains('ed-addlink')) { art.querySelector('.ed-links').insertAdjacentHTML('beforeend', linkRow({t: '動畫解析'})); const r = art.querySelector('.ed-link:last-child .ed-lu'); if (r) r.focus(); preview(art); return; }
+    if (t.classList.contains('ed-dellink')) { t.closest('.ed-link').remove(); preview(art); return; }
     if (t.classList.contains('ed-save')) {
       const fields = readForm(art, q);
       const next = Object.assign({}, EDITS, {[id]: {fields, at: new Date().toISOString()}});
-      saveEdits(next, art, id, fields).then(ok => { if (ok) { applyOne(q, fields); editing.delete(id); rerender(art, q); } });
+      saveEdits(next, art, id, fields).then(ok => { if (ok) { applyOne(q, fields); editing.delete(id); editFigs.delete(id); rerender(art, q); } });
       return;
     }
     if (t.classList.contains('ed-revert')) {
@@ -676,6 +720,52 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
     if (editing.has(q.id)) { preview(fresh); const ta = fresh.querySelector('textarea'); if (ta) ta.focus({preventScroll: true}); }
     else fitOpts();
   }
+  // 上傳圖片：縮到最長邊 1600px 再存，插入［圖N］到游標所在行
+  function shrink(file){
+    return new Promise((res, rej) => {
+      const img = new Image(), url = URL.createObjectURL(file);
+      img.onload = () => {
+        const s = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+        const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        c.toBlob(b => b ? res({blob: b, w: c.width, h: c.height}) : rej(new Error('encode')), 'image/jpeg', 0.86);
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); rej(new Error('decode')); };
+      img.src = url;
+    });
+  }
+  const toDataUrl = blob => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
+  document.addEventListener('change', async e => {
+    const inp = e.target.closest('input[data-up]'); if (!inp || !inp.files || !inp.files[0]) return;
+    const art = inp.closest('.q.editing'), f = inp.dataset.up, id = +art.dataset.id, q = QB(id);
+    const st = art.querySelector('.ed-status'), ta = art.querySelector(`[data-f="${f}"]`);
+    const file = inp.files[0]; inp.value = '';
+    st.className = 'ed-status'; st.textContent = '圖片上傳中…';
+    try {
+      const {blob, w, h} = await shrink(file);
+      const disp = Math.min(w / (window.devicePixelRatio > 1 ? 2 : 1), 420);
+      const e2 = {w: Math.round(disp / 1.25), ar: +(w / h).toFixed(3)};
+      if (assetsApi) { const r = await assetsApi.upload(blob, {type: 'image/jpeg'}); e2.asset = r.id; }
+      else if (blob.size < 180000) e2.data = await toDataUrl(blob);
+      else throw Object.assign(new Error('big'), {code: 'too_large_inline'});
+      const ef = editFigs.get(id) || {stem: figsOf(q.stem), exp: figsOf(q.exp)}; editFigs.set(id, ef);
+      ef[f].push({type: 'fig', v: {orig: e2}});
+      const n = ef[f].length, token = `［圖${n}］`;
+      const pos = ta.selectionEnd ?? ta.value.length, lineEnd = ta.value.indexOf('\n', pos);
+      const at = lineEnd < 0 ? ta.value.length : lineEnd;
+      ta.value = ta.value.slice(0, at) + (ta.value && at > 0 ? '\n' : '') + token + ta.value.slice(at);
+      art.querySelector(`[data-figs="${f}"]`).innerHTML = figList(ef[f]);
+      st.textContent = `已插入${token}，記得按「儲存」。`;
+      preview(art);
+    } catch (err) {
+      st.className = 'ed-status err';
+      st.textContent = err && err.code === 'too_large' ? '圖片太大了，請換小一點的圖。'
+        : err && err.code === 'too_large_inline' ? '這張圖太大，目前無法上傳，請先縮小圖片再試一次。'
+        : err && err.code === 'rate_limited' ? '上傳太頻繁，請稍等幾秒再試。'
+        : '圖片沒有上傳成功，請再試一次。';
+    }
+  });
   let pvT;
   document.addEventListener('input', e => { const art = e.target.closest('.q.editing'); if (!art) return; clearTimeout(pvT); pvT = setTimeout(() => preview(art), 250); });
   function setOpen(art, id, open){
@@ -695,8 +785,8 @@ html.drawing,html.drawing body{-webkit-user-select:none;user-select:none;-webkit
     (async () => {
       if (!window.claude || !window.claude.use) return;
       try {
-        const [u, a, db] = await Promise.all([window.claude.use('user'), window.claude.use('artifact'), window.claude.use('db')]);
-        dbApi = db;
+        const [u, a, db, as] = await Promise.all([window.claude.use('user'), window.claude.use('artifact'), window.claude.use('db'), window.claude.use('assets')]);
+        dbApi = db; assetsApi = as;
         if (db) {
           // 在資料庫裡的編修（公開分享期間存的）蓋過 edits.json
           const snap = await db.collection('edits').get();
