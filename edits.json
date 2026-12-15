@@ -682,7 +682,17 @@
   }
  },
  "456": {
+  "at": "2026-12-01T10:43:19.989Z",
   "fields": {
+   "answer": "28",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離 d 公里：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">4</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">7</span></span></span>＝11，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11d</span><span class=\"fd\">28</span></span></span>＝11，d＝28。"
+    }
+   ],
+   "point": "上山下山的行程",
    "stem": [
     {
      "type": "p",
@@ -701,15 +711,6 @@
      "v": "則山路的距離為<span class=\"blank\"></span>公里。"
     }
    ],
-   "answer": "28",
-   "diff": "中",
-   "point": "上山下山的行程",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設距離 d 公里：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">4</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">7</span></span></span>＝11，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">11d</span><span class=\"fd\">28</span></span></span>＝11，d＝28。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -724,50 +725,17 @@
      "v": "山路一樣長，速率不同"
     }
    ]
-  },
-  "at": "2026-12-01T10:43:19.989Z"
+  }
  },
  "457": {
+  "at": "2026-12-01T10:43:12.273Z",
   "fields": {
-   "stem": [
-    {
-     "type": "p",
-     "v": "貓貓上山採藥，上山、下山的路徑相同，"
-    },
-    {
-     "type": "p",
-     "v": "來回共需要 5 小時，"
-    },
-    {
-     "type": "p",
-     "v": "如果貓貓上山每小時可走 4 公里，"
-    },
-    {
-     "type": "p",
-     "v": "下山每小時可走 6 公里，則這條山路長多少公里？"
-    }
-   ],
    "answer": "④",
    "diff": "中",
-   "point": "行程問題（往返時間）",
    "exp": [
     {
      "type": "p",
      "v": "設山路長 x 公里，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">4</span></span></span> + <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">6</span></span></span> = 5，通分得 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">5x</span><span class=\"fd\">12</span></span></span> = 5，x = 12。"
-    }
-   ],
-   "tips": [
-    {
-     "tag": "口訣",
-     "v": "上山時間＋下山時間＝總時間"
-    },
-    {
-     "tag": "記憶法",
-     "v": "x/4＋x/6＝5"
-    },
-    {
-     "tag": "易錯提醒",
-     "v": "不能用平均速率 5 計算"
     }
    ],
    "options": [
@@ -787,12 +755,54 @@
      "k": "④",
      "t": "12 公里"
     }
+   ],
+   "point": "行程問題（往返時間）",
+   "stem": [
+    {
+     "type": "p",
+     "v": "貓貓上山採藥，上山、下山的路徑相同，"
+    },
+    {
+     "type": "p",
+     "v": "來回共需要 5 小時，"
+    },
+    {
+     "type": "p",
+     "v": "如果貓貓上山每小時可走 4 公里，"
+    },
+    {
+     "type": "p",
+     "v": "下山每小時可走 6 公里，則這條山路長多少公里？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "上山時間＋下山時間＝總時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "x/4＋x/6＝5"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "不能用平均速率 5 計算"
+    }
    ]
-  },
-  "at": "2026-12-01T10:43:12.273Z"
+  }
  },
  "458": {
+  "at": "2026-12-01T10:43:01.253Z",
   "fields": {
+   "answer": "上山所走的時間（小時）",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "山路長相同：上山 3x 公里，下山 4(18−x) 公里，因此 x 為上山所花的時間（小時）。"
+    }
+   ],
+   "point": "行程問題的未知數意義",
    "stem": [
     {
      "type": "p",
@@ -815,15 +825,6 @@
      "v": "請問式中 x 代表什麼？"
     }
    ],
-   "answer": "上山所走的時間（小時）",
-   "diff": "中",
-   "point": "行程問題的未知數意義",
-   "exp": [
-    {
-     "type": "p",
-     "v": "山路長相同：上山 3x 公里，下山 4(18−x) 公里，因此 x 為上山所花的時間（小時）。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -838,10 +839,10 @@
      "v": "x 不是山路長度"
     }
    ]
-  },
-  "at": "2026-12-01T10:43:01.253Z"
+  }
  },
  "459": {
+  "at": "2026-12-01T10:42:46.398Z",
   "fields": {
    "answer": "④",
    "diff": "中",
@@ -910,46 +911,17 @@
      "v": "8:00 到 16:30 是 8.5 小時"
     }
    ]
-  },
-  "at": "2026-12-01T10:42:46.398Z"
+  }
  },
  "460": {
+  "at": "2026-12-01T10:42:32.714Z",
   "fields": {
-   "stem": [
-    {
-     "type": "p",
-     "v": "小樂每天放學後都會沿著同一條自行車道騎車來回運動。"
-    },
-    {
-     "type": "p",
-     "v": "已知他去程每小時可騎 12 公里，回程每小時可騎 18 公里，"
-    },
-    {
-     "type": "p",
-     "v": "若去程與回程所花的時間相差 20 分鐘，則這條自行車道的長度為多少公里？"
-    }
-   ],
    "answer": "③",
    "diff": "中",
-   "point": "行程問題",
    "exp": [
     {
      "type": "p",
      "v": "設長度 d 公里，時間差 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">12</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">18</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>，即 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">36</span></span></span>＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>，得 d＝12。選 ③。"
-    }
-   ],
-   "tips": [
-    {
-     "tag": "口訣",
-     "v": "時間差：慢的時間−快的時間"
-    },
-    {
-     "tag": "記憶法",
-     "v": "d/12−d/18＝1/3"
-    },
-    {
-     "tag": "易錯提醒",
-     "v": "20 分鐘要化成 1/3 小時"
     }
    ],
    "options": [
@@ -969,12 +941,50 @@
      "k": "④",
      "t": "18 公里"
     }
+   ],
+   "point": "行程問題",
+   "stem": [
+    {
+     "type": "p",
+     "v": "小樂每天放學後都會沿著同一條自行車道騎車來回運動。"
+    },
+    {
+     "type": "p",
+     "v": "已知他去程每小時可騎 12 公里，回程每小時可騎 18 公里，"
+    },
+    {
+     "type": "p",
+     "v": "若去程與回程所花的時間相差 20 分鐘，則這條自行車道的長度為多少公里？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "時間差：慢的時間−快的時間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "d/12−d/18＝1/3"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "20 分鐘要化成 1/3 小時"
+    }
    ]
-  },
-  "at": "2026-12-01T10:42:32.714Z"
+  }
  },
  "461": {
+  "at": "2026-12-01T10:42:23.961Z",
   "fields": {
+   "answer": "24",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離為 D 公分，伸出時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>，縮回時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span> = 5，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5D</span><span class=\"fd\">24</span></span></span> = 5，D = 24。"
+    }
+   ],
+   "point": "行程與距離（蝦蟆吐舌）",
    "stem": [
     {
      "type": "p",
@@ -993,15 +1003,6 @@
      "v": "（癩蝦蟆一次吞食兩蟲，且所花時間僅為舌頭吐縮時間和，不計吞蟲時間）"
     }
    ],
-   "answer": "24",
-   "diff": "難",
-   "point": "行程與距離（蝦蟆吐舌）",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設距離為 D 公分，伸出時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>，縮回時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">12</span></span></span>+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">D</span><span class=\"fd\">8</span></span></span> = 5，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">5D</span><span class=\"fd\">24</span></span></span> = 5，D = 24。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1016,11 +1017,20 @@
      "v": "兩段距離一樣，速率不同"
     }
    ]
-  },
-  "at": "2026-12-01T10:42:23.961Z"
+  }
  },
  "462": {
+  "at": "2026-12-01T10:44:16.950Z",
   "fields": {
+   "answer": "(1) <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span>＝3；(2) 22.4 公里",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "(1) 去程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span> 小時，回程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span> 小時，合計 3 小時。(2) 解得 x＝11.2 公里，來回共 22.4 公里。"
+    }
+   ],
+   "point": "來回行程的列式與計算",
    "stem": [
     {
      "type": "p",
@@ -1043,15 +1053,6 @@
      "v": "(2) 承上，請問華華來回一共快走了幾公里？"
     }
    ],
-   "answer": "(1) <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span>＝3；(2) 22.4 公里",
-   "diff": "難",
-   "point": "來回行程的列式與計算",
-   "exp": [
-    {
-     "type": "p",
-     "v": "(1) 去程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">7</span></span></span> 小時，回程時間 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">x</span><span class=\"fd\">8</span></span></span> 小時，合計 3 小時。(2) 解得 x＝11.2 公里，來回共 22.4 公里。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1066,11 +1067,38 @@
      "v": "問來回共幾公里，答案要乘 2"
     }
    ]
-  },
-  "at": "2026-12-01T10:44:16.950Z"
+  }
  },
  "463": {
+  "at": "2026-12-01T10:43:31.715Z",
   "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小林回校花 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> 小時，此時隊伍走了 1 + 6 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> 公里。設追趕時間 t 小時：8t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> + 6t，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span>。追上點距學校 8 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span> = 7 公里，距山頂 2 公里，故總路程為 7 + 2 = 9 公里，選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "5 公里"
+    },
+    {
+     "k": "②",
+     "t": "6 公里"
+    },
+    {
+     "k": "③",
+     "t": "8 公里"
+    },
+    {
+     "k": "④",
+     "t": "9 公里"
+    }
+   ],
+   "point": "行程問題（追及）",
    "stem": [
     {
      "type": "p",
@@ -1101,15 +1129,6 @@
      "v": "求學校到山頂的路程為多少公里？"
     }
    ],
-   "answer": "④",
-   "diff": "中",
-   "point": "行程問題（追及）",
-   "exp": [
-    {
-     "type": "p",
-     "v": "小林回校花 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> 小時，此時隊伍走了 1 + 6 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> 公里。設追趕時間 t 小時：8t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">4</span></span></span> + 6t，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span>。追上點距學校 8 × <span class=\"m\"><span class=\"frac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span></span> = 7 公里，距山頂 2 公里，故總路程為 7 + 2 = 9 公里，選 ④。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1123,30 +1142,39 @@
      "tag": "易錯提醒",
      "v": "最後要加上距離山頂的 2 公里"
     }
+   ]
+  }
+ },
+ "464": {
+  "at": "2026-12-01T10:43:42.330Z",
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小芬先跑 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span> = 2 公里。設小德出發 t 小時追上：12t = 8(t+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>)，4t = 2，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>，選 ①。"
+    }
    ],
    "options": [
     {
      "k": "①",
-     "t": "5 公里"
+     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>"
     },
     {
      "k": "②",
-     "t": "6 公里"
+     "t": "1"
     },
     {
      "k": "③",
-     "t": "8 公里"
+     "t": "2"
     },
     {
      "k": "④",
-     "t": "9 公里"
+     "t": "3"
     }
-   ]
-  },
-  "at": "2026-12-01T10:43:31.715Z"
- },
- "464": {
-  "fields": {
+   ],
+   "point": "追及問題",
    "stem": [
     {
      "type": "p",
@@ -1169,15 +1197,6 @@
      "v": "小德出發多少小時能追上小芬？"
     }
    ],
-   "answer": "①",
-   "diff": "中",
-   "point": "追及問題",
-   "exp": [
-    {
-     "type": "p",
-     "v": "小芬先跑 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span> = 2 公里。設小德出發 t 小時追上：12t = 8(t+<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>)，4t = 2，t = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>，選 ①。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1191,30 +1210,39 @@
      "tag": "易錯提醒",
      "v": "15 分鐘要化成 1/4 小時"
     }
+   ]
+  }
+ },
+ "465": {
+  "at": "2026-12-01T10:44:26.927Z",
+  "fields": {
+   "answer": "①",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "甲先跑 15 分鐘，領先 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>＝2 公里。兩人速率差 2 公里/小時，追上需 2÷2＝1 小時＝60 分鐘。選 ①。"
+    }
    ],
    "options": [
     {
      "k": "①",
-     "t": "<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span></span>"
+     "t": "60 分鐘"
     },
     {
      "k": "②",
-     "t": "1"
+     "t": "45 分鐘"
     },
     {
      "k": "③",
-     "t": "2"
+     "t": "30 分鐘"
     },
     {
      "k": "④",
-     "t": "3"
+     "t": "15 分鐘"
     }
-   ]
-  },
-  "at": "2026-12-01T10:43:42.330Z"
- },
- "465": {
-  "fields": {
+   ],
+   "point": "追及問題",
    "stem": [
     {
      "type": "p",
@@ -1237,15 +1265,6 @@
      "v": "請問乙出發多久後能追上甲？"
     }
    ],
-   "answer": "①",
-   "diff": "中",
-   "point": "追及問題",
-   "exp": [
-    {
-     "type": "p",
-     "v": "甲先跑 15 分鐘，領先 8×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span></span>＝2 公里。兩人速率差 2 公里/小時，追上需 2÷2＝1 小時＝60 分鐘。選 ①。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1259,30 +1278,21 @@
      "tag": "易錯提醒",
      "v": "答案要換成分鐘"
     }
-   ],
-   "options": [
-    {
-     "k": "①",
-     "t": "60 分鐘"
-    },
-    {
-     "k": "②",
-     "t": "45 分鐘"
-    },
-    {
-     "k": "③",
-     "t": "30 分鐘"
-    },
-    {
-     "k": "④",
-     "t": "15 分鐘"
-    }
    ]
-  },
-  "at": "2026-12-01T10:44:26.927Z"
+  }
  },
  "466": {
+  "at": "2026-12-01T10:44:35.891Z",
   "fields": {
+   "answer": "27",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設 A、B 距離 D 公尺。甲遇乙：t₁＝D÷(100＋80)，甲遇丙：t₂＝D÷(100＋60)。t₂－t₁＝3，D(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">160</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">180</span></span></span>)＝3，D＝4320，t₂＝4320÷160＝27 分鐘。"
+    }
+   ],
+   "point": "追及相遇時間",
    "stem": [
     {
      "type": "p",
@@ -1301,15 +1311,6 @@
      "v": "試問甲與丙是出發<span class=\"blank\"></span>分鐘後相遇。"
     }
    ],
-   "answer": "27",
-   "diff": "中",
-   "point": "追及相遇時間",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設 A、B 距離 D 公尺。甲遇乙：t₁＝D÷(100＋80)，甲遇丙：t₂＝D÷(100＋60)。t₂－t₁＝3，D(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">160</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">180</span></span></span>)＝3，D＝4320，t₂＝4320÷160＝27 分鐘。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1324,11 +1325,20 @@
      "v": "遇乙和遇丙速率和不同"
     }
    ]
-  },
-  "at": "2026-12-01T10:44:35.891Z"
+  }
  },
  "467": {
+  "at": "2026-12-01T10:44:46.086Z",
   "fields": {
+   "answer": "20 分鐘",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "小芬先跑 10 分鐘（<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>小時）領先 6×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>＝1 公里。設阿德出發 t 小時追上：9t＝6(t＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>)，3t＝1，t＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>小時＝20 分鐘。"
+    }
+   ],
+   "point": "追及問題",
    "stem": [
     {
      "type": "p",
@@ -1351,15 +1361,6 @@
      "v": "阿德出發多久後能追上小芬？"
     }
    ],
-   "answer": "20 分鐘",
-   "diff": "難",
-   "point": "追及問題",
-   "exp": [
-    {
-     "type": "p",
-     "v": "小芬先跑 10 分鐘（<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>小時）領先 6×<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>＝1 公里。設阿德出發 t 小時追上：9t＝6(t＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">6</span></span></span>)，3t＝1，t＝<span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">3</span></span></span>小時＝20 分鐘。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1374,11 +1375,20 @@
      "v": "答案 1/3 小時＝20 分鐘"
     }
    ]
-  },
-  "at": "2026-12-01T10:44:46.086Z"
+  }
  },
  "468": {
+  "at": "2026-12-01T10:44:57.677Z",
   "fields": {
+   "answer": "20 公里",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "反方向出發，相遇時兩人合騎的路程恰為環狀線全長 20 公里。"
+    }
+   ],
+   "point": "環狀自行車道的相遇問題",
    "stem": [
     {
      "type": "p",
@@ -1404,20 +1414,11 @@
      "type": "fig",
      "v": {
       "orig": {
+       "ar": 1,
        "src": "u33-image17.png",
-       "w": 301,
-       "ar": 1
+       "w": 301
       }
      }
-    }
-   ],
-   "answer": "20 公里",
-   "diff": "中",
-   "point": "環狀自行車道的相遇問題",
-   "exp": [
-    {
-     "type": "p",
-     "v": "反方向出發，相遇時兩人合騎的路程恰為環狀線全長 20 公里。"
     }
    ],
    "tips": [
@@ -1434,11 +1435,38 @@
      "v": "不是各騎一圈"
     }
    ]
-  },
-  "at": "2026-12-01T10:44:57.677Z"
+  }
  },
  "469": {
+  "at": "2026-12-01T10:45:22.824Z",
   "fields": {
+   "answer": "④",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設單程 d 公里，時間差 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">6</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">8</span></span></span> = 0.125 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">24</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，d = 3。選 ④。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "6"
+    },
+    {
+     "k": "②",
+     "t": "5"
+    },
+    {
+     "k": "③",
+     "t": "4"
+    },
+    {
+     "k": "④",
+     "t": "3"
+    }
+   ],
+   "point": "往返速率與時間差",
    "stem": [
     {
      "type": "p",
@@ -1465,15 +1493,6 @@
      "v": "則上、下班的路線單程為多少公里？"
     }
    ],
-   "answer": "④",
-   "diff": "中",
-   "point": "往返速率與時間差",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設單程 d 公里，時間差 <span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">6</span></span></span>－<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">8</span></span></span> = 0.125 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">24</span></span></span> = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">1</span><span class=\"fd\">8</span></span></span>，d = 3。選 ④。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1487,30 +1506,39 @@
      "tag": "易錯提醒",
      "v": "快走比較慢，時間比較長"
     }
+   ]
+  }
+ },
+ "470": {
+  "at": "2026-12-01T10:45:30.422Z",
+  "fields": {
+   "answer": "②",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設距離為 d 公分：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">35</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">45</span></span></span>＝16，d(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">16</span><span class=\"fd\">315</span></span></span>)＝16，d＝315。選 ②。"
+    }
    ],
    "options": [
     {
      "k": "①",
-     "t": "6"
+     "t": "280"
     },
     {
      "k": "②",
-     "t": "5"
+     "t": "315"
     },
     {
      "k": "③",
-     "t": "4"
+     "t": "365"
     },
     {
      "k": "④",
-     "t": "3"
+     "t": "400"
     }
-   ]
-  },
-  "at": "2026-12-01T10:45:22.824Z"
- },
- "470": {
-  "fields": {
+   ],
+   "point": "速率與距離的應用",
    "stem": [
     {
      "type": "p",
@@ -1533,15 +1561,6 @@
      "v": "則此堆高機貨叉底部到頂部的距離為多少公分？"
     }
    ],
-   "answer": "②",
-   "diff": "中",
-   "point": "速率與距離的應用",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設距離為 d 公分：<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">35</span></span></span>＋<span class=\"m\"><span class=\"frac\"><span class=\"fn\">d</span><span class=\"fd\">45</span></span></span>＝16，d(<span class=\"m\"><span class=\"frac\"><span class=\"fn\">16</span><span class=\"fd\">315</span></span></span>)＝16，d＝315。選 ②。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1555,30 +1574,21 @@
      "tag": "易錯提醒",
      "v": "兩段距離相同"
     }
-   ],
-   "options": [
-    {
-     "k": "①",
-     "t": "280"
-    },
-    {
-     "k": "②",
-     "t": "315"
-    },
-    {
-     "k": "③",
-     "t": "365"
-    },
-    {
-     "k": "④",
-     "t": "400"
-    }
    ]
-  },
-  "at": "2026-12-01T10:45:30.422Z"
+  }
  },
  "471": {
+  "at": "2026-12-01T10:45:48.658Z",
   "fields": {
+   "answer": "80 分鐘",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "相遇時間 t = 20÷(8+7) = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">4</span><span class=\"fd\">3</span></span></span> 小時 = 80 分鐘。"
+    }
+   ],
+   "point": "環狀自行車道的相遇時間",
    "stem": [
     {
      "type": "p",
@@ -1604,20 +1614,11 @@
      "type": "fig",
      "v": {
       "orig": {
+       "ar": 1,
        "src": "u33-image17.png",
-       "w": 301,
-       "ar": 1
+       "w": 301
       }
      }
-    }
-   ],
-   "answer": "80 分鐘",
-   "diff": "難",
-   "point": "環狀自行車道的相遇時間",
-   "exp": [
-    {
-     "type": "p",
-     "v": "相遇時間 t = 20÷(8+7) = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">4</span><span class=\"fd\">3</span></span></span> 小時 = 80 分鐘。"
     }
    ],
    "tips": [
@@ -1634,11 +1635,38 @@
      "v": "4/3 小時要換成 80 分鐘"
     }
    ]
-  },
-  "at": "2026-12-01T10:45:48.658Z"
+  }
  },
  "472": {
+  "at": "2026-12-01T10:46:09.151Z",
   "fields": {
+   "answer": "③",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設預計 T 小時，全程 8T 公里。實際前 2 小時跑 16 公里，之後 (T＋1－2) 小時每小時 6 公里，全程 16＋6(T－1)＝6T＋10。8T＝6T＋10，T＝5，全程 40 公里。選 ③。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "5"
+    },
+    {
+     "k": "②",
+     "t": "16"
+    },
+    {
+     "k": "③",
+     "t": "40"
+    },
+    {
+     "k": "④",
+     "t": "42"
+    }
+   ],
+   "point": "跑步的時數應用",
    "stem": [
     {
      "type": "p",
@@ -1665,15 +1693,6 @@
      "v": "試問索龍在此次訓練課程中總共跑多少公里？"
     }
    ],
-   "answer": "③",
-   "diff": "中",
-   "point": "跑步的時數應用",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設預計 T 小時，全程 8T 公里。實際前 2 小時跑 16 公里，之後 (T＋1－2) 小時每小時 6 公里，全程 16＋6(T－1)＝6T＋10。8T＝6T＋10，T＝5，全程 40 公里。選 ③。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1687,30 +1706,21 @@
      "tag": "易錯提醒",
      "v": "實際時間是 T＋1，前 2 小時跑 8"
     }
-   ],
-   "options": [
-    {
-     "k": "①",
-     "t": "5"
-    },
-    {
-     "k": "②",
-     "t": "16"
-    },
-    {
-     "k": "③",
-     "t": "40"
-    },
-    {
-     "k": "④",
-     "t": "42"
-    }
    ]
-  },
-  "at": "2026-12-01T10:46:09.151Z"
+  }
  },
  "474": {
+  "at": "2026-12-01T10:46:23.663Z",
   "fields": {
+   "answer": "12",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "兩人相遇時共走完花崗石階 84 階：3t＋4t＝84，得 t＝12。選 12 秒。"
+    }
+   ],
+   "point": "相遇問題",
    "stem": [
     {
      "type": "p",
@@ -1729,15 +1739,6 @@
      "v": "每秒走 4 階，則＿＿秒後兩人會相遇。"
     }
    ],
-   "answer": "12",
-   "diff": "中",
-   "point": "相遇問題",
-   "exp": [
-    {
-     "type": "p",
-     "v": "兩人相遇時共走完花崗石階 84 階：3t＋4t＝84，得 t＝12。選 12 秒。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1752,11 +1753,38 @@
      "v": "只算花崗石階 84 階，不含大廳 5 階"
     }
    ]
-  },
-  "at": "2026-12-01T10:46:23.663Z"
+  }
  },
  "475": {
+  "at": "2026-12-01T10:46:33.326Z",
   "fields": {
+   "answer": "③",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "氣溫 25℃ 時音速為 331＋0.6×25＝346 公尺/秒，5 秒的距離為 346×5＝1730 公尺。選 ③。"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "346"
+    },
+    {
+     "k": "②",
+     "t": "1580"
+    },
+    {
+     "k": "③",
+     "t": "1730"
+    },
+    {
+     "k": "④",
+     "t": "2405"
+    }
+   ],
+   "point": "音速的應用",
    "stem": [
     {
      "type": "p",
@@ -1779,15 +1807,6 @@
      "v": "則打雷處與皮卡丘相距多少公尺？"
     }
    ],
-   "answer": "③",
-   "diff": "難",
-   "point": "音速的應用",
-   "exp": [
-    {
-     "type": "p",
-     "v": "氣溫 25℃ 時音速為 331＋0.6×25＝346 公尺/秒，5 秒的距離為 346×5＝1730 公尺。選 ③。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -1801,29 +1820,11 @@
      "tag": "易錯提醒",
      "v": "距離＝音速×5 秒"
     }
-   ],
-   "options": [
-    {
-     "k": "①",
-     "t": "346"
-    },
-    {
-     "k": "②",
-     "t": "1580"
-    },
-    {
-     "k": "③",
-     "t": "1730"
-    },
-    {
-     "k": "④",
-     "t": "2405"
-    }
    ]
-  },
-  "at": "2026-12-01T10:46:33.326Z"
+  }
  },
  "514": {
+  "at": "2026-12-01T10:02:47.016Z",
   "fields": {
    "answer": "①",
    "diff": "中",
@@ -1884,10 +1885,10 @@
      "v": "全班人數是 2b＋10"
     }
    ]
-  },
-  "at": "2026-12-01T10:02:47.016Z"
+  }
  },
  "515": {
+  "at": "2026-12-01T10:02:59.049Z",
   "fields": {
    "answer": "①",
    "diff": "中",
@@ -1966,10 +1967,65 @@
      "v": "合併結帳要算 15 人"
     }
    ]
+  }
+ },
+ "516": {
+  "fields": {
+   "links": [],
+   "stem": [
+    {
+     "type": "p",
+     "v": "承上題，"
+    },
+    {
+     "type": "p",
+     "v": "(2) 若 Andy 老師和家寧採取的方案中，"
+    },
+    {
+     "type": "p",
+     "v": "每一個人的平均旅費相同，"
+    },
+    {
+     "type": "p",
+     "v": "則歐洲行十天遊套裝行程中每人的旅費定價為多少元？"
+    }
+   ],
+   "answer": "175000 元",
+   "diff": "難",
+   "point": "平均旅費相等求定價",
+   "exp": [
+    {
+     "type": "p",
+     "v": "x−17500 = 0.9x，"
+    },
+    {
+     "type": "p",
+     "v": "0.1x = 17500，"
+    },
+    {
+     "type": "p",
+     "v": "x = 175000。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "兩方案每人平均相等"
+    },
+    {
+     "tag": "記憶法",
+     "v": "x−17500＝0.9x"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "0.1x＝17500 → x＝175000"
+    }
+   ]
   },
-  "at": "2026-12-01T10:02:59.049Z"
+  "at": "2026-12-15T05:19:13.807Z"
  },
  "517": {
+  "at": "2026-12-01T10:03:25.795Z",
   "fields": {
    "answer": "(1) 2000×30＋600×(x－30)；(2) (2000＋600)×30×0.8＋600×(x－30)×0.8；(3) 50 筒",
    "diff": "難",
@@ -2036,15 +2092,177 @@
      "v": "乙全部打八折，球拍也要打"
     }
    ]
-  },
-  "at": "2026-12-01T10:03:25.795Z"
+  }
  },
- "520": {
+ "518": {
   "fields": {
+   "links": [],
    "stem": [
     {
      "type": "p",
-     "v": "有研究報告指出，1880 年至 2020 年全球平均氣溫上升趨勢約為每十年上升 0.08℃。"
+     "v": "一年四班共有學生 24 人，"
+    },
+    {
+     "type": "p",
+     "v": "某次考試及格同學的平均分數為 80 分，"
+    },
+    {
+     "type": "p",
+     "v": "不及格學生的平均分數為 40 分，"
+    },
+    {
+     "type": "p",
+     "v": "且全班平均分數為 60 分，則及格人數為多少人？"
+    }
+   ],
+   "answer": "②",
+   "diff": "中",
+   "point": "平均數的應用",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設及格 a 人："
+    },
+    {
+     "type": "p",
+     "v": "80a＋40(24－a)＝60×24，"
+    },
+    {
+     "type": "p",
+     "v": "40a＝480，a＝12。選 ②。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "總分＝平均×人數"
+    },
+    {
+     "tag": "記憶法",
+     "v": "80a＋40(24−a)＝60×24"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "及格 a 人，不及格 24−a 人"
+    }
+   ],
+   "options": [
+    {
+     "k": "①",
+     "t": "10"
+    },
+    {
+     "k": "②",
+     "t": "12"
+    },
+    {
+     "k": "③",
+     "t": "14"
+    },
+    {
+     "k": "④",
+     "t": "16"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:17:03.530Z"
+ },
+ "519": {
+  "fields": {
+   "links": [],
+   "stem": [
+    {
+     "type": "p",
+     "v": "有趣、好玩兩家旅行社推出歐洲行十天旅遊套裝行程，"
+    },
+    {
+     "type": "p",
+     "v": "兩家旅行社每個人的旅費定價均為 x 元，"
+    },
+    {
+     "type": "p",
+     "v": "但有不同的促銷方案，如下圖所示。"
+    },
+    {
+     "type": "p",
+     "v": "若 Andy 老師與家寧都想帶家人到歐洲旅行十天，"
+    },
+    {
+     "type": "p",
+     "v": "Andy 老師一家 4 人採用有趣旅行社的方案，"
+    },
+    {
+     "type": "p",
+     "v": "家寧一家 5 人採用好玩旅行社的方案，則："
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "image31.png",
+       "w": 344,
+       "ar": 3.7
+      }
+     }
+    },
+    {
+     "type": "p",
+     "v": "(1) Andy 老師家和家寧家每人的平均旅費分別為多少？"
+    },
+    {
+     "type": "p",
+     "v": "(以 x 表示並化簡)"
+    }
+   ],
+   "answer": "Andy 老師家每人平均 (x−17500) 元；家寧家每人平均 0.9x 元",
+   "diff": "難",
+   "point": "方案比較與平均旅費",
+   "exp": [
+    {
+     "type": "p",
+     "v": "有趣：x+(x−20000)+2(x−25000) = 4x−70000，平均 x−17500。"
+    },
+    {
+     "type": "p",
+     "v": "------------------------------------------------------"
+    },
+    {
+     "type": "p",
+     "v": "好玩：2x+0.9x+2(0.8x) = 4.5x，平均 0.9x。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分別算出兩家總價再除人數"
+    },
+    {
+     "tag": "記憶法",
+     "v": "有趣：4 人，好玩：5 人"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "平均要除以各自的人數"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:18:56.069Z"
+ },
+ "520": {
+  "fields": {
+   "links": [],
+   "stem": [
+    {
+     "type": "p",
+     "v": "有研究報告指出，"
+    },
+    {
+     "type": "p",
+     "v": "1880 年至 2020 年全球平均氣溫上升趨勢約為："
+    },
+    {
+     "type": "p",
+     "v": "每十年上升 0.08℃。"
     },
     {
      "type": "p",
@@ -2073,7 +2291,15 @@
    "exp": [
     {
      "type": "p",
-     "v": "每十年上升 0.08℃，每年上升 0.08÷10 = 0.008℃。2020 年後第 x 年為 14.88+0.008x，選 ②。"
+     "v": "每十年上升 0.08℃，"
+    },
+    {
+     "type": "p",
+     "v": "每年上升 0.08÷10 = 0.008℃。"
+    },
+    {
+     "type": "p",
+     "v": "2020 年後第 x 年為 14.88+0.008x，選 ②。"
     }
    ],
    "tips": [
@@ -2109,49 +2335,94 @@
     }
    ]
   },
-  "at": "2026-12-01T10:03:40.607Z"
+  "at": "2026-12-15T05:17:34.202Z"
  },
- "522": {
+ "521": {
   "fields": {
+   "links": [],
    "stem": [
     {
      "type": "p",
-     "v": "承第 24 題，王老師考量住宿費用後，"
+     "v": "小悟的手機合約即將到期，"
     },
     {
      "type": "p",
-     "v": "最後決定兩種房型都訂，已知他訂的 3 人房比 4 人房多 8 間，"
+     "v": "正在考慮要續約哪一種資費方案。"
     },
     {
      "type": "p",
-     "v": "且他強調這樣總價會比全部訂 4 人房的總價省下 31200 元，"
+     "v": "已知兩種方案的計費方式如下："
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "image33.png",
+       "w": 344,
+       "ar": 4.578
+      }
+     }
     },
     {
      "type": "p",
-     "v": "請問 3 人房和 4 人房分別訂幾間？（此題取消）"
+     "v": "若確定小悟的通話時間會超過 400 秒，"
+    },
+    {
+     "type": "p",
+     "v": "請問小悟每月通話時間為多少秒時，"
+    },
+    {
+     "type": "p",
+     "v": "兩種方案的費用剛好相同？"
     }
    ],
-   "answer": "②",
-   "diff": "難",
-   "point": "分房方案與費用",
+   "answer": "2600 秒",
+   "diff": "中",
+   "point": "方案比較與通話時間",
    "exp": [
     {
      "type": "p",
-     "v": "⚠ 待確認全部訂 4 人房需 260÷4＝65 間，費用 65×4800＝312000 元。設 4 人房 y 間、3 人房 y＋8 間：3600(y＋8)＋4800y＝312000－31200，得 y＝30，3 人房 38 間。選 ②。 注意：38 間 3 人房加 30 間 4 人房只能住 234 人，與第 24 題的 260 人不合；但只有 ② 符合「省下 31200 元」的條件，故依此選 ②，請老師再確認題目數據。"
+     "v": "設通話 x 秒（x＞400）：甲方案費用 0.35x；"
+    },
+    {
+     "type": "p",
+     "v": "乙方案費用 250＋0.3(x－400)＝130＋0.3x。"
+    },
+    {
+     "type": "p",
+     "v": "0.35x＝130＋0.3x，0.05x＝130，x＝2600。"
+    },
+    {
+     "type": "p",
+     "v": "答：2600 秒。"
     }
    ],
    "tips": [
     {
      "tag": "口訣",
-     "v": "3 人房比 4 人房多 8 間"
+     "v": "兩方案費用相等"
     },
     {
      "tag": "記憶法",
-     "v": "3600(y＋8)＋4800y＝312000−31200"
+     "v": "0.35x＝250＋0.3(x−400)"
     },
     {
      "tag": "易錯提醒",
-     "v": "題目數據與第 24 題不完全吻合，請老師確認"
+     "v": "超過 400 秒的部分才加價"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:18:00.918Z"
+ },
+ "522": {
+  "at": "2026-12-01T10:04:13.713Z",
+  "fields": {
+   "answer": "②",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "⚠ 待確認全部訂 4 人房需 260÷4＝65 間，費用 65×4800＝312000 元。設 4 人房 y 間、3 人房 y＋8 間：3600(y＋8)＋4800y＝312000－31200，得 y＝30，3 人房 38 間。選 ②。 注意：38 間 3 人房加 30 間 4 人房只能住 234 人，與第 24 題的 260 人不合；但只有 ② 符合「省下 31200 元」的條件，故依此選 ②，請老師再確認題目數據。"
     }
    ],
    "options": [
@@ -2171,12 +2442,45 @@
      "k": "④",
      "t": "3 人房 42 間，4 人房 34 間"
     }
+   ],
+   "point": "分房方案與費用",
+   "stem": [
+    {
+     "type": "p",
+     "v": "承第 24 題，王老師考量住宿費用後，"
+    },
+    {
+     "type": "p",
+     "v": "最後決定兩種房型都訂，已知他訂的 3 人房比 4 人房多 8 間，"
+    },
+    {
+     "type": "p",
+     "v": "且他強調這樣總價會比全部訂 4 人房的總價省下 31200 元，"
+    },
+    {
+     "type": "p",
+     "v": "請問 3 人房和 4 人房分別訂幾間？（此題取消）"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "3 人房比 4 人房多 8 間"
+    },
+    {
+     "tag": "記憶法",
+     "v": "3600(y＋8)＋4800y＝312000−31200"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "題目數據與第 24 題不完全吻合，請老師確認"
+    }
    ]
-  },
-  "at": "2026-12-01T10:04:13.713Z"
+  }
  },
  "523": {
   "fields": {
+   "links": [],
    "stem": [
     {
      "type": "p",
@@ -2206,9 +2510,9 @@
      "type": "fig",
      "v": {
       "orig": {
+       "ar": 1.19,
        "src": "u33-image22.png",
-       "w": 344,
-       "ar": 1.19
+       "w": 344
       }
      }
     }
@@ -2219,7 +2523,31 @@
    "exp": [
     {
      "type": "p",
-     "v": "12:00～20:00 共 8 小時，30×8 = 240 元，但該時段最多收 200 元，收 200 元。20:00 之後停 (x−8) 小時，費用 10(x−8) 元（未超過 100 元上限）。合計 200+10x−80 = 10x+120，選 ④。"
+     "v": "12:00～20:00 共 8 小時，30×8 = 240 元，"
+    },
+    {
+     "type": "p",
+     "v": "但該時段最多收 200 元，收 200 元。"
+    },
+    {
+     "type": "p",
+     "v": "------------------------------------------------------"
+    },
+    {
+     "type": "p",
+     "v": "20:00 之後停 (x−8) 小時，"
+    },
+    {
+     "type": "p",
+     "v": "費用 10(x−8) 元（未超過 100 元上限）。"
+    },
+    {
+     "type": "p",
+     "v": "合計 200+10x−80 = 10x+120"
+    },
+    {
+     "type": "p",
+     "v": "選 ④。"
     }
    ],
    "tips": [
@@ -2255,10 +2583,291 @@
     }
    ]
   },
-  "at": "2026-12-01T10:01:22.651Z"
+  "at": "2026-12-15T05:16:40.155Z"
+ },
+ "524": {
+  "fields": {
+   "answer": "125 元",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "22:00 至隔日 8:00 共 10 小時，費用 10 × 15 = 150 元，"
+    },
+    {
+     "type": "p",
+     "v": "但該時段最多收 100 元，收 100 元；"
+    },
+    {
+     "type": "p",
+     "v": "8:00 至 9:00 收 25 元。合計 125 元。"
+    }
+   ],
+   "links": [],
+   "point": "停車費分段計價",
+   "stem": [
+    {
+     "type": "p",
+     "v": "好好停停車場收費標準如下："
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "ar": 2.469,
+       "src": "image35.png",
+       "w": 344
+      }
+     }
+    },
+    {
+     "type": "p",
+     "v": "(該停車場為 24 小時營業)"
+    },
+    {
+     "type": "p",
+     "v": "(1) 洛伊德於某日的 22:00 進場停車，"
+    },
+    {
+     "type": "p",
+     "v": "並在隔日的 9:00 離場，"
+    },
+    {
+     "type": "p",
+     "v": "求洛伊德的停車費為多少？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分段計算，注意每段上限"
+    },
+    {
+     "tag": "記憶法",
+     "v": "22:00～8:00 最多 100 元"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "跨日的時間要算清楚"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:09:10.252Z"
+ },
+ "525": {
+  "fields": {
+   "links": [],
+   "stem": [
+    {
+     "type": "p",
+     "v": "好好停停車場收費標準如下："
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "src": "image35.png",
+       "w": 344,
+       "ar": 2.469
+      }
+     }
+    },
+    {
+     "type": "p",
+     "v": "(該停車場為 24 小時營業)"
+    },
+    {
+     "type": "p",
+     "v": "(2) 弗朗基於某日的 11:00，"
+    },
+    {
+     "type": "p",
+     "v": "停了 x 小時後離場（x 為整數），"
+    },
+    {
+     "type": "p",
+     "v": "只知道離場的時間為 20:00 至 24:00 間，"
+    },
+    {
+     "type": "p",
+     "v": "則弗朗基的停車費為多少（以 x 表示並化簡）？"
+    }
+   ],
+   "answer": "15x+65 元",
+   "diff": "難",
+   "point": "停車費分段計價",
+   "exp": [
+    {
+     "type": "p",
+     "v": "11:00 至 20:00 共 9 小時，費用 9 × 25 = 225 元，該時段最多收 200 元，收 200 元；剩餘 (x−9) 小時在 20:00 後，費用 15(x−9) 元（未超過 100 元上限）。合計 200 + 15(x−9) = 15x+65 元。"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分段：前段 9 小時，後段 x−9 小時"
+    },
+    {
+     "tag": "記憶法",
+     "v": "前段最多 200 元"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "後段每小時 15 元"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:15:42.721Z"
+ },
+ "526": {
+  "fields": {
+   "answer": "②",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "12:00～20:00 屬於 08:00～20:00 時段，"
+    },
+    {
+     "type": "p",
+     "v": "共 8 小時，8 × 50 = 400（元），"
+    },
+    {
+     "type": "p",
+     "v": "但該時段最多收 360 元，所以收 360 元。"
+    },
+    {
+     "type": "p",
+     "v": "----------------------------------------------------"
+    },
+    {
+     "type": "p",
+     "v": "20:00～24:00 屬於 20:00～08:00 時段，"
+    },
+    {
+     "type": "p",
+     "v": "共 4 小時，4 × 20 = 80（元），"
+    },
+    {
+     "type": "p",
+     "v": "沒有超過 160 元。"
+    },
+    {
+     "type": "p",
+     "v": "合計 360 + 80 = 440（元）。"
+    }
+   ],
+   "links": [],
+   "options": [
+    {
+     "k": "①",
+     "t": "330 元"
+    },
+    {
+     "k": "②",
+     "t": "440 元"
+    },
+    {
+     "k": "③",
+     "t": "550 元"
+    },
+    {
+     "k": "④",
+     "t": "660 元"
+    }
+   ],
+   "point": "分段計費",
+   "stem": [
+    {
+     "type": "p",
+     "v": "來來停車場為 24 小時營業，其收費方式如下圖所示："
+    },
+    {
+     "type": "fig",
+     "v": {
+      "orig": {
+       "ar": 4.731,
+       "src": "image36.png",
+       "w": 344
+      }
+     }
+    },
+    {
+     "type": "p",
+     "v": "已知阿良某日 12:00 進場停車，"
+    },
+    {
+     "type": "p",
+     "v": "並在當天 24:00 離場，"
+    },
+    {
+     "type": "p",
+     "v": "問阿良的停車費用為多少錢？"
+    }
+   ],
+   "tips": [
+    {
+     "tag": "口訣",
+     "v": "分段計費，先看是否超過上限"
+    },
+    {
+     "tag": "記憶法",
+     "v": "12:00～20:00 最多 360 元"
+    },
+    {
+     "tag": "易錯提醒",
+     "v": "20:00～24:00 用另一個費率"
+    }
+   ]
+  },
+  "at": "2026-12-15T05:15:10.925Z"
  },
  "527": {
   "fields": {
+   "answer": "④",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "21：30～23：00"
+    },
+    {
+     "type": "p",
+     "v": "為 1.5 小時（3 個半小時）：3×20＝60 元。"
+    },
+    {
+     "type": "p",
+     "v": "23：00 起再用 x－1.5 小時，"
+    },
+    {
+     "type": "p",
+     "v": "每半小時 10 元：2(x－1.5)×10＝20x－30 元。"
+    },
+    {
+     "type": "p",
+     "v": "合計 60＋20x－30＝20x＋30 元。選 ④。"
+    }
+   ],
+   "links": [],
+   "options": [
+    {
+     "k": "①",
+     "t": "10x＋40"
+    },
+    {
+     "k": "②",
+     "t": "20x＋10"
+    },
+    {
+     "k": "③",
+     "t": "10x＋20"
+    },
+    {
+     "k": "④",
+     "t": "20x＋30"
+    }
+   ],
+   "point": "分段計費的代數式",
    "stem": [
     {
      "type": "p",
@@ -2293,15 +2902,6 @@
      "v": "若使用時間跨越兩時段，則分段計費。"
     }
    ],
-   "answer": "④",
-   "diff": "難",
-   "point": "分段計費的代數式",
-   "exp": [
-    {
-     "type": "p",
-     "v": "21：30～23：00 為 1.5 小時（3 個半小時）：3×20＝60 元。23：00 起再用 x－1.5 小時，每半小時 10 元：2(x－1.5)×10＝20x－30 元。合計 60＋20x－30＝20x＋30 元。選 ④。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -2315,30 +2915,30 @@
      "tag": "易錯提醒",
      "v": "後段每半小時 10 元，x−1.5 小時"
     }
-   ],
-   "options": [
-    {
-     "k": "①",
-     "t": "10x＋40"
-    },
-    {
-     "k": "②",
-     "t": "20x＋10"
-    },
-    {
-     "k": "③",
-     "t": "10x＋20"
-    },
-    {
-     "k": "④",
-     "t": "20x＋30"
-    }
    ]
   },
-  "at": "2026-12-01T10:01:59.327Z"
+  "at": "2026-12-15T05:12:55.163Z"
  },
  "528": {
   "fields": {
+   "answer": "550",
+   "diff": "中",
+   "exp": [
+    {
+     "type": "p",
+     "v": "設通話 t 秒（t＞300）："
+    },
+    {
+     "type": "p",
+     "v": "原方案 200＋0.3(t－300)＝0.3t＋110，"
+    },
+    {
+     "type": "p",
+     "v": "新方案 0.5t。0.5t＝0.3t＋110，t＝550。"
+    }
+   ],
+   "links": [],
+   "point": "通話費的應用",
    "stem": [
     {
      "type": "p",
@@ -2361,15 +2961,6 @@
      "v": "桃樂絲電信的免月租費新方案會和原來費率計算方式的價錢相同。"
     }
    ],
-   "answer": "550",
-   "diff": "中",
-   "point": "通話費的應用",
-   "exp": [
-    {
-     "type": "p",
-     "v": "設通話 t 秒（t＞300）：原方案 200＋0.3(t－300)＝0.3t＋110，新方案 0.5t。0.5t＝0.3t＋110，t＝550。"
-    }
-   ],
    "tips": [
     {
      "tag": "口訣",
@@ -2385,9 +2976,10 @@
     }
    ]
   },
-  "at": "2026-12-01T10:02:26.010Z"
+  "at": "2026-12-15T05:14:40.886Z"
  },
  "529": {
+  "at": "2026-12-01T10:00:29.277Z",
   "fields": {
    "answer": "SPF20",
    "diff": "中",
@@ -2430,11 +3022,20 @@
      "v": "95% 要化成 0.95 再列式"
     }
    ]
-  },
-  "at": "2026-12-01T10:00:29.277Z"
+  }
  },
  "530": {
+  "at": "2026-12-01T10:01:03.689Z",
   "fields": {
+   "answer": "不合理",
+   "diff": "難",
+   "exp": [
+    {
+     "type": "p",
+     "v": "SPF20 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">19</span><span class=\"fd\">20</span></span></span> = 95%；SPF40 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">39</span><span class=\"fd\">40</span></span></span> = 97.5%。防護率只多 2.5 個百分點，並非一倍，所以文宣內容不合理。"
+    }
+   ],
+   "point": "百分率與 SPF 換算",
    "stem": [
     {
      "type": "p",
@@ -2464,20 +3065,11 @@
      "type": "fig",
      "v": {
       "orig": {
+       "ar": 2.07,
        "src": "u33-image25.png",
-       "w": 344,
-       "ar": 2.07
+       "w": 344
       }
      }
-    }
-   ],
-   "answer": "不合理",
-   "diff": "難",
-   "point": "百分率與 SPF 換算",
-   "exp": [
-    {
-     "type": "p",
-     "v": "SPF20 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">19</span><span class=\"fd\">20</span></span></span> = 95%；SPF40 防護率 = <span class=\"m\"><span class=\"frac\"><span class=\"fn\">39</span><span class=\"fd\">40</span></span></span> = 97.5%。防護率只多 2.5 個百分點，並非一倍，所以文宣內容不合理。"
     }
    ],
    "tips": [
@@ -2494,7 +3086,6 @@
      "v": "SPF 變 2 倍，防護率不會變 2 倍"
     }
    ]
-  },
-  "at": "2026-12-01T10:01:03.689Z"
+  }
  }
 }
