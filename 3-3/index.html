@@ -1,0 +1,1280 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="img/logo.webp">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}</style>
+<title>應用問題題庫</title>
+<meta name="claude:search" content="七年級上學期第三次段考「3-3 應用問題」數學題庫，304 題依七大題型、37 個關鍵字分類：年齡、金錢折扣、行程、人數分配、度量衡、數字與綜合應用。可點選項作答、看解析與口訣、依難度學校篩選、標記題目，附畫筆與聚光燈等上課工具。版面與紙本段考講義一致：藍色封面、題型總表、白紙題目與紅線解析框。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+/* Layout: graph-paper ground; sticky stack on top = topic row (目錄) → type row → teaching tools → filters; one column of question cards sized to their content. */
+:root{
+  --bg:#e9edf3; --grid:#dfe6ef; --cover:#1f4ea3; --box:#f6f8fb; --toolbar:#d9e5f4; --toolbar-line:#b8cae3; --toolbar-ink:#2f4567; --surface:#ffffff; --surface-2:#f6f8fb;
+  --ink:#1b1f27; --muted:#5f6672; --line:#d5dde8;
+  --accent:#1f4ea3; --accent-soft:#eaf0fb;
+  --pen:#c8352a; --pen-soft:#fdeceb;
+  --easy:#1f7a52; --easy-bg:#e2f3ea; --mid:#9a5f00; --mid-bg:#fbf0dc; --hard:#8a2d9c; --hard-bg:#f4e6f7;
+  --warn:#8a5a00; --warn-bg:#fff4d6; --warn-line:#e9c56a;
+  --t1:#1f4fa3; --t1-bg:#e6eefb; --t2:#1f6b45; --t2-bg:#e3f3ea; --t3:#9a4d00; --t3-bg:#fff1df;
+  --star:#d99a00;
+  --f-body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --f-pen:var(--f-body);
+  --f-mono:var(--f-body);
+  --shadow:0 1px 2px rgba(26,35,51,.06),0 4px 14px rgba(26,35,51,.05);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10151f; --grid:#171e2b; --cover:#2b57ab; --box:#1f2839; --toolbar:#22304a; --toolbar-line:#38496a; --toolbar-ink:#cfdcf2; --surface:#182030; --surface-2:#1d2638;
+  --ink:#e7ebf3; --muted:#9aa6ba; --line:#2a3447;
+  --accent:#93acff; --accent-soft:#22305a;
+  --pen:#ff8f82; --pen-soft:#3a1f22;
+  --easy:#6fd3a2; --easy-bg:#16372a; --mid:#f2bd5c; --mid-bg:#3a2d12; --hard:#e3a0f0; --hard-bg:#36203d;
+  --warn:#f4cf72; --warn-bg:#33290f; --warn-line:#6e5820;
+  --t1:#9db8ff; --t1-bg:#1d2a4d; --t2:#7fd8a8; --t2-bg:#173627; --t3:#f6c27a; --t3-bg:#3a2a12;
+  --star:#f5c242; --shadow:none; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#10151f; --grid:#171e2b; --cover:#2b57ab; --box:#1f2839; --toolbar:#22304a; --toolbar-line:#38496a; --toolbar-ink:#cfdcf2; --surface:#182030; --surface-2:#1d2638;
+  --ink:#e7ebf3; --muted:#9aa6ba; --line:#2a3447;
+  --accent:#93acff; --accent-soft:#22305a;
+  --pen:#ff8f82; --pen-soft:#3a1f22;
+  --easy:#6fd3a2; --easy-bg:#16372a; --mid:#f2bd5c; --mid-bg:#3a2d12; --hard:#e3a0f0; --hard-bg:#36203d;
+  --warn:#f4cf72; --warn-bg:#33290f; --warn-line:#6e5820;
+  --t1:#9db8ff; --t1-bg:#1d2a4d; --t2:#7fd8a8; --t2-bg:#173627; --t3:#f6c27a; --t3-bg:#3a2a12;
+  --star:#f5c242; --shadow:none; color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:calc(var(--bar-h,160px) + 16px);overscroll-behavior-y:none}
+body{
+  background-color:var(--bg);
+  color:var(--ink); font-family:var(--f-body); font-size:16px; line-height:1.7; overscroll-behavior-y:none;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:50;background:var(--toolbar)}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* header */
+.top{padding-block:28px 16px}
+.eyebrow{font-family:var(--f-mono);font-size:12.5px;letter-spacing:.08em;color:var(--muted)}
+h1{font-size:clamp(26px,4.6vw,38px);font-weight:900;line-height:1.2;margin:6px 0 10px;text-wrap:balance}
+h1 .tag{font-family:var(--f-mono);font-weight:600;color:var(--accent);margin-right:.35em}
+.stats{display:flex;flex-wrap:wrap;gap:6px 20px;color:var(--muted);font-size:14.5px}
+.stats b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* sticky stack */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:45;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(8px);border-block:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:8px;padding-block:8px}
+.toc-row{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.toc-row::-webkit-scrollbar{display:none}
+.row-label{flex:none;font-size:12.5px;color:var(--muted);letter-spacing:.06em}
+.topic{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:10px;height:38px;padding:0 12px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:15px;white-space:nowrap}
+.topic .n{font-family:var(--f-mono);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.topic[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.topic[aria-pressed="true"] .n{color:inherit;opacity:.8}
+.types{border-top:1px dashed var(--line);flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;height:32px;padding:0 12px;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.chip .n{font-family:var(--f-mono);font-size:11.5px;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.chip[aria-pressed="true"] .n{color:inherit;opacity:.75}
+.chip.d-易[aria-pressed="true"]{background:var(--easy);border-color:var(--easy)}
+.chip.d-中[aria-pressed="true"]{background:var(--mid);border-color:var(--mid)}
+.chip.d-難[aria-pressed="true"]{background:var(--hard);border-color:var(--hard)}
+.chip svg{width:14px;height:14px}
+.filters{border-top:1px solid var(--line);flex-wrap:wrap;gap:8px 12px}
+.search{flex:1 1 200px;min-width:0;position:relative}
+.search input{width:100%;height:36px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:15px;padding:0 12px 0 34px}
+.search svg{position:absolute;left:10px;top:10px;width:16px;height:16px;stroke:var(--muted)}
+.group{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.ed{height:32px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:14px;padding:0 8px}
+.count{font-family:var(--f-mono);font-size:13px;color:var(--muted);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* list */
+main{padding-block:18px 90px;display:flex;flex-direction:column;gap:16px}
+.kw-head{display:flex;align-items:center;gap:10px;margin-top:8px;color:var(--muted);font-size:14px}
+.kw-head b{color:var(--ink);font-size:18px;font-weight:900}
+.kw-head::after{content:"";flex:1;border-top:1px dashed var(--line)}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:16px 22px 18px;min-width:0}
+.q-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qno{font-family:var(--f-mono);font-weight:600;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums}
+.src{font-size:14.5px;font-weight:700;overflow-wrap:anywhere}
+.qlabel{font-size:13px;color:var(--muted)}
+.diff{font-size:12.5px;font-weight:700;padding:0 8px;border-radius:4px;line-height:22px}
+.diff.易{color:var(--easy);background:var(--easy-bg)} .diff.中{color:var(--mid);background:var(--mid-bg)} .diff.難{color:var(--hard);background:var(--hard-bg)}
+.acts{margin-left:auto;display:flex;align-items:center;gap:6px}
+.reveal{border:1px solid var(--pen);color:var(--pen);background:transparent;border-radius:999px;height:38px;padding:0 16px;font-size:15px;cursor:pointer;font-weight:500;white-space:nowrap}
+.reveal[aria-expanded="true"]{background:var(--pen-soft)}
+.star{border:0;background:none;cursor:pointer;padding:6px;border-radius:8px;color:var(--muted);display:inline-flex}
+.star svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6}
+.star[aria-pressed="true"]{color:var(--star)} .star[aria-pressed="true"] svg{fill:currentColor}
+.point{font-size:14px;color:var(--muted);margin-top:2px}
+.stem{margin-top:10px;font-size:21px;line-height:1.75;display:grid;gap:4px}
+.stem p,.ans p{margin:0}
+.stem.hasfig{grid-template-columns:minmax(0,1fr)}
+.stxt{display:grid;gap:4px;align-content:start;min-width:0}
+.sfig{display:flex;flex-wrap:wrap;gap:10px;min-width:0}
+.fig{margin:4px 0;position:relative;width:fit-content;max-width:100%;padding:8px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.fig img{display:block;height:auto;max-width:100%}
+.figsw{position:absolute;right:6px;top:6px;border:1px solid var(--line);background:rgba(255,255,255,.92);color:#1a2333;border-radius:999px;font-size:12.5px;padding:2px 10px;cursor:pointer}
+.figlab{position:absolute;left:8px;bottom:6px;font-size:11.5px;color:#5b687c;background:rgba(255,255,255,.85);padding:0 6px;border-radius:4px}
+.wfig{display:grid;gap:8px;min-width:0}
+@media (min-width:700px){
+  .stem.hasfig{grid-template-columns:minmax(0,1fr) fit-content(48%);align-items:start;gap:6px 22px}
+  .wfig{grid-column:1/-1}
+  .sfig{justify-content:flex-end}
+}
+.blank{display:inline-block;min-width:4em;border-bottom:1.5px solid var(--ink);margin:0 .2em;vertical-align:-2px}
+.m{white-space:nowrap}
+.mi{display:inline-block;vertical-align:middle;width:auto;max-width:100%;margin:2px 1px;mix-blend-mode:multiply}
+.xl{display:inline-block;font-size:13px;font-weight:700;color:var(--pen);border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:8px;line-height:1.5;vertical-align:1px}
+.warn{color:#0a8a3a}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mi{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}}
+:root[data-theme="dark"] .mi{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+.opt .k{font-size:20px}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:.92em;line-height:1.22;margin:0 .1em}
+.frac .fn{padding:0 .2em;border-bottom:1px solid currentColor}
+.frac .fd{padding:0 .2em}
+.ol{text-decoration:overline}
+sup{font-size:.7em;line-height:0}
+
+.opts{display:grid;gap:10px 14px;margin-top:14px;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr))}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:10px 14px;cursor:pointer;font-size:19px;line-height:1.55;min-width:0;min-height:52px}
+.opt:hover{border-color:var(--accent)}
+.opt .k{flex:none;min-width:30px;height:32px;display:grid;place-items:center;font-size:26px;line-height:1;color:var(--muted)}
+.opt .t{min-width:0;overflow-wrap:anywhere}
+.opts.pic .opt,.opts.tf .opt{justify-content:center}
+.opts.tf .opt .k{border:0;font-size:24px;min-width:auto}
+.opt.right{border-color:var(--easy);background:var(--easy-bg)} .opt.right .k{color:var(--easy);font-weight:700}
+.opt.wrong{border-color:var(--pen);background:var(--pen-soft)} .opt.wrong .k{color:var(--pen);font-weight:700}
+.opts.tf .opt.right .k,.opts.tf .opt.wrong .k{background:transparent;color:inherit}
+.opts.tf .opt.right{color:var(--easy)} .opts.tf .opt.wrong{color:var(--pen)}
+.opt.locked{cursor:default}
+
+.ans{margin-top:14px;padding:14px 18px;border-radius:10px;background:var(--pen-soft);font-family:var(--f-pen);font-size:20px;line-height:1.75;display:grid;gap:6px}
+.ans .a{color:var(--pen);font-weight:700;font-size:22px}
+.ans .lab{font-size:15px;margin-right:.4em}
+.ans .exp-lab{color:var(--pen);font-weight:700;font-size:15px}
+.tips{display:grid;gap:6px;margin-top:4px;font-family:var(--f-body);font-size:16px;line-height:1.6}
+.tip{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-radius:8px}
+.tip b{flex:none;font-size:13px;padding:1px 8px;border-radius:4px}
+.tip.t1{background:var(--t1-bg)} .tip.t1 b{background:var(--t1);color:var(--surface)}
+.tip.t2{background:var(--t2-bg)} .tip.t2 b{background:var(--t2);color:var(--surface)}
+.tip.t3{background:var(--t3-bg)} .tip.t3 b{background:var(--t3);color:var(--surface)}
+.edit-btn{border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;height:38px;padding:0 14px;font-size:15px;cursor:pointer;white-space:nowrap}
+.edited-tag{font-size:12px;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 6px;line-height:20px}
+#edit-mode[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.q.editing{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.ed-form{display:grid;gap:12px;margin-top:12px}
+.ed-form label{display:grid;gap:4px;font-size:13.5px;color:var(--muted);font-weight:500}
+.ed-form textarea,.ed-form input,.ed-form select{width:100%;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);color:var(--ink);font:inherit;font-size:17px;line-height:1.7;padding:8px 12px;resize:vertical}
+.ed-form textarea:focus,.ed-form input:focus{outline:2px solid var(--accent);outline-offset:0;background:var(--surface)}
+.ed-two{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:12px}
+.ed-tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ed-help{margin:0;font-size:13.5px;color:var(--muted);background:var(--surface-2);border-radius:8px;padding:8px 12px;line-height:1.7}
+.ed-help code{font-family:var(--f-mono);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--ink)}
+.ed-acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ed-save{background:var(--accent);color:var(--surface);border:0;border-radius:999px;height:42px;padding:0 22px;font-size:16px;font-weight:700;cursor:pointer}
+.ed-save:disabled{opacity:.5;cursor:default}
+.ed-cancel,.ed-revert{border:1px solid var(--line);background:var(--surface);border-radius:999px;height:42px;padding:0 18px;font-size:15px;cursor:pointer}
+.ed-revert{color:var(--pen);border-color:var(--pen)}
+.ed-status{font-size:14px;color:var(--muted)}
+.ed-status.err{color:var(--pen)}
+.ed-preview{border-top:1px dashed var(--line);padding-top:10px}
+.ed-preview>.lab{font-size:13px;color:var(--muted)}
+@media (max-width:700px){.ed-two,.ed-tips{grid-template-columns:minmax(0,1fr)}}
+.empty-state{padding:50px 20px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:12px}
+.loading{padding:40px;text-align:center;color:var(--muted)}
+
+/* ===== 講義版面 ===== */
+.paper{background:var(--surface);max-width:1000px;margin-inline:auto;box-shadow:0 2px 14px rgba(20,30,50,.13);--px:clamp(16px,6vw,76px);padding-inline:var(--px)}
+.sheet{padding-bottom:34px;margin-bottom:22px;border-top:0}
+.cover{background:var(--cover);color:#fff;margin-inline:calc(-1*var(--px));padding:clamp(22px,4vw,40px) var(--px) clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 24px;align-items:center}
+.cover .ck{font-size:16px;letter-spacing:.08em;opacity:.92}
+.cover h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,6vw,58px);line-height:1.25;margin:10px 0 6px;text-wrap:balance}
+.cover img{width:clamp(78px,14vw,138px);aspect-ratio:1;border-radius:50%;display:block;box-shadow:0 0 22px 12px rgba(255,255,255,.45)}
+.cover .logo{border:0;background:none;padding:0;border-radius:50%;cursor:pointer;line-height:0}
+.cover .stats{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.35);margin-top:20px;padding-top:14px;color:#fff;font-size:17px;gap:4px 34px}
+.cover .stats b{color:#fff;font-size:1.5em}
+.h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px;line-height:1.3;margin:28px 0 10px;border-left:6px solid var(--accent);padding-left:14px}
+.tt{display:grid;grid-template-columns:52px minmax(0,1fr) 48px 30%;align-items:center;gap:0 10px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 4px}
+.tt.hd{color:var(--muted);font-size:15px;border-bottom:1.5px solid var(--ink);padding-block:6px}
+button.tt{cursor:pointer}button.tt:hover{background:var(--accent-soft)}
+.tt .tn{color:var(--accent);font-weight:700;font-size:18px}.tt b{display:block;font-size:17px;line-height:1.45}.tt small{display:inline-block;margin-right:14px;font-size:14px;color:var(--muted)}
+.tt .bar3{display:flex;height:12px}.bar3 i,.lg i{display:block;height:12px}
+i.e{background:#9fd3b8}i.m{background:#e3a63c}i.h{background:#7a55b0}
+.lg{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--muted);margin-top:8px}.lg span{display:inline-flex;align-items:center;gap:5px}.lg i{width:14px}
+.phead,.pfoot{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--muted)}
+.phead{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:16px}.pfoot{margin-top:26px}
+.unit{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.unit .un{font-weight:700;font-size:50px;line-height:1;color:var(--accent)}
+.unit .ul{font-size:14px;line-height:1.3;color:var(--muted)}.unit .ut{font:900 30px/1.2 "Noto Serif TC",serif}
+.unit .ur{margin-left:auto;font-size:15.5px;color:var(--muted)}
+.ugap{border-top:1px solid var(--line);margin:26px 0 24px}
+.kwh{display:flex;align-items:center;gap:10px;border-bottom:1.5px solid var(--accent);padding-bottom:7px;margin:12px 0 4px}
+.kwh .kwt{background:var(--cover);color:#fff;font-size:14px;font-weight:700;padding:1px 9px;border-radius:4px;flex:none}.kwh b{color:var(--accent);font-size:19px}.kwh .kwc{margin-left:auto;color:var(--muted);font-size:14.5px;flex:none}
+main.paper{min-height:100vh;display:block;padding-block:22px 20px;margin-block:20px 80px}
+.q{background:none;border:0;border-radius:0;box-shadow:none;padding:16px 0 10px;display:grid;grid-template-columns:88px minmax(0,1fr);gap:0 6px}
+.q.editing{display:block;padding:16px;border-radius:10px}
+.ql{font-size:19px;line-height:1.7;white-space:nowrap}
+.ql .pa{display:inline-block;min-width:34px;text-align:center;color:var(--pen);font-weight:700;visibility:hidden}.q.open .ql .pa{visibility:visible}
+.body.hasfig{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 22px;align-items:start}
+.stem{margin:0;font-size:19px;line-height:1.7}
+.fig{border:0;padding:0;background:none;margin:0;border-radius:0}
+.sfig{gap:12px}.wfig{margin-top:10px}
+:root[data-theme="dark"] .fig{background:#fff;padding:6px;border-radius:4px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fig{background:#fff;padding:6px;border-radius:4px}}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;font-size:14.5px;color:var(--muted);margin-top:4px}
+.lv{font-weight:700;border:1.5px solid currentColor;border-radius:4px;padding:0 8px;line-height:1.45}.lv.易{color:var(--easy)}.lv.中{color:var(--accent)}.lv.難{color:var(--pen)}
+.acts{margin-left:0;gap:2px}
+.acts .reveal,.acts .edit-btn{height:36px;padding:0 13px;font-size:14px}.acts .star{padding:8px}.acts .star svg{width:22px;height:22px}
+.opts{gap:2px 10px;margin-top:4px}
+.opt{border:1px solid transparent;background:none;border-radius:6px;padding:4px 8px 4px 0;min-height:44px;gap:8px;font-size:19px}
+.opt:hover{border-color:transparent;background:var(--accent-soft)}
+.opt .k{font-size:19px;color:inherit;height:auto;min-width:0}
+.opts.pic{gap:8px;margin-top:10px}.opts.pic .opt{border-color:var(--line);padding:4px;justify-content:center}.opts.pic .opt:hover{border-color:var(--accent)}
+.opt.right{background:var(--easy-bg)}.opt.wrong{background:var(--pen-soft)}.opts:not(.pic) .opt.right,.opts:not(.pic) .opt.wrong{padding-left:8px}
+.ans{grid-column:2;background:var(--box);border-left:4px solid var(--pen);border-radius:0 7px 7px 0;padding:11px 18px 12px;margin-top:12px;font-size:17px;line-height:1.7;gap:3px}
+.ans .a{font-size:17px;color:var(--pen)}.ans .a .lab{color:var(--ink);font-size:17px;margin-right:14px}
+.ans .fig{margin:6px 0;background:#fff;padding:6px}
+.tips{gap:2px;font-size:16px;margin-top:2px}
+.tip,.tip.t1,.tip.t2,.tip.t3{background:none;padding:0;gap:8px}.tip.t1 b,.tip.t2 b,.tip.t3 b{background:none;color:var(--accent);padding:0;font-size:16px}
+.xl{color:var(--accent)}
+@media (min-width:700px){.body.hasfig{grid-template-columns:minmax(0,1fr) fit-content(42%)}.body .sfig{flex-direction:column;align-items:flex-end}}
+@media (max-width:699px){.q{grid-template-columns:minmax(0,1fr)}.ans{grid-column:1}.ql .pa{min-width:28px}.stem br,.ans br,.ind{display:none}.tt{grid-template-columns:34px minmax(0,1fr) 32px 22%}.unit .ut{font-size:25px}.unit .un{font-size:42px}.stem,.opt{font-size:18px}}
+.topic{border-radius:6px}.topic[aria-pressed="true"]{color:#fff;background:var(--cover);border-color:var(--cover)}
+@media print{.paper{box-shadow:none}.opts.pic,.acts{display:none}}
+
+/* 左側收摺標籤：目錄、搜尋/篩選 */
+.drawer{--tw:40px;position:fixed;z-index:44;left:env(safe-area-inset-left,0px);top:calc(var(--bar-h,60px) + env(safe-area-inset-top,0px) + 20px)}
+.pulls{display:grid;gap:10px;width:var(--tw)}
+.pull{writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:8px;width:var(--tw);padding:16px 0;border:1px solid;border-left:0;border-radius:0 12px 12px 0;font-size:16px;font-weight:700;letter-spacing:3px;line-height:1;cursor:pointer;box-shadow:2px 3px 10px rgba(20,30,50,.16)}
+.pull.py{background:#f7e27a;border-color:#e2c84a;color:#4a3d00}.pull.pg{background:#74d3c4;border-color:#45b5a4;color:#0b4a42}
+.pull svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pull .chev{transform:rotate(-90deg)}.pull[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.pull em{writing-mode:horizontal-tb;font-style:normal;font-size:12px;letter-spacing:0;background:#0b5f58;color:#fff;border-radius:6px;padding:4px 0;width:32px;text-align:center}
+.panel{position:absolute;left:calc(var(--tw) + 8px);top:0;width:min(330px,calc(100vw - var(--tw) - 24px));max-height:calc(100vh - var(--bar-h,60px) - 40px);overflow:auto;background:var(--surface);border:2px solid #74d3c4;border-radius:14px;box-shadow:0 14px 34px rgba(20,30,50,.24);padding:16px}
+.panel.tocp{border-color:#f0d65c}
+#topics{display:grid;gap:8px}#topics .topic{height:auto;min-height:50px;padding:6px 14px;font-size:17px;justify-content:space-between;white-space:normal;text-align:left}
+#topics .topic[aria-pressed="true"]{background:#f7e27a;border-color:#e2c84a;color:#4a3d00}
+.tocp .types{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px}
+.panel.filters{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.panel .group{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.panel .chip{height:46px;justify-content:center;font-size:16px}.panel .ed{height:46px;width:100%;font-size:16px}
+.panel .search input{height:46px;font-size:16px}.panel .search svg{top:15px}.panel .count{margin:0;text-align:center}
+@media (max-width:699px){.drawer{--tw:27px}.pull{font-size:14px;padding:12px 0;letter-spacing:2px;border-radius:0 9px 9px 0}.pull svg{width:15px;height:15px}.pull em{width:24px;font-size:10.500px;line-height:1.1}.paper{--px:32px}.paper.sheet,main.paper{padding-right:16px}.cover{margin-right:-16px;padding-right:16px}}
+@media print{.drawer{display:none}}
+
+/* 看答案：放在題號括號下方 */
+.ql .reveal{display:block;margin-top:8px;height:38px;width:78px;padding:0;font-size:14px;text-align:center}
+.ql .star{display:flex;justify-content:center;width:78px;margin-top:4px;padding:8px}.ql .star svg{width:22px;height:22px}
+@media (max-width:699px){.ql{display:flex;align-items:center;gap:14px}.ql .star{margin:0;width:auto}.ql .reveal{margin:0;height:36px}}
+
+/* 直覺編修 */
+.body,.ans{container-type:inline-size}
+.fig img{width:var(--w)}.fig.cw img{max-width:none}
+.q:not(.edq) .fig{pointer-events:none}
+.fig.mv{left:var(--x);top:var(--y);z-index:1}
+.tip b{background:none;color:var(--accent);padding:0;font-size:16px}
+.stembox{position:relative}
+@media (min-width:700px){
+  .body.tw .stembox{width:var(--tw)}.stembox .stem{min-height:var(--th)}
+  .body.hasfig.tw{grid-template-columns:minmax(var(--twp),1fr) fit-content(42%)}
+  .body.hasfig.cust.tw{grid-template-columns:minmax(var(--twp),1fr) minmax(0,auto)}
+}
+.tz{position:absolute;right:-13px;bottom:-13px;width:22px;height:22px;border-radius:6px;background:#0f766e;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);cursor:nwse-resize;touch-action:none;z-index:4}
+.tz::after{content:"";position:absolute;inset:-10px}
+.stembox.rz .stem{outline:2px solid #0f766e!important}
+.stembox:has(.tzr){margin-bottom:24px}
+.tzr{position:absolute;right:18px;bottom:-17px;height:30px;padding:0 10px;font-size:13px;border:1px solid #0f766e;border-radius:7px;background:var(--surface);color:#0f766e;cursor:pointer;z-index:3}
+@media (max-width:699px){.tz,.tzr{display:none}}
+.exp{display:grid;gap:3px}.exp:empty{display:none}
+@media (min-width:700px){.body.hasfig.cust{grid-template-columns:minmax(0,1fr) auto}}
+@media (max-width:699px){.fig.mv{left:0;top:0}.fig.cw img{max-width:100%;width:calc(var(--w)*1.7)}}
+.editbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-block:8px;border-top:1px solid var(--toolbar-line);color:var(--toolbar-ink);font-size:15px}
+.editbar .hint{opacity:.9}.editbar #ed-st{margin-left:auto;font-size:14px}.editbar .err{color:var(--pen);font-weight:700}
+.editbar button{height:38px;padding:0 15px;border-radius:9px;border:1px solid var(--toolbar-line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:15px}.editbar button:disabled{opacity:.45;cursor:default}
+.editbar #ed-done{background:var(--cover);border-color:var(--cover);color:#fff;font-weight:700}
+.q.edq{border-radius:8px}.q.edq+.q.edq{border-top:1px dashed var(--line)}
+.q.edq [data-f]{border-radius:4px;outline:1px dashed color-mix(in srgb,var(--accent) 32%,transparent);outline-offset:3px;cursor:text;min-width:2em}
+.q.edq [data-f]:hover{background:var(--accent-soft)}
+.q.edq [data-f]:focus{outline:2px solid var(--accent);background:var(--surface)}
+.q.edq .tip span[data-f]:empty::before,.q.edq .exp:empty::before{content:"點這裡輸入";color:var(--muted);opacity:.7}.q.edq .tip span{flex:1}
+.q.edq .meta{gap:2px 7px}.q.edq .tips{gap:9px;margin-top:8px}
+.q.edq .opt{cursor:default;background:none}.q.edq .opt.right{background:var(--easy-bg);padding-left:8px}
+.q.edq .opt .k{border:1px solid var(--line);background:var(--surface);border-radius:7px;min-width:42px;height:36px;cursor:pointer}.q.edq .opts.pic .opt{border-color:transparent}.q.edq .opt .k{min-width:0;padding:0 1px;border-width:0;box-shadow:0 0 0 1px var(--line);height:34px}.q.edq .opt [data-f]{min-width:1em}.q.edq .meta [data-f]{min-width:1em}.q.edq .opts:not(.pic) .opt{padding-left:0}
+.q.edq .lv{background:var(--surface);cursor:pointer;position:relative}.q.edq .lv::after{content:"";position:absolute;inset:-9px -8px}
+.ed-revert,.addpic{display:block;width:78px;height:34px;font-size:14px;padding:0;margin-top:8px}
+.q.edq .fig{cursor:move;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;outline:1px dashed color-mix(in srgb,var(--accent) 45%,transparent);outline-offset:3px}
+.q.edq .fig img{pointer-events:none}
+.q.edq .fig.sel{outline:2px solid var(--accent);z-index:3}.q.edq .fig.drag{opacity:.85}
+.fig .ft{display:none;position:absolute;left:0;bottom:calc(100% + 8px);background:#1b1f27;border-radius:9px;padding:3px;gap:2px;flex-wrap:wrap;width:max-content;max-width:min(330px,80vw);z-index:5}
+.fig[data-where="side"] .ft{left:auto;right:0}.fig.sel .ft{display:flex}.fig.drag .ft{display:none}
+.ft button{background:none;border:0;color:#fff;font-size:14px;height:36px;min-width:38px;padding:0 10px;border-radius:6px;cursor:pointer}.ft button:hover{background:#3a4556}
+.hz{position:absolute;bottom:-13px;width:26px;height:26px;border-radius:50%;background:var(--cover);border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);z-index:4}
+.hz::after{content:"";position:absolute;inset:-9px}
+.hz.l{left:-13px;cursor:nesw-resize}.hz.r{right:-13px;cursor:nwse-resize}
+@media (max-width:699px){.editbar .hint{display:none}.hz{display:none}}
+
+.q.edq .ans{position:relative}
+.gz{position:absolute;right:12px;top:-15px;flex-direction:row-reverse;display:flex;gap:6px;z-index:4}
+.gzh,.gzr{font:700 13px/28px var(--f-body);height:30px;padding:0 11px;border-radius:8px;white-space:nowrap}
+.addpic{background:var(--surface);color:var(--accent);border:1px dashed var(--accent);border-radius:8px;cursor:pointer}.addpic[hidden],.ed-revert[hidden]{display:none}
+.gzh{background:#c2410c;color:#fff;border:1px solid #fff;cursor:ns-resize;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 1px 5px rgba(0,0,0,.3)}
+.gzr{background:var(--surface);color:#c2410c;border:1px solid #c2410c;cursor:pointer}
+.q.gapping .ans{outline:2px solid #c2410c}
+@media (max-width:699px){.gz{display:none}}
+
+.fig.nobg,.ans .fig.nobg{background:none}
+:root[data-theme="dark"] .fig.nobg{background:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fig.nobg{background:#fff}}
+.cutdlg{position:fixed;inset:0;z-index:60;background:rgba(10,15,25,.5);display:grid;place-items:center;padding:16px}
+.cutbox{background:var(--surface);border-radius:16px;padding:20px 22px;width:min(660px,100%);max-height:calc(100vh - 32px);overflow:auto;display:grid;gap:10px}
+.cutbox h2{margin:0;font-size:22px;line-height:1.3}.cutbox p{margin:0;font-size:15px;color:var(--muted)}
+.chk{background:repeating-conic-gradient(#cfd6e0 0 25%,#fff 0 50%) 0 0/18px 18px;border:1px solid var(--line);border-radius:8px;padding:10px;display:grid;place-items:center}
+.chk canvas{max-width:100%;max-height:40vh;display:block}
+.rng{font-size:16px;display:grid;grid-template-columns:auto 2.5em minmax(0,1fr);gap:8px;align-items:center}.rng input{width:100%;height:36px;accent-color:var(--cover)}
+.cutbox .tipx{font-size:14px;margin-top:-8px}
+.ck{display:flex;gap:10px;align-items:center;font-size:16px;min-height:40px}.ck input{width:22px;height:22px;flex:none;accent-color:var(--cover)}
+.cutact{display:flex;justify-content:flex-end;align-items:center;gap:10px}.cutact span{margin-right:auto;color:var(--pen);font-size:14px}
+.cutact button{height:46px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-size:16px}
+.cutact #cut-ok{background:var(--cover);border-color:var(--cover);color:#fff;font-weight:700}.cutact button:disabled{opacity:.6}
+
+/* 功能列：霧藍 */
+.bar{background:var(--toolbar);border-top:0;border-bottom:1px solid var(--toolbar-line);backdrop-filter:none}
+.bar .tool{color:var(--toolbar-ink)}.bar .tool:hover{background:rgba(255,255,255,.55)}.bar .qpos{color:var(--toolbar-ink);font-weight:700}
+.bar .tool[aria-pressed="true"]{background:var(--cover);color:#fff}.bar .tool.danger{color:var(--pen)}.bar .tool.confirm{background:var(--pen);color:#fff}
+.bar .tools .sep,.tools .sep{background:var(--toolbar-line)}
+:root[data-theme="dark"] .bar .tool:hover{background:rgba(255,255,255,.12)}
+
+/* teaching tools */
+:root{--dim:rgba(8,12,20,.78);--hl:rgba(255,212,0,.40)}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding-block:6px}
+.tools::-webkit-scrollbar{display:none}
+.qnav{margin-left:auto;display:flex;align-items:center;gap:2px;flex:none}
+.qpos{font-family:var(--f-mono);font-size:13.5px;color:var(--ink);min-width:78px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tool{border:0;background:transparent;border-radius:9px;height:40px;min-width:40px;padding:0 10px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:13.5px;color:var(--muted);white-space:nowrap;flex:none}
+.tool svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tool:hover{background:var(--surface-2);color:var(--ink)}
+.tool[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+.tool.danger{color:var(--pen)}
+.tool.confirm{background:var(--pen);color:var(--surface)}
+.tool:disabled{opacity:.35;cursor:default;background:transparent}
+.tools .sep{width:1px;height:24px;background:var(--line);margin:0 4px;flex:none}
+.opts-row{display:flex;align-items:center;gap:4px;padding:0 4px;flex:none}
+.sw{width:26px;height:26px;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0;flex:none}
+.sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--accent)}
+.sw.c-pen{background:var(--pen)} .sw.c-blue{background:var(--accent)} .sw.c-ink{background:var(--ink)} .sw.c-hl{background:#ffd400}
+.sz{width:30px;height:30px;border-radius:8px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;flex:none}
+.sz i{display:block;border-radius:50%;background:var(--ink)}
+.sz[aria-pressed="true"]{background:var(--accent-soft)}
+#ink{position:fixed;inset:0;width:100%;height:100%;z-index:35;pointer-events:none}
+#ink.on{pointer-events:auto;touch-action:none;cursor:crosshair}
+#ink.erase{cursor:none}
+#eraser-ring{position:fixed;z-index:36;width:28px;height:28px;margin:-14px 0 0 -14px;border:2px solid var(--muted);border-radius:50%;pointer-events:none;background:color-mix(in srgb,var(--surface) 40%,transparent)}
+#spot{position:fixed;inset:0;z-index:40;pointer-events:none;background:radial-gradient(circle var(--r,160px) at var(--x,50%) var(--y,50%),transparent 0,transparent 86%,var(--dim) 100%)}
+
+@media (max-width:1100px){.tool span:not(.always){display:none}.tool{padding:0 9px}}
+@media (max-width:640px){.tools .sep{display:none}}
+@media (max-width:560px){
+  .count{margin-left:0}
+}
+@media (prefers-reduced-motion:no-preference){.ans{animation:in .18s ease-out}@keyframes in{from{opacity:.4;transform:translateY(-3px)}}}
+@media print{
+  body{background:#fff;color:#000}
+  .bar,.star,.reveal,#spot,#eraser-ring{display:none!important}
+  .q{box-shadow:none;break-inside:avoid;border-color:#bbb}
+}
+</style>
+</head><body>
+<div class="bar" id="bar">
+<div class="wrap tools" role="toolbar" aria-label="教學工具">
+  <button class="tool" data-mode="pen" aria-pressed="false" title="畫筆（P）：再點一次關閉"><svg viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg><span>畫筆</span></button>
+  <div class="opts-row" id="pen-opts" hidden>
+    <button class="sw c-pen" data-color="pen" aria-pressed="true" aria-label="紅筆"></button>
+    <button class="sw c-blue" data-color="blue" aria-pressed="false" aria-label="藍筆"></button>
+    <button class="sw c-ink" data-color="ink" aria-pressed="false" aria-label="黑筆"></button>
+    <button class="sw c-hl" data-color="hl" aria-pressed="false" aria-label="螢光筆"></button>
+    <button class="sz" data-size="2" aria-pressed="false" aria-label="細"><i style="width:4px;height:4px"></i></button>
+    <button class="sz" data-size="4" aria-pressed="true" aria-label="中"><i style="width:8px;height:8px"></i></button>
+    <button class="sz" data-size="8" aria-pressed="false" aria-label="粗"><i style="width:13px;height:13px"></i></button>
+  </div>
+  <button class="tool" data-mode="eraser" aria-pressed="false" title="擦拭：劃過筆跡即可擦掉（E）；再點一次關閉"><svg viewBox="0 0 24 24"><path d="M8 20h12"/><path d="M4.5 14.5l9-9a2 2 0 0 1 2.8 0l3.2 3.2a2 2 0 0 1 0 2.8L12 19H8.5l-4-4a.4.4 0 0 1 0-.5z"/><path d="M9 10l5 5"/></svg><span>擦拭</span></button>
+  <span class="sep"></span>
+  <button class="tool" id="spot-btn" aria-pressed="false" title="聚光燈（S）"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><span>聚光燈</span></button>
+  <div class="opts-row" id="spot-opts" hidden>
+    <button class="sz" data-spot="110" aria-pressed="false" aria-label="小光圈"><i style="width:6px;height:6px"></i></button>
+    <button class="sz" data-spot="170" aria-pressed="true" aria-label="中光圈"><i style="width:10px;height:10px"></i></button>
+    <button class="sz" data-spot="260" aria-pressed="false" aria-label="大光圈"><i style="width:15px;height:15px"></i></button>
+  </div>
+  <span class="sep"></span>
+  <button class="tool" id="undo-btn" title="復原上一步（Ctrl+Z）" disabled><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span>復原</span></button>
+  <button class="tool danger" id="clear-btn" title="清除全部筆跡" disabled><svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><span>清除</span></button>
+  <span class="sep"></span>
+  <button class="tool" id="edit-mode" aria-pressed="false" hidden title="直接在版面上修改文字、調整圖片"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg><span class="always">編修</span></button>
+  <div class="qnav">
+    <button class="tool" id="prev-q" title="上一題（←）"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span>上一題</span></button>
+    <span class="qpos" id="qpos">—</span>
+    <button class="tool" id="next-q" title="下一題（→）"><span>下一題</span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</div>
+  <div class="wrap editbar" id="editbar" hidden><b>編修中</b><span class="hint">點文字直接改；點圖片可移動、縮放、換圖、去背；「＋ 圖片」可加新圖</span><span id="ed-st" role="status"></span><button id="ed-retry" hidden>再試一次</button><button id="ed-undo" disabled>復原上一步</button><button id="ed-done">完成</button><input type="file" id="ed-pic" accept="image/*" hidden></div>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="panel tocp" id="toc" hidden><nav id="topics" aria-label="題型目錄"></nav><div class="types" id="types" role="group" aria-label="關鍵字"></div></div>
+  <div class="panel row filters" id="filters" hidden>
+    <label class="search" for="q-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q-search" type="search" placeholder="搜尋全部題目、考點或學校" autocomplete="off">
+    </label>
+    <div class="group" role="group" aria-label="難易度">
+      <button class="chip d-易" data-diff="易" aria-pressed="false">易</button>
+      <button class="chip d-中" data-diff="中" aria-pressed="false">中</button>
+      <button class="chip d-難" data-diff="難" aria-pressed="false">難</button>
+    </div>
+    <select class="ed" id="ed" aria-label="年度或學校">
+      <option value="">全部年度、學校</option>
+    </select>
+    <button class="chip" id="only-star" aria-pressed="false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>只看標記</button>
+    <button class="chip" id="show-all" aria-pressed="false">顯示全部答案</button>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="pulls">
+  <button class="pull py" id="toc-btn" aria-expanded="false" aria-controls="toc"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01"/></svg><span>目錄</span><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+  <button class="pull pg" id="filter-btn" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m20 20-4.200-4.200"/></svg><span>搜尋/篩選</span><em id="pull-n" hidden></em><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+  </div>
+  </div>
+
+<header class="paper sheet">
+  <div class="cover"><div><div class="ck">七年級上學期 · 數學 · 第三次段考</div><h1>3-3 應用問題</h1></div><button class="logo" id="logo" aria-label="標誌動畫，點一下暫停或繼續"><img src="img/logo.webp" alt=""></button>
+  <div class="stats" id="stats"><span>載入題目中…</span></div></div>
+  <div class="h2" role="heading" aria-level="2">本單元題型與關鍵字</div>
+  <div id="ttab"></div>
+</header>
+
+<main class="paper" id="main"><div class="loading">載入題目中…</div></main>
+
+<div class="cutdlg" id="cutdlg" role="dialog" aria-modal="true" aria-labelledby="cut-h" hidden><div class="cutbox">
+  <h2 id="cut-h">圖片去背</h2><p>把白色的底變成透明，格子狀的地方就是透明的部分。</p>
+  <div class="chk"><canvas id="cut-cv"></canvas></div>
+  <label class="rng" for="cut-t">容許度 <b id="cut-n">30</b><input type="range" id="cut-t" min="2" max="120" value="30"></label><p class="tipx">底色沒去乾淨就調高，圖案被吃掉就調低。</p>
+  <label class="ck" for="cut-e"><input type="checkbox" id="cut-e" checked>只去掉外圍的白底，保留圖案裡面的白色（例如積木的面）</label>
+  <div class="cutact"><span id="cut-msg" role="status"></span><button id="cut-no">取消</button><button id="cut-ok">套用去背</button></div>
+</div></div>
+
+<canvas id="ink" aria-hidden="true"></canvas>
+<div id="eraser-ring" hidden></div>
+<div id="spot" hidden></div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const store = {
+    get(k, d){ try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch(e) { return d; } },
+    set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e) {} }
+  };
+  let stars = new Set(store.get('g7a-33-stars', []));
+  let DATA = null, topic = store.get('g7a-33-topic', 0);
+  const bundles = {};
+  const state = { q:'', type:'', diff:new Set(), ed:'', onlyStar:false, showAll:false };
+  const opened = new Set(), flipped = new Set();
+  const CIRC = 'ABCDE①②③④⑤';
+  const kk = k => 'ABCDE○╳'.includes(k) ? `(${k})` : k; // ①②③④ 不加括號
+  const plain = h => (h || '').replace(/<[^>]+>/g, '');
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const starSvg = '<svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>';
+  const secIdx = name => DATA.sections.findIndex(s => s.name === name);
+
+  function loadBundle(i){
+    if (bundles[i]) return Promise.resolve(bundles[i]);
+    const b = DATA.sections[i].bundle;
+    if (!b) return Promise.resolve(bundles[i] = {});
+    return fetch(b).then(r => r.json()).then(j => (bundles[i] = j)).catch(() => (bundles[i] = {}));
+  }
+
+  // 算式圖：題目文字裡的 <img class="mi" data-k> 從該單元的圖片包補上 src
+  function mi(h, si){ return (h || '').replace(/<img([^>]*?) data-k="([^"]+)"/g, (m, a, k) => `<img${a} data-k="${k}" src="${(bundles[si] || {})[k] || ''}"`); }
+  function ansKey(q){
+    const a = plain(q.answer).trim();
+    if (q.options && !q.options[0].tf && CIRC.includes(a[0])) return a[0];
+    if (q.kind === '是非' && '○╳'.includes(a[0]) && (a.length === 1 || '（('.includes(a[1]))) return a[0];
+    return '';
+  }
+
+  // 圖片：b.v 可帶 wp（寬度，占版面 %）、x / y（位移，占版面 %）、place（side 右側 / below 下方）
+  const NEWPICS = {}; // 這次剛換上的圖片，重新整理前先用這份顯示
+  const arOf = b => (b.v.redraw || b.v.orig).ar || 1;
+  function fig(b, q, part, where){
+    const v = b.v, e = v.redraw || v.orig, src = NEWPICS[e.src] || (/^img\/u\/[\w.-]+$/.test(e.src) ? e.src : (bundles[secIdx(q.sec)] || {})[e.src] || '');
+    const w = v.wp ? `${v.wp}cqw` : `${Math.round((e.w || 300) * 1.25)}px`, mv = v.x || v.y;
+    const tools = editMode ? `<span class="ft"><button data-fa="minus" aria-label="縮小">－</button><button data-fa="plus" aria-label="放大">＋</button>${part === 'stem' ? `<button data-fa="place">${where === 'side' ? '移到文字下方' : '移到右側'}</button>` : ''}<button data-fa="swap">換圖片</button><button data-fa="cut">${v.cut ? '重新去背' : '去背'}</button>${v.cut ? '<button data-fa="uncut">還原背景</button>' : ''}<button data-fa="reset">恢復原位</button>${v.add ? '<button data-fa="del">刪除圖片</button>' : /^img\/u\//.test((v.uncut || e).src) ? '<button data-fa="origpic">換回原圖</button>' : ''}</span><i class="hz ${where === 'side' ? 'l' : 'r'}"></i>` : '';
+    return `<figure class="fig ${v.cut ? 'nobg' : ''} ${v.wp ? 'cw' : ''} ${mv ? 'mv' : ''}" data-part="${part}" data-i="${q[part].filter(x => x.type === 'fig').indexOf(b)}" data-where="${where}" style="--x:${v.x || 0}cqw;--y:${v.y || 0}cqw"><img src="${src}" alt="題目附圖" draggable="false" style="--w:${w};aspect-ratio:${e.ar || 'auto'}">${tools}</figure>`;
+  }
+  const ce = f => editMode ? ` contenteditable="true" spellcheck="false" data-f="${f}"` : '';
+  const paras = (list, si) => list.filter(b => b.type !== 'fig').map(b => `<p>${mi(b.v, si)}</p>`).join('');
+  // 講義排法：文字、選項、出處、選項圖在左，立體圖在右
+  function body(q, optHTML, meta){
+    const figs = q.stem.filter(b => b.type === 'fig');
+    let side = figs.filter(b => b.v.place ? b.v.place === 'side' : arOf(b) < 2.2);
+    if (!side.length && figs.length > 1 && !figs[0].v.place && arOf(figs[0]) < 3) side = [figs[0]];
+    const wide = figs.filter(b => !side.includes(b)), pic = q.options && q.options[0].pic;
+    return `<div class="body ${side.length ? 'hasfig' : ''} ${side.some(b => b.v.wp) ? 'cust' : ''} ${q.tw ? 'tw' : ''}" style="--twp:${q.tw || 0}%;--tw:${q.tw || 0}cqw;--th:${q.th || 0}cqw"><div class="btxt"><div class="stembox"><div class="stem"${ce('stem')}>${paras(q.stem, secIdx(q.sec)) || '<p><br></p>'}</div>${editMode ? `<i class="tz" title="拖曳調整文字框大小"></i>${q.tw || q.th ? '<button class="tzr">恢復文字框</button>' : ''}` : ''}</div>${pic ? '' : optHTML}${meta}${wide.length ? `<div class="wfig">${wide.map(b => fig(b, q, 'stem', 'below')).join('')}</div>` : ''}${pic ? optHTML : ''}</div>${side.length ? `<div class="sfig">${side.map(b => fig(b, q, 'stem', 'side')).join('')}</div>` : ''}</div>`;
+  }
+  const NUM = '一二三四五六七八九十';
+  function unitHead(name, list){
+    const i = secIdx(name), c = k => list.filter(q => q.diff === k).length;
+    return `<div class="unit"><span class="un">${String(i + 1).padStart(2, '0')}</span><div><div class="ul">題型${NUM[i]}</div><div class="ut" role="heading" aria-level="2">${esc(name)}</div></div><span class="ur">共 ${list.length} 題 · 易 ${c('易')}　中 ${c('中')}　難 ${c('難')}</span></div>`;
+  }
+  const kwHead = (k, n) => `<div class="kwh"><span class="kwt">關鍵字</span><b>${esc(k)}</b><span class="kwc">${n} 題</span></div>`;
+
+  function card(q){
+    const si = secIdx(q.sec), key = ansKey(q), choice = q.kind === '選擇' && key;
+    const open = editMode || state.showAll || opened.has(q.id);
+    let opts = q.options, cls = '';
+    if (!opts && q.kind === '是非' && key) { opts = [{k:'○', t:''}, {k:'╳', t:''}]; cls = 'tf'; }
+    else if (opts && opts[0].pic) cls = 'pic';
+    const optHTML = opts ? `<div class="opts ${cls}" style="--cols:${cls ? opts.length : 1}">` + opts.map(o => editMode
+      ? `<div class="opt ${o.k === key ? 'right' : ''}"><button class="k" data-setans="${o.k}" title="點一下設為正確答案">${kk(o.k)}</button>${o.pic || cls === 'tf' ? '' : `<span class="t"${ce('opt-' + o.k)}>${mi(o.t, si)}</span>`}</div>`
+      : `<button class="opt" data-k="${o.k}" ${key ? '' : 'disabled'}><span class="k">${kk(o.k)}</span>${o.t ? `<span class="t">${mi(o.t, si)}</span>` : ''}</button>`).join('') + '</div>' : '';
+    const tl = editMode ? [...TIPTAGS.map(t => q.tips.find(x => x.tag === t) || {tag: t, v: ''}), ...q.tips.filter(t => !TIPTAGS.includes(t.tag))] : q.tips;
+    const tips = tl.length ? '<div class="tips">' + tl.map(t => `<div class="tip"><b>${t.tag}</b><span${ce('tip-' + t.tag)}>${mi(t.v, si)}</span></div>`).join('') + '</div>' : '';
+    const meta = `<div class="meta"><span${ce('source')}>${esc(q.source || q.schoolFull)}</span><span${ce('qlabel')}>${esc(q.qlabel)}</span>·${editMode ? `<button class="lv ${q.diff}" data-diffcycle title="點一下切換 易／中／難">${q.diff}</button>` : `<span class="lv ${q.diff}">${q.diff}</span>`}·<span>考點：<span${ce('point')}>${esc(q.point)}</span></span>
+        </div>`;
+    return `<article class="q ${open ? 'open' : ''} ${editMode ? 'edq' : ''}" id="q${q.id}" data-id="${q.id}">
+      <div class="ql">${q.kind === '選擇' ? `(<span class="pa">${key ? kk(key) : ''}</span>)${q.no}.` : `${esc(q.kind)} ${q.no}.`}${editMode ? `<button class="ed-revert" ${q._edited ? '' : 'hidden'}>還原這題</button><button class="addpic" data-addpic="stem" title="在題目裡加一張圖片">＋ 圖片</button>` : `<button class="reveal" aria-expanded="${open}">${open ? '收起答案' : '看答案'}</button><button class="star" aria-pressed="${stars.has(q.id)}" aria-label="標記這題" title="標記這題，之後用「只看標記」複習">${starSvg}</button>`}</div>
+      ${body(q, optHTML, meta)}
+      <div class="ans" ${open ? '' : 'hidden'}>${editMode ? `<div class="gz"><i class="gzh" title="上下拖曳，調整解析和題目的距離">↕ 調整距離</i><button class="gzr" data-addpic="exp" title="在解析裡加一張圖片">＋ 圖片</button>${q.ag != null ? '<button class="gzr" data-gapreset>恢復距離</button>' : ''}</div>` : ''}
+        <div class="a"><span class="lab">解析</span>答：${choice ? kk(key) : `<span${ce('answer')}>${mi(q.answer, si)}</span>`}</div>
+        <div class="exp"${ce('exp')}>${paras(q.exp, si) || (editMode ? '<p><br></p>' : '')}</div>
+        ${q.exp.filter(b => b.type === 'fig').map(b => fig(b, q, 'exp', 'below')).join('')}
+        ${tips}
+      </div>
+    </article>`;
+  }
+
+
+  // ── 編修：直接在版面上改，自動存進頁面資料庫，完成時再寫回 edits.json ──
+  let EDITS = {}, canEdit = false, artifactApi = null, dbApi = null, editMode = false;
+  function nodeText(n){
+    if (n.nodeType === 3) return n.nodeValue;
+    if (n.nodeType !== 1) return '';
+    const kids = () => [...n.childNodes].map(nodeText).join('');
+    const c = n.classList;
+    if (c.contains('frac')) return `{${nodeText(n.querySelector('.fn'))}/${nodeText(n.querySelector('.fd'))}}`;
+    if (c.contains('fn') || c.contains('fd') || c.contains('m')) return kids();
+    if (c.contains('blank')) return '＿＿＿';
+    if (c.contains('ol')) return `‾${kids()}‾`;
+    if (n.tagName === 'SUP') return `^{${kids()}}`;
+    if (c.contains('xl')) return `【${kids()}】`;
+    if (c.contains('warn')) return '⚠';
+    if (n.tagName === 'STRONG' || n.tagName === 'B') return kids().trim() ? `**${kids()}**` : kids();
+    if (n.tagName === 'BR') return '\n';
+    if (n.tagName === 'IMG' && n.dataset.k) return `［式${n.dataset.k}］`;
+    return kids();
+  }
+  function toText(h){ const d = document.createElement('div'); d.innerHTML = h || ''; return [...d.childNodes].map(nodeText).join('').trim(); }
+  function fromText(t){
+    let h = esc(t.trim());
+    h = h.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    h = h.replace(/‾([^‾]+)‾/g, '<span class="ol">$1</span>');
+    h = h.replace(/\^\{([^}]*)\}/g, '<sup>$1</sup>');
+    h = h.replace(/(\d*)\{([^{}\/]+)\/([^{}]+)\}/g, (m, w, a, b) => `<span class="m">${w}<span class="frac"><span class="fn">${a.trim()}</span><span class="fd">${b.trim()}</span></span></span>`);
+    h = h.replace(/[＿_]{3,}/g, '<span class="blank"></span>');
+    h = h.replace(/［式(m\d+)］/g, (m, k) => `<img class="mi" data-k="${k}" style="height:${(DATA.mi || {})[k] || 1.6}em" alt="">`);
+    h = h.replace(/^【(解題思路|解題步驟|補充|同類練習)】/, '<b class="xl">$1</b>');
+    h = h.replace(/⚠/g, '<b class="warn">⚠</b>');
+    h = h.replace(/https:\/\/[\w.\/#?=&;%-]+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+    return h;
+  }
+  const TIPTAGS = ['口訣', '記憶法', '易錯提醒'];
+  const inline = el => toText(el.innerHTML).split('\n').map(fromText).join('<br>').replace(/(<br>)+$/, '');
+  function readParas(el){
+    const out = []; let run = '';
+    const push = h => { const d = document.createElement('div'); d.innerHTML = h; const v = inline(d); if (plain(v).trim() || /<(img|span)/.test(v)) out.push({type: 'p', v}); };
+    for (const n of el.childNodes) {
+      if (n.nodeType === 1 && /^(P|DIV)$/.test(n.tagName)) { if (run) { push(run); run = ''; } push(n.innerHTML); }
+      else run += n.nodeType === 3 ? esc(n.nodeValue) : n.outerHTML || '';
+    }
+    if (run) push(run);
+    return out;
+  }
+  // 讀出剛改過的那一個欄位
+  function readField(el, q){
+    const f = el.dataset.f;
+    if (f === 'stem' || f === 'exp') return {[f]: [...readParas(el), ...q[f].filter(b => b.type === 'fig')]};
+    if (f === 'source' || f === 'qlabel' || f === 'point') return {[f]: el.textContent.replace(/\s+/g, ' ').trim()};
+    if (f === 'answer') return {answer: inline(el)};
+    if (f.startsWith('opt-')) return {options: q.options.map(o => o.k === f.slice(4) ? {...o, t: inline(el)} : o)};
+    const tag = f.slice(4), v = inline(el), rest = q.tips.filter(t => t.tag !== tag), all = v ? [...rest, {tag, v}] : rest;
+    return {tips: [...TIPTAGS.map(t => all.find(x => x.tag === t)).filter(Boolean), ...all.filter(x => !TIPTAGS.includes(x.tag))]};
+  }
+  const BASE = {}, undoStack = [], dirty = new Set(), saving = new Map();
+  let changed = false, typeT = 0, typing = null;
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  function status(s, err){ const e = $('#ed-st'); e.textContent = s; e.classList.toggle('err', !!err); $('#ed-retry').hidden = !err; $('#ed-undo').disabled = !undoStack.length; }
+  function change(q, fields){
+    const old = snapshot(q);
+    if (Object.keys(fields).every(k => same(old[k], fields[k]))) return false;
+    undoStack.push({id: q.id, old}); if (undoStack.length > 200) undoStack.shift();
+    applyOne(q, fields); mark(q); return true;
+  }
+  function mark(q){
+    if (q._orig && same(snapshot(q), q._orig)) q._edited = false;
+    q._hay = null; changed = true;
+    if (q._edited) EDITS[q.id] = {fields: snapshot(q), at: new Date().toISOString()}; else delete EDITS[q.id];
+    const b = document.querySelector(`#q${q.id} .ed-revert`); if (b) b.hidden = !q._edited;
+    dirty.add(q.id); status('儲存中…'); clearTimeout(saving.get(q.id)); saving.set(q.id, setTimeout(() => saveOne(q.id), 700));
+  }
+  let chain = Promise.resolve();
+  function saveOne(id){
+    clearTimeout(saving.get(id)); saving.delete(id);
+    if (!dirty.has(id)) return chain;
+    return chain = chain.then(async () => {
+      if (!dirty.has(id)) return;
+      if (!dbApi) { status('按「完成」後儲存'); return; }
+      dirty.delete(id);
+      try { const ref = dbApi.collection('edits').doc('q' + id); if (EDITS[id]) await ref.set(JSON.parse(JSON.stringify(EDITS[id]))); else await ref.delete(); }
+      catch (e) { dirty.add(id); status(`有 ${dirty.size} 題還沒存成功`, true); return; }
+      if (!dirty.size) status('已自動儲存');
+    });
+  }
+  function commitTyping(){ clearTimeout(typeT); const el = typing; typing = null; if (!el) return; const art = el.closest('.q'); if (art) { const q = DATA.questions[+art.dataset.id - 1]; change(q, readField(el, q)); } }
+  async function flush(){ commitTyping(); await Promise.all([...dirty].map(saveOne)); return chain; }
+  async function leaveEdit(){
+    $('#ed-done').disabled = true; await flush();
+    let ok = !dirty.size;
+    if (changed && artifactApi) {
+      status('整理存檔中…');
+      try { await artifactApi.publish({'edits.json': JSON.stringify(EDITS, null, 1)}); changed = false; if (!dbApi) { dirty.clear(); ok = true; } } catch (e) {}
+    }
+    $('#ed-done').disabled = false;
+    if (!ok) { status(`有 ${dirty.size} 題還沒存成功，先別關閉頁面`, true); return; }
+    setEdit(false);
+  }
+  function setEdit(on){
+    editMode = on; $('#edit-mode').setAttribute('aria-pressed', on); $('#editbar').hidden = !on; document.body.classList.toggle('editing', on);
+    if (on) { document.querySelector('.tool[data-mode][aria-pressed="true"]')?.click(); try { document.execCommand('defaultParagraphSeparator', false, 'p'); document.execCommand('styleWithCSS', false, false); } catch (e) {} status('修改後會自動儲存'); }
+    const line = $('#bar').getBoundingClientRect().bottom, cur = [...document.querySelectorAll('#main .q')].find(c => c.getBoundingClientRect().bottom > line + 60);
+    const id = cur && cur.id, top = cur && cur.getBoundingClientRect().top;
+    render().then(() => { const c = id && scrollY > 300 && document.getElementById(id); if (c) window.scrollBy(0, c.getBoundingClientRect().top - Math.max(top, 0)); });
+  }
+  function redraw(q){ const art = document.getElementById('q' + q.id); if (art) rerender(art, q); }
+  // 文字
+  document.addEventListener('input', e => { const el = e.target.closest?.('.q.edq [data-f]'); if (!el) return; if (typing && typing !== el) commitTyping(); typing = el; status('輸入中…'); clearTimeout(typeT); typeT = setTimeout(commitTyping, 600); });
+  document.addEventListener('focusout', e => { if (typing && e.target === typing) commitTyping(); });
+  document.addEventListener('paste', e => { if (!e.target.closest?.('.q.edq [data-f]')) return; e.preventDefault(); const pic = picIn(e.clipboardData), tx = e.clipboardData.getData('text/plain'); if (pic && !tx) addPic(pic, spotOf(e.target)); else document.execCommand('insertText', false, tx); });
+  document.addEventListener('dragover', e => { if (editMode && [...e.dataTransfer.types].includes('Files')) e.preventDefault(); });
+  document.addEventListener('drop', e => { if (!editMode) return; const at = spotOf(e.target), pic = picIn(e.dataTransfer); if (at || pic) e.preventDefault(); if (at && pic) addPic(pic, at); });
+  document.addEventListener('keydown', e => { const el = e.target.closest?.('.q.edq [data-f]'); if (el && e.key === 'Enter' && !/^(stem|exp)$/.test(el.dataset.f)) { e.preventDefault(); if (/^(answer|tip-)/.test(el.dataset.f)) document.execCommand('insertLineBreak'); } });
+  // 圖片：拖曳移動、拉圓點縮放
+  const r1 = n => Math.round(n * 10) / 10;
+  const ctxOf = f => { const art = f.closest('.q'), q = DATA.questions[+art.dataset.id - 1], part = f.dataset.part; return {q, part, i: +f.dataset.i, box: f.closest(part === 'stem' ? '.body' : '.ans')}; };
+  const innerW = box => { const s = getComputedStyle(box); return box.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight); };
+  function setFig(f, patch){ const {q, part, i} = ctxOf(f); const list = JSON.parse(JSON.stringify(q[part])); const v = list.filter(b => b.type === 'fig')[i].v; Object.assign(v, patch); for (const k in v) if (v[k] === null) delete v[k]; if (change(q, {[part]: list})) { redraw(q); const g = document.querySelector(`#q${q.id} .fig[data-part="${part}"][data-i="${i}"]`); if (g) g.classList.add('sel'); } }
+  let drag = null;
+  document.addEventListener('pointerdown', e => {
+    if (!editMode || e.target.closest('#cutdlg')) return;
+    const z = e.target.closest('.tz');
+    if (z) {
+      e.preventDefault(); commitTyping(); document.activeElement?.blur?.();
+      if (innerWidth < 700) { status('文字框大小請在 iPad 或電腦上調整'); return; }
+      const box = z.closest('.body'), sb = z.closest('.stembox'), q = DATA.questions[+z.closest('.q').dataset.id - 1];
+      drag = {tz: true, z, q, box, W: innerW(box), id: e.pointerId, x0: e.clientX, y0: e.clientY, w0: sb.offsetWidth, h0: sb.offsetHeight, max: box.classList.contains('hasfig') ? 85 : 100, on: false};
+      sb.classList.add('rz'); return;
+    }
+    const gh = e.target.closest('.gzh');
+    if (gh) {
+      e.preventDefault(); commitTyping(); document.activeElement?.blur?.();
+      if (innerWidth < 700) { status('解析的距離請在 iPad 或電腦上調整'); return; }
+      const art = gh.closest('.q'), q = DATA.questions[+art.dataset.id - 1], ans = art.querySelector('.ans');
+      drag = {gz: true, art, q, id: e.pointerId, x0: e.clientX, y0: e.clientY, g0: ans.getBoundingClientRect().top - art.querySelector('.btxt').getBoundingClientRect().bottom, on: false};
+      art.classList.add('gapping'); return;
+    }
+    const f = e.target.closest('.fig');
+    document.querySelectorAll('.fig.sel').forEach(x => { if (x !== f) x.classList.remove('sel'); });
+    if (!f || e.target.closest('button')) return;
+    e.preventDefault(); document.activeElement?.blur?.(); f.classList.add('sel');
+    if (innerWidth < 700) { status('圖片的位置與大小請在 iPad 或電腦上調整'); return; }
+    const {q, part, i, box} = ctxOf(f), v = q[part].filter(b => b.type === 'fig')[i].v, W = innerW(box);
+    drag = {f, box, W, v, id: e.pointerId, x0: e.clientX, y0: e.clientY, r: f.getBoundingClientRect(), b: box.getBoundingClientRect(), w0: f.querySelector('img').offsetWidth, hz: e.target.closest('.hz'), on: false};
+  });
+  document.addEventListener('pointermove', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const d = drag, dx = e.clientX - d.x0, dy = e.clientY - d.y0;
+    if (!d.on && Math.hypot(dx, dy) < 4) return;
+    d.on = true; e.preventDefault();
+    if (d.gz) { d.ag = Math.round(Math.min(600, Math.max(6, d.g0 + dy))); d.ag = placeAns(d.art, d.ag); return; }
+    if (d.tz) {
+      d.tw = r1(Math.min(d.max, Math.max(18, (d.w0 + dx) / d.W * 100))); d.box.classList.add('tw'); d.box.style.setProperty('--tw', d.tw + 'cqw'); d.box.style.setProperty('--twp', d.tw + '%');
+      if (Math.abs(dy) > 8 || d.th) { d.th = r1(Math.max(0, (d.h0 + dy) / d.W * 100)); d.box.style.setProperty('--th', d.th + 'cqw'); }
+      return;
+    }
+    d.f.classList.add('drag');
+    if (d.hz) {
+      const side = d.f.dataset.where === 'side', w = Math.min(d.W * (side ? .7 : 1), Math.max(50, d.w0 + (side ? -dx : dx)));
+      d.wp = r1(w / d.W * 100); d.f.classList.add('cw'); if (side) d.box.classList.add('cust'); d.f.querySelector('img').style.setProperty('--w', d.wp + 'cqw');
+    } else {
+      const cx = Math.min(d.b.right - d.r.right, Math.max(d.b.left - d.r.left, dx)), cy = Math.max(d.b.top - d.r.top, dy);
+      d.x = r1((d.v.x || 0) + cx / d.W * 100); d.y = r1((d.v.y || 0) + cy / d.W * 100);
+      d.f.classList.add('mv'); d.f.style.setProperty('--x', d.x + 'cqw'); d.f.style.setProperty('--y', d.y + 'cqw');
+    }
+  }, {passive: false});
+  const endDrag = () => { if (!drag) return; const d = drag; drag = null;
+    if (d.gz) { d.art.classList.remove('gapping'); if (d.on && d.ag !== undefined) { change(d.q, {ag: d.ag}); redraw(d.q); } return; }
+    if (d.tz) {
+      d.z.closest('.stembox').classList.remove('rz'); if (!d.on) return;
+      const natural = d.box.querySelector('.stem'); d.box.style.setProperty('--th', '0cqw'); const least = natural.offsetHeight / d.W * 100;
+      const th = d.th === undefined ? d.q.th || null : d.th > least + .5 ? d.th : null;
+      change(d.q, {tw: d.tw, th}); redraw(d.q); return;
+    }
+    d.f.classList.remove('drag'); if (d.on) setFig(d.f, d.hz ? {wp: d.wp} : {x: d.x, y: d.y}); };
+  document.addEventListener('pointerup', endDrag); document.addEventListener('pointercancel', endDrag);
+  let swapFor = null;
+  const readImg = file => new Promise((ok, no) => { const r = new FileReader(); r.onerror = no; r.onload = () => { const i = new Image(); i.onerror = no; i.onload = () => ok(i); i.src = r.result; }; r.readAsDataURL(file); });
+  const toBlob = (c, type, ql) => new Promise(ok => c.toBlob(ok, type, ql));
+  const dataURL = blob => new Promise((ok, no) => { const r = new FileReader(); r.onerror = no; r.onload = () => ok(r.result); r.readAsDataURL(blob); });
+  const oops = m => { status(m, true); $('#ed-retry').hidden = true; };
+  const toCanvas = (img, white) => {
+    const k = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement('canvas');
+    c.width = Math.max(1, Math.round(img.naturalWidth * k)); c.height = Math.max(1, Math.round(img.naturalHeight * k));
+    const g = c.getContext('2d', {willReadFrequently: true}); if (white) { g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); } g.drawImage(img, 0, 0, c.width, c.height); return c;
+  };
+  async function swapPic(file, at){
+    let img; status('處理圖片中…');
+    try { img = await readImg(file); if (!img.naturalWidth) throw 0; } catch (e) { oops('這個檔案不是能讀取的圖片，請換一張'); return; }
+    await storePic(toCanvas(img, true), at, false, {cut: null, uncut: null}, '圖片已換好，儲存中…');
+  }
+  // 把處理好的圖片存成檔案，再換到題目上
+  async function upload(c, id, alpha){
+    if (!artifactApi) { oops('目前無法存入新圖片'); return ''; }
+    let b = await toBlob(c, 'image/webp', .92);
+    if (!b || b.type !== 'image/webp') { b = await toBlob(c, 'image/png'); if (!alpha && b.size > 700000) b = await toBlob(c, 'image/jpeg', .9); }
+    const path = `img/u/q${id}-${Date.now().toString(36)}.${{'image/webp': 'webp', 'image/png': 'png'}[b.type] || 'jpg'}`;
+    status('上傳圖片中…');
+    await flush();
+    try { await artifactApi.publish({[path]: b, 'edits.json': JSON.stringify(EDITS, null, 1)}); }
+    catch (e) { oops({conflict: '頁面剛更新過，請重新整理後再試一次', capability_disabled: '頁面公開分享時不能更改圖片，請先關閉公開分享', rate_limited: '換得太頻繁，請稍等一下再試'}[e && e.code] || '圖片沒有上傳成功，請再試一次'); return ''; }
+    NEWPICS[path] = await dataURL(b); return path;
+  }
+  // 在題目或解析裡新增一張圖片：寬的放文字下方，其餘放右側
+  let adding = false;
+  async function addPic(file, at){
+    if (adding) return; adding = true;
+    try {
+      let img; status('處理圖片中…');
+      try { img = await readImg(file); if (!img.naturalWidth) throw 0; } catch (e) { oops('這個檔案不是能讀取的圖片，請換一張'); return; }
+      const c = toCanvas(img, true), ar = Math.round(c.width / c.height * 1000) / 1000, path = await upload(c, at.id, false);
+      if (!path) return;
+      const q = DATA.questions[at.id - 1], side = ar < 2.2 && !(q.tw > 60), w = Math.max(60, Math.round(Math.min(c.width / 1.25, ar < 2.2 ? Math.min(230, 260 * ar) : 420)));
+      change(q, {[at.part]: [...JSON.parse(JSON.stringify(q[at.part])), {type: 'fig', v: {orig: {src: path, w, ar}, add: true, ...(at.part === 'stem' ? {place: side ? 'side' : 'below'} : {})}}]});
+      redraw(q);
+      const all = document.querySelectorAll(`#q${q.id} .fig[data-part="${at.part}"]`), f = [...all].find(x => +x.dataset.i === all.length - 1);
+      // 原本移動過的圖片可能占住同一塊位置，往下讓開
+      const fresh = () => document.querySelector(`#q${q.id} .fig[data-part="${at.part}"][data-i="${all.length - 1}"]`);
+      if (f && innerWidth >= 700) {
+        const a = f.getBoundingClientRect(), hit = [...all].filter(x => x !== f).map(x => x.getBoundingClientRect()).filter(b => b.bottom > a.top + 1 && b.top < a.bottom && b.right > a.left + 1 && b.left < a.right - 1);
+        if (hit.length) setFig(f, {y: r1((Math.max(...hit.map(b => b.bottom)) + 12 - a.top) / innerW(ctxOf(f).box) * 100)});
+      }
+      status('圖片已加入，儲存中…');
+      { const f = fresh(); if (!f) return; document.querySelectorAll('.fig.sel').forEach(x => x.classList.remove('sel')); f.classList.add('sel'); const r = f.getBoundingClientRect(); if (r.top < 130 || r.bottom > innerHeight) f.scrollIntoView({block: 'center'}); }
+    } finally { adding = false; }
+  }
+  // 貼上或拖進來的圖片：看游標在題目還是解析
+  const picIn = dt => [...(dt && dt.files || [])].find(x => x.type.startsWith('image/'));
+  const spotOf = t => { const a = t.closest?.('.q.edq'); return a && {add: true, id: +a.dataset.id, part: t.closest('.ans') ? 'exp' : 'stem'}; };
+  async function storePic(c, at, alpha, extra, done){
+    const path = await upload(c, at.id, alpha); if (!path) return false;
+    patchPic(at, {orig: {src: path, w: at.w, ar: Math.round(c.width / c.height * 1000) / 1000}, redraw: null, ...(at.part === 'stem' ? {place: at.where} : {}), ...extra}, done);
+    return true;
+  }
+  function patchPic(at, patch, done){
+    const q = DATA.questions[at.id - 1], list = JSON.parse(JSON.stringify(q[at.part])), v = list.filter(x => x.type === 'fig')[at.i].v;
+    Object.assign(v, patch); for (const k in v) if (v[k] === null) delete v[k];
+    change(q, {[at.part]: list}); redraw(q); if (done) status(done);
+    document.querySelector(`#q${at.id} .fig[data-part="${at.part}"][data-i="${at.i}"]`)?.classList.add('sel');
+  }
+  // 去背：白底變透明，可調容許度並預覽；原圖記在 v.uncut，可隨時還原
+  const srcOf = (q, name) => NEWPICS[name] || (/^img\/u\/[\w.-]+$/.test(name) ? name : (bundles[secIdx(q.sec)] || {})[name] || '');
+  function removeBg(src, T, edge){
+    const w = src.width, h = src.height, c = document.createElement('canvas'); c.width = w; c.height = h;
+    const g = c.getContext('2d'); g.drawImage(src, 0, 0); const D = g.getImageData(0, 0, w, h), p = D.data, n = w * h;
+    const lack = i => 255 - Math.min(p[i * 4], p[i * 4 + 1], p[i * 4 + 2]); // 離白色多遠
+    const soft = 60, near = new Uint8Array(n);
+    if (edge) {
+      const st = [], add = i => { if (!near[i] && lack(i) <= T) { near[i] = 1; st.push(i); } };
+      for (let x = 0; x < w; x++) { add(x); add((h - 1) * w + x); } for (let y = 0; y < h; y++) { add(y * w); add(y * w + w - 1); }
+      while (st.length) { const i = st.pop(), x = i % w; if (x) add(i - 1); if (x < w - 1) add(i + 1); if (i >= w) add(i - w); if (i < n - w) add(i + w); }
+    } else for (let i = 0; i < n; i++) near[i] = lack(i) <= T ? 1 : 0;
+    // 邊緣一圈做半透明，線條才不會有白邊
+    for (let i = 0; i < n; i++) {
+      if (near[i]) { p[i * 4 + 3] = 0; continue; }
+      const x = i % w, touch = (x && near[i - 1]) || (x < w - 1 && near[i + 1]) || (i >= w && near[i - w]) || (i < n - w && near[i + w]);
+      if (!touch) continue;
+      const a = Math.min(1, Math.max(.05, lack(i) / Math.max(T + soft, 1))); if (a >= 1) continue;
+      for (let k = 0; k < 3; k++) p[i * 4 + k] = Math.max(0, Math.min(255, 255 - (255 - p[i * 4 + k]) / a));
+      p[i * 4 + 3] = Math.round(p[i * 4 + 3] * a);
+    }
+    g.putImageData(D, 0, 0); return c;
+  }
+  let cutJob = null;
+  async function openCut(f){
+    commitTyping(); const at = swapInfo(f), q = DATA.questions[at.id - 1], v = q[at.part].filter(b => b.type === 'fig')[at.i].v, from = v.uncut || v.redraw || v.orig;
+    status('讀取圖片中…');
+    try {
+      let u = srcOf(q, from.src); if (!u) throw 0;
+      if (!u.startsWith('data:')) { const r = await fetch(u); if (!r.ok) throw 0; u = await dataURL(await r.blob()); }
+      const img = new Image(); await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = u; });
+      cutJob = {at, from: {...from}, base: toCanvas(img, true), out: null};
+    } catch (e) { oops('圖片讀取失敗，請重新整理後再試'); return; }
+    status('去背調整中'); $('#cutdlg').hidden = false; drawCut(); $('#cut-ok').focus({preventScroll: true});
+  }
+  function drawCut(){
+    if (!cutJob) return; const T = +$('#cut-t').value; $('#cut-n').textContent = T;
+    cutJob.out = removeBg(cutJob.base, T, $('#cut-e').checked);
+    const c = $('#cut-cv'); c.width = cutJob.out.width; c.height = cutJob.out.height; c.getContext('2d').drawImage(cutJob.out, 0, 0);
+  }
+  function closeCut(){ $('#cutdlg').hidden = true; cutJob = null; }
+  let cutT; $('#cut-t').addEventListener('input', () => { $('#cut-n').textContent = $('#cut-t').value; clearTimeout(cutT); cutT = setTimeout(drawCut, 60); });
+  $('#cut-e').addEventListener('change', drawCut);
+  $('#cut-no').addEventListener('click', () => { closeCut(); status('已取消去背'); });
+  $('#cut-ok').addEventListener('click', async () => { if (!cutJob) return; clearTimeout(cutT); drawCut(); const j = cutJob, ok = $('#cut-ok'); ok.disabled = true; ok.textContent = '處理中…'; const done = await storePic(j.out, j.at, true, {cut: true, uncut: j.from}, '已去背，儲存中…'); ok.disabled = false; ok.textContent = '套用去背'; if (done) closeCut(); else $('#cut-msg').textContent = $('#ed-st').textContent; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && cutJob && !$('#cut-ok').disabled) closeCut(); });
+  const swapInfo = f => { const {q, part, i} = ctxOf(f), v = q[part].filter(b => b.type === 'fig')[i].v; return {id: q.id, part, i, where: f.dataset.where, w: (v.redraw || v.orig).w || 300}; };
+  $('#ed-pic').addEventListener('change', e => { const file = e.target.files[0], at = swapFor; e.target.value = ''; if (file && at) (at.add ? addPic : swapPic)(file, at); });
+  // 選取圖片後，也可以直接貼上剪貼簿裡的圖片
+  document.addEventListener('paste', e => { const f = editMode && document.querySelector('.fig.sel'); if (!f || e.target.closest?.('[data-f]')) return; const it = [...e.clipboardData.files].find(x => x.type.startsWith('image/')); if (it) { e.preventDefault(); swapPic(it, swapInfo(f)); } });
+  // 解析的位置：ag＝解析離題目文字多遠（px）
+  function placeAns(art, ag){
+    const ans = art.querySelector('.ans'); ans.style.marginTop = ans.style.maxWidth = '';
+    if (ag == null || ans.hidden || innerWidth < 700) return ag;
+    const bd = art.querySelector('.body').getBoundingClientRect(), tx = art.querySelector('.btxt').getBoundingClientRect();
+    let g = Math.round(Math.max(6, ag) + tx.bottom - bd.bottom);
+    ans.style.marginTop = g + 'px';
+    if (g < 0) {
+      const figs = [...art.querySelectorAll('.body .fig')].map(f => f.getBoundingClientRect());
+      for (let k = 0; k < 3; k++) {
+        const a = ans.getBoundingClientRect(), hit = figs.filter(r => r.bottom > a.top + 1 && r.top < a.bottom && r.right > a.left && r.left < a.right);
+        if (!hit.length) break;
+        const w = Math.min(...hit.map(r => r.left)) - a.left - 16;
+        if (w >= bd.width * .4) ans.style.maxWidth = Math.floor(w) + 'px';
+        else { g = Math.min(0, Math.ceil(Math.max(...hit.map(r => r.bottom)) - bd.bottom)) + 6; ans.style.maxWidth = ''; ans.style.marginTop = g + 'px'; }
+      }
+    }
+    return ag;
+  }
+  function fitFigs(root){ fitBoxes(root); const arts = root && root.matches('.q') ? [root] : document.querySelectorAll('#main .q'); arts.forEach(a => { const q = DATA.questions[+a.dataset.id - 1]; if (q.ag != null) placeAns(a, q.ag); }); }
+  function fitBoxes(root){ (root || document).querySelectorAll('.body,.ans').forEach(b => { b.style.minHeight = ''; const m = [...b.querySelectorAll('.fig.mv')]; if (!m.length) return; const t = b.getBoundingClientRect(), need = Math.max(...m.map(f => f.getBoundingClientRect().bottom)) - t.top; if (need > t.height) b.style.minHeight = Math.ceil(need + 6) + 'px'; }); }
+  function snapshot(q){ return JSON.parse(JSON.stringify({stem: q.stem, options: q.options, answer: q.answer, exp: q.exp, tips: q.tips, point: q.point, diff: q.diff, source: q.source, qlabel: q.qlabel, tw: q.tw || null, th: q.th || null, ag: q.ag ?? null})); }
+  function applyOne(q, fields){ if (!q._orig) q._orig = snapshot(q); Object.assign(q, fields); q._edited = true; q._hay = null; }
+  function applyEdits(){ for (const [id, e] of Object.entries(EDITS)) { const q = DATA.questions[+id - 1]; if (q && e && e.fields) applyOne(q, e.fields); } }
+  function matches(q, ignoreType){
+    if (!ignoreType && state.type && q.kw !== state.type) return false;
+    if (state.diff.size && !state.diff.has(q.diff)) return false;
+    if (state.ed && q.edition !== state.ed && q.year !== state.ed) return false;
+    if (state.onlyStar && !stars.has(q.id)) return false;
+    if (state.q) {
+      const hay = q._hay || (q._hay = (q.source + q.point + q.sec + q.kw + q.qlabel + q.stem.map(b => b.type === 'p' ? plain(b.v) : '').join('') + (q.options || []).map(o => plain(o.t)).join('')).toLowerCase());
+      if (!state.q.split(/\s+/).every(t => hay.includes(t))) return false;
+    }
+    return true;
+  }
+
+  function renderNav(){
+    const all = topic < 0, sec = all ? {name: '', keywords: []} : DATA.sections[topic];
+    $('#topics').innerHTML = `<button class="topic" data-topic="-1" aria-pressed="${all && !state.q}">全部題目<span class="n">${DATA.questions.length}</span></button>` + DATA.sections.map((s, i) => {
+      const n = DATA.questions.filter(q => q.sec === s.name).length;
+      return `<button class="topic" data-topic="${i}" aria-pressed="${i === topic && !state.q}">${esc(s.name)}<span class="n">${n}</span></button>`;
+    }).join('');
+    const inTopic = DATA.questions.filter(q => q.sec === sec.name && matches(q, true));
+    $('#types').innerHTML = '<span class="row-label">題型</span>' +
+      `<button class="chip" data-type="" aria-pressed="${!state.type}">全部<span class="n">${inTopic.length}</span></button>` +
+      sec.keywords.map(k => { const n = inTopic.filter(q => q.kw === k).length;
+        return `<button class="chip" data-type="${esc(k)}" aria-pressed="${state.type === k}" ${n ? '' : 'disabled'}>${esc(k)}<span class="n">${n}</span></button>`; }).join('');
+    $('#types').hidden = !!state.q || sec.keywords.length < 2;
+  }
+
+  let renderSeq = 0;
+  async function render(){
+    if (editMode) commitTyping();
+    const seq = ++renderSeq;
+    renderNav();
+    const list = state.q ? DATA.questions.filter(q => matches(q)) : DATA.questions.filter(q => (topic < 0 || q.sec === DATA.sections[topic].name) && matches(q));
+    const need = [...new Set(list.map(q => secIdx(q.sec)))];
+    if (need.some(i => !bundles[i])) $('#main').innerHTML = '<div class="loading">載入圖片中…</div>';
+    await Promise.all(need.map(loadBundle));
+    if (seq !== renderSeq) return;
+    let html = '', lastHead = '';
+    for (const q of list) {
+      const head = q.sec + '|' + q.kw;
+      if (head !== lastHead) {
+        if (lastHead.split('|')[0] !== q.sec) html += (lastHead ? '<div class="ugap"></div>' : '') + unitHead(q.sec, list.filter(x => x.sec === q.sec));
+        html += kwHead(q.kw, list.filter(x => x.sec === q.sec && x.kw === q.kw).length);
+        lastHead = head;
+      }
+      html += card(q);
+    }
+    if (!list.length) html = `<div class="empty-state">${state.onlyStar && !stars.size ? '還沒有標記任何題目。按題目右上角的星號，把想再練的題目標記起來。' : '沒有符合條件的題目。'}<br><button class="chip" id="reset" style="margin-top:10px">清除篩選</button></div>`;
+    $('#main').innerHTML = `<div class="phead"><span>3-3 應用問題</span><span>七年級上學期 · 數學</span></div>${html}<div class="pfoot"><span>${state.q ? '搜尋結果' : topic < 0 ? '3-3 全部題目' : `3-3 題型${NUM[topic]} ${esc(DATA.sections[topic].name)}`}</span></div>`;
+    fitOpts(); fitFigs();
+    const tot = state.q || topic < 0 ? DATA.questions.length : DATA.questions.filter(q => q.sec === DATA.sections[topic].name).length;
+    const on = state.q || state.diff.size || state.ed || state.onlyStar;
+    $('#pull-n').hidden = !on; $('#pull-n').textContent = `${list.length}題`;
+    $('#count').textContent = state.q ? `搜尋到 ${list.length} 題` : `顯示 ${list.length} ／ ${tot} 題`;
+  }
+
+  // 量測選項：能一行放下就 4 欄，否則 2 欄，再不行才 1 欄
+  function fitOpts(){
+    document.querySelectorAll('#main .opts:not(.pic):not(.tf)').forEach(o => {
+      const ts = [...o.querySelectorAll('.opt .t')];
+      for (const c of [4, 2, 1]) {
+        o.style.setProperty('--cols', c);
+        if (c === 1) break;
+        ts.forEach(t => t.style.whiteSpace = 'nowrap');
+        const fits = ts.every(t => { const op = t.parentElement, cs = getComputedStyle(op), k = op.querySelector('.k');
+          const room = op.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - (k ? k.offsetWidth : 0) - (parseFloat(cs.columnGap) || 12);
+          return t.scrollWidth <= room - 4; });
+        ts.forEach(t => t.style.whiteSpace = '');
+        if (fits) break;
+      }
+    });
+  }
+  let fitT;
+  window.addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(() => { fitOpts(); fitFigs(); }, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitOpts());
+
+  function stats(){
+    const qs = DATA.questions;
+    const schools = new Set(qs.map(q => q.schoolFull)).size;
+    const c = k => qs.filter(q => q.diff === k).length;
+    $('#stats').innerHTML = `<span><b>${qs.length}</b> 題段考真題</span><span><b>${schools}</b> 所國中</span><span><b>${DATA.sections.length}</b> 大題型</span>`;
+    const cnt = DATA.sections.map(s => qs.filter(q => q.sec === s.name)), max = Math.max(...cnt.map(l => l.length));
+    $('#ttab').innerHTML = '<div class="tt hd"><span>題型</span><span>題型名稱與關鍵字（題數）</span><span>題數</span><span>難度分布</span></div>' + DATA.sections.map((s, i) => {
+      const n = k => cnt[i].filter(q => q.diff === k).length, w = k => `style="width:${n(k) / max * 100}%"`;
+      return `<button class="tt" data-topic="${i}" data-jump="1"><span class="tn">${String(i + 1).padStart(2, '0')}</span><span><b>${esc(s.name)}</b>${s.keywords.map(k => `<small>${esc(k)} ${cnt[i].filter(q => q.kw === k).length}</small>`).join('')}</span><span>${cnt[i].length}</span><span class="bar3"><i class="e" ${w('易')}></i><i class="m" ${w('中')}></i><i class="h" ${w('難')}></i></span></button>`;
+    }).join('') + '<div class="lg"><span><i class="e"></i>易</span><span><i class="m"></i>中</span><span><i class="h"></i>難</span><span>點題型可直接跳到該類題目</span></div>';
+  }
+  function toTop(force){ const m = $('#main'); const y = m.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bar-h')) || 160) - 16; if (force || scrollY > y) window.scrollTo({top: y}); }
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button');
+    if (!t) return;
+    if (t.dataset.topic !== undefined) { topic = +t.dataset.topic; store.set('g7a-33-topic', topic); state.type = ''; if (state.q) { state.q = ''; $('#q-search').value = ''; } render().then(() => toTop(true)); return; }
+    if (t.dataset.type !== undefined) { state.type = t.dataset.type; render().then(toTop); return; }
+    if (t.dataset.diff) { state.diff.has(t.dataset.diff) ? state.diff.delete(t.dataset.diff) : state.diff.add(t.dataset.diff); t.setAttribute('aria-pressed', state.diff.has(t.dataset.diff)); render().then(() => toTop(true)); return; }
+    if (t.id === 'only-star') { state.onlyStar = !state.onlyStar; t.setAttribute('aria-pressed', state.onlyStar); render().then(() => toTop(true)); return; }
+    if (t.id === 'edit-mode') { if (editMode) leaveEdit(); else setEdit(true); return; }
+    if (t.id === 'ed-done') { leaveEdit(); return; }
+    if (t.id === 'ed-retry') { flush(); return; }
+    if (t.id === 'ed-undo') { commitTyping(); const u = undoStack.pop(); if (!u) return; const q = DATA.questions[u.id - 1]; if (!q._orig) q._orig = snapshot(q); Object.assign(q, u.old); q._edited = true; mark(q); redraw(q); const a = document.getElementById('q' + q.id); if (a) { const r = a.getBoundingClientRect(); if (r.bottom < 120 || r.top > innerHeight - 80) a.scrollIntoView({block: 'start'}); } return; }
+    if (t.id === 'show-all') { state.showAll = !state.showAll; t.setAttribute('aria-pressed', state.showAll); if (!state.showAll) opened.clear(); render(); return; }
+    if (t.id === 'reset') { state.q = ''; $('#q-search').value = ''; state.type = ''; state.diff.clear(); state.ed = ''; $('#ed').value = ''; state.onlyStar = false;
+      document.querySelectorAll('.filters .chip').forEach(c => { if (c.id !== 'show-all') c.setAttribute('aria-pressed', 'false'); }); render(); return; }
+    const art = t.closest('.q');
+    if (!art) return;
+    const id = +art.dataset.id, q = DATA.questions[id - 1];
+    if (editMode) {
+      commitTyping();
+      if (t.dataset.addpic) { swapFor = {add: true, id, part: t.dataset.addpic}; $('#ed-pic').click(); }
+      else if (t.dataset.setans) { if (change(q, {answer: t.dataset.setans})) redraw(q); }
+      else if (t.dataset.diffcycle !== undefined) { change(q, {diff: {'易': '中', '中': '難', '難': '易'}[q.diff]}); redraw(q); }
+      else if (t.classList.contains('ed-revert')) { if (change(q, JSON.parse(JSON.stringify(q._orig || {})))) redraw(q); }
+      else if (t.dataset.gapreset !== undefined) { change(q, {ag: null}); redraw(q); }
+      else if (t.classList.contains('tzr')) { change(q, {tw: null, th: null}); redraw(q); }
+      else if (t.dataset.fa === 'swap') { swapFor = swapInfo(t.closest('.fig')); $('#ed-pic').click(); }
+      else if (t.dataset.fa === 'origpic') { const f = t.closest('.fig'), {part, i} = ctxOf(f), o = BASE[q.id][part][i]; if (o) setFig(f, {orig: o.orig, redraw: o.redraw || null, place: o.place || null, cut: null, uncut: null}); }
+      else if (t.dataset.fa === 'del') { const f = t.closest('.fig'), {part, i} = ctxOf(f); let n = -1; if (change(q, {[part]: q[part].filter(b => b.type !== 'fig' || ++n !== i)})) redraw(q); }
+      else if (t.dataset.fa === 'cut') { $('#cut-msg').textContent = ''; openCut(t.closest('.fig')); }
+      else if (t.dataset.fa === 'uncut') { const f = t.closest('.fig'), {part, i} = ctxOf(f), v = q[part].filter(b => b.type === 'fig')[i].v; if (v.uncut) setFig(f, {orig: v.uncut, cut: null, uncut: null}); }
+      else if (t.dataset.fa) {
+        const f = t.closest('.fig'), {part, i, box} = ctxOf(f), v = q[part].filter(b => b.type === 'fig')[i].v, now = v.wp || f.querySelector('img').offsetWidth / innerW(box) * 100, max = f.dataset.where === 'side' ? 70 : 100;
+        if (t.dataset.fa === 'plus') setFig(f, {wp: r1(Math.min(max, now * 1.1))});
+        else if (t.dataset.fa === 'minus') setFig(f, {wp: r1(Math.max(7, now / 1.1))});
+        else if (t.dataset.fa === 'place') setFig(f, {place: f.dataset.where === 'side' ? 'below' : 'side', x: null, y: null});
+        else { const ov = BASE[q.id][part][i] || {}; setFig(f, {wp: ov.wp || null, x: ov.x || null, y: ov.y || null, place: ov.place || null}); }
+      }
+      return;
+    }
+    if (t.classList.contains('star')) { stars.has(id) ? stars.delete(id) : stars.add(id); store.set('g7a-33-stars', [...stars]); t.setAttribute('aria-pressed', stars.has(id)); return; }
+    if (t.classList.contains('reveal')) { setOpen(art, id, art.querySelector('.ans').hidden); return; }
+    if (t.classList.contains('opt') && !t.classList.contains('locked')) {
+      const right = ansKey(q);
+      art.querySelectorAll('.opt').forEach(o => { o.classList.add('locked'); if (o.dataset.k === right) o.classList.add('right'); });
+      if (t.dataset.k !== right) t.classList.add('wrong');
+      setOpen(art, id, true);
+    }
+  });
+  function rerender(art, q){
+    const tmp = document.createElement('div'); tmp.innerHTML = card(q);
+    const fresh = tmp.firstElementChild; art.replaceWith(fresh); fitOpts(); fitFigs(fresh);
+  }
+  function setOpen(art, id, open){
+    open ? opened.add(id) : opened.delete(id);
+    art.querySelector('.ans').hidden = !open; art.classList.toggle('open', open); fitFigs(art);
+    const b = art.querySelector('.reveal'); b.setAttribute('aria-expanded', open); b.textContent = open ? '收起答案' : '看答案';
+    if (!open) art.querySelectorAll('.opt').forEach(o => o.classList.remove('locked', 'right', 'wrong'));
+  }
+  let timer;
+  $('#q-search').addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim().toLowerCase(); render().then(() => toTop(!!state.q)); }, 200); });
+  $('#ed').addEventListener('change', e => { state.ed = e.target.value; render().then(() => toTop(true)); });
+
+  Promise.all([fetch('data.json').then(r => r.json()), fetch('edits.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]).then(([d, ed]) => {
+    DATA = d; d.questions.forEach(q => { const g = l => JSON.parse(JSON.stringify(l.filter(b => b.type === 'fig').map(b => b.v))); BASE[q.id] = {stem: g(q.stem), exp: g(q.exp)}; }); EDITS = ed && typeof ed === 'object' ? ed : {}; applyEdits(); if (!(topic >= -1 && topic < d.sections.length)) topic = 0;
+    const sel = $('#ed'); [...new Set(d.questions.map(q => q.year))].sort().reverse().forEach(y => { const o = document.createElement('option'); o.value = y; o.textContent = y + ' 學年度'; sel.appendChild(o); });
+    const seen = [...new Set(d.questions.map(q => q.edition))];
+    seen.forEach(s => { const o = document.createElement('option'); o.textContent = s; sel.appendChild(o); });
+    stats(); render();
+    (async () => {
+      if (!window.claude || !window.claude.use) return;
+      try {
+        const [u, a, db] = await Promise.all([window.claude.use('user'), window.claude.use('artifact'), window.claude.use('db')]);
+        dbApi = db;
+        if (db) {
+          // 在資料庫裡的編修（公開分享期間存的）蓋過 edits.json
+          const snap = await db.collection('edits').get();
+          let n = 0;
+          snap.docs.forEach(d => { const v = d.data(); const id = +d.id.slice(1); if (v && v.fields && DATA.questions[id - 1]) { EDITS[id] = v; applyOne(DATA.questions[id - 1], v.fields); n++; } });
+          if (n) render();
+        }
+        let ok = false;
+        if (u) { try { ok = (await u.canEdit()) === true; } catch (e) {} if (!ok) { try { ok = (await u.isOwner()) === true; } catch (e) {} } }
+        addEventListener('beforeunload', e => { if (dirty.size || typing) { flush(); e.preventDefault(); } });
+        if (ok && (a || db)) { artifactApi = a; canEdit = true; $('#edit-mode').hidden = false; }
+      } catch (e) {}
+    })();
+  }).catch(() => { $('#main').innerHTML = '<div class="empty-state">題目資料沒有載入成功，請重新整理頁面。</div>'; });
+})();
+</script>
+
+<script>
+/* 封面標誌：開啟頁面後持續轉動，點一下可暫停、再點繼續 */
+(function(){
+  const btn = document.getElementById('logo'), img = btn.querySelector('img'), still = img.getAttribute('src'); let on = false;
+  const set = v => { on = v; img.src = v ? 'img/logo-loop.webp' : still; btn.setAttribute('aria-pressed', v); };
+  btn.addEventListener('click', () => set(!on));
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { const pre = new Image(); pre.onload = () => set(true); pre.src = 'img/logo-loop.webp'; }
+})();
+</script>
+
+<script>
+/* 教學工具：畫筆、擦拭、聚光燈。筆跡跟著題目卡片走，捲動或篩選時會留在原本那一題上。 */
+(function(){
+  const cv = document.getElementById('ink'), ctx = cv.getContext('2d');
+  const spot = document.getElementById('spot'), ring = document.getElementById('eraser-ring');
+  const undoBtn = document.getElementById('undo-btn'), clearBtn = document.getElementById('clear-btn');
+  let mode = 'none', color = 'pen', size = 4, spotOn = false;
+  let strokes = [], history = [], cur = null, raf = 0;
+
+  const cssVar = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const strokeColor = c => c === 'hl' ? cssVar('--hl') : cssVar(c === 'pen' ? '--pen' : c === 'blue' ? '--accent' : '--ink');
+
+  // 每一筆都掛在起筆位置的那張題目卡片上；不在卡片上就掛在整頁
+  function anchorAt(x, y){
+    for (const el of document.querySelectorAll('.q')) {
+      const r = el.getBoundingClientRect();
+      if (x >= r.left && x <= r.right && y >= r.top && y <= r.bottom) return el.id;
+    }
+    return null;
+  }
+  function origin(a){
+    if (!a) return [-window.scrollX, -window.scrollY];
+    const el = document.getElementById(a);
+    if (!el) return null;
+    const r = el.getBoundingClientRect();
+    return [r.left, r.top];
+  }
+
+  function schedule(){ if (!raf) raf = requestAnimationFrame(draw); }
+  function draw(){
+    raf = 0;
+    const d = window.devicePixelRatio || 1, W = window.innerWidth, H = window.innerHeight;
+    if (cv.width !== Math.round(W*d) || cv.height !== Math.round(H*d)) { cv.width = Math.round(W*d); cv.height = Math.round(H*d); }
+    ctx.setTransform(d,0,0,d,0,0);
+    ctx.clearRect(0,0,W,H);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    for (const s of strokes) {
+      const o = origin(s.a); if (!o) continue;
+      const p = s.pts.map(([x,y]) => [x+o[0], y+o[1]]);
+      ctx.strokeStyle = ctx.fillStyle = strokeColor(s.c);
+      ctx.lineWidth = s.c === 'hl' ? s.w*4 + 6 : s.w;
+      ctx.beginPath();
+      if (p.length === 1) { ctx.arc(p[0][0], p[0][1], ctx.lineWidth/2, 0, Math.PI*2); ctx.fill(); continue; }
+      ctx.moveTo(p[0][0], p[0][1]);
+      for (let i = 1; i < p.length - 1; i++) {
+        ctx.quadraticCurveTo(p[i][0], p[i][1], (p[i][0]+p[i+1][0])/2, (p[i][1]+p[i+1][1])/2);
+      }
+      ctx.lineTo(p[p.length-1][0], p[p.length-1][1]);
+      ctx.stroke();
+    }
+    undoBtn.disabled = !history.length;
+    clearBtn.disabled = !strokes.length;
+  }
+
+  function eraseAt(x, y){
+    let hit = false;
+    for (let i = strokes.length - 1; i >= 0; i--) {
+      const s = strokes[i], o = origin(s.a); if (!o) continue;
+      const rad = 14 + (s.c === 'hl' ? s.w*2 + 3 : s.w/2);
+      if (s.pts.some(([px,py]) => Math.hypot(px+o[0]-x, py+o[1]-y) < rad)) {
+        strokes.splice(i, 1); history.push({t:'del', s, i}); hit = true;
+      }
+    }
+    if (hit) schedule();
+  }
+
+  cv.addEventListener('pointerdown', e => {
+    if (mode === 'none') return;
+    e.preventDefault();
+    cv.setPointerCapture(e.pointerId);
+    if (mode === 'eraser') { cur = {erasing:true}; eraseAt(e.clientX, e.clientY); return; }
+    const a = anchorAt(e.clientX, e.clientY), o = origin(a);
+    cur = {a, c:color, w:size, pts:[[e.clientX-o[0], e.clientY-o[1]]]};
+    strokes.push(cur); history.push({t:'add', s:cur});
+    schedule();
+  });
+  cv.addEventListener('pointermove', e => {
+    if (mode === 'eraser') { ring.style.left = e.clientX+'px'; ring.style.top = e.clientY+'px'; }
+    if (!cur) return;
+    if (cur.erasing) { eraseAt(e.clientX, e.clientY); return; }
+    const o = origin(cur.a); if (!o) return;
+    const evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
+    for (const ev of (evs.length ? evs : [e])) cur.pts.push([ev.clientX-o[0], ev.clientY-o[1]]);
+    schedule();
+  });
+  const end = () => { cur = null; schedule(); };
+  cv.addEventListener('pointerup', end);
+  cv.addEventListener('pointercancel', end);
+  cv.addEventListener('pointerleave', () => { if (mode === 'eraser') ring.hidden = true; });
+  cv.addEventListener('pointerenter', () => { if (mode === 'eraser') ring.hidden = false; });
+  // 畫筆模式下滾輪仍可捲動頁面
+  cv.addEventListener('wheel', e => { window.scrollBy(e.deltaX, e.deltaY); }, {passive:true});
+
+  function setMode(m){
+    mode = m;
+    document.querySelectorAll('.tool[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === m));
+    document.getElementById('pen-opts').hidden = m !== 'pen';
+    cv.classList.toggle('on', m !== 'none');
+    cv.classList.toggle('erase', m === 'eraser');
+    ring.hidden = m !== 'eraser';
+  }
+  function setSpot(on){
+    spotOn = on;
+    spot.hidden = !on;
+    document.getElementById('spot-btn').setAttribute('aria-pressed', on);
+    document.getElementById('spot-opts').hidden = !on;
+  }
+  function undo(){
+    const h = history.pop(); if (!h) return;
+    if (h.t === 'add') { const i = strokes.indexOf(h.s); if (i > -1) strokes.splice(i, 1); }
+    else if (h.t === 'del') strokes.splice(Math.min(h.i, strokes.length), 0, h.s);
+    else if (h.t === 'clear') strokes = h.list;
+    schedule();
+  }
+  let clearTimer;
+  function clearAll(){
+    if (!clearBtn.classList.contains('confirm')) {
+      clearBtn.classList.add('confirm'); clearBtn.querySelector('span').textContent = '確定清除？';
+      clearTimeout(clearTimer);
+      clearTimer = setTimeout(resetClear, 3000);
+      return;
+    }
+    resetClear();
+    if (!strokes.length) return;
+    history.push({t:'clear', list:strokes}); strokes = []; schedule();
+  }
+  function resetClear(){ clearBtn.classList.remove('confirm'); clearBtn.querySelector('span').textContent = '清除'; }
+
+  document.querySelector('.tools').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.mode) setMode(mode === b.dataset.mode ? 'none' : b.dataset.mode);
+    else if (b.dataset.color) { color = b.dataset.color; document.querySelectorAll('.sw').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    else if (b.dataset.size) { size = +b.dataset.size; document.querySelectorAll('[data-size]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    else if (b.dataset.spot) { spot.style.setProperty('--r', b.dataset.spot + 'px'); document.querySelectorAll('[data-spot]').forEach(x => x.setAttribute('aria-pressed', x === b)); }
+    else if (b.id === 'spot-btn') setSpot(!spotOn);
+    else if (b.id === 'undo-btn') undo();
+    else if (b.id === 'clear-btn') clearAll();
+  });
+
+  window.addEventListener('pointermove', e => {
+    if (!spotOn || e.target.closest?.('.tools')) return;
+    spot.style.setProperty('--x', e.clientX + 'px');
+    spot.style.setProperty('--y', e.clientY + 'px');
+  }, {passive:true});
+
+  document.addEventListener('keydown', e => {
+    const t = e.target;
+    if (t.closest && t.closest('input, textarea, select, [contenteditable]')) return;
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (k === 'p') setMode(mode === 'pen' ? 'none' : 'pen');
+    else if (k === 'e') setMode(mode === 'eraser' ? 'none' : 'eraser');
+    else if (k === 's') setSpot(!spotOn);
+    else if (k === 'escape') { setMode('none'); setSpot(false); }
+  });
+
+  window.addEventListener('scroll', schedule, {passive:true});
+  window.addEventListener('resize', schedule);
+  if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.body);
+  new MutationObserver(schedule).observe(document.getElementById('main'), {childList:true});
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', schedule);
+  new MutationObserver(schedule).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+  schedule();
+})();
+</script>
+<script>
+/* 固定上方工具列高度、篩選列開關、一題一畫面的上一題／下一題 */
+(function(){
+  const bar = document.getElementById('bar'), filters = document.getElementById('filters');
+  const fbtn = document.getElementById('filter-btn'), pos = document.getElementById('qpos');
+  const setBarH = () => document.documentElement.style.setProperty('--bar-h', bar.offsetHeight + 'px');
+  if ('ResizeObserver' in window) new ResizeObserver(setBarH).observe(bar);
+  setBarH();
+
+  // 目錄、搜尋/篩選：一次只展開一個
+  const drops = [[document.getElementById('toc-btn'), document.getElementById('toc')], [fbtn, filters]];
+  const show = panel => drops.forEach(([b, p]) => { p.hidden = p !== panel; b.setAttribute('aria-expanded', p === panel); });
+  drops.forEach(([b, p]) => b.addEventListener('click', () => show(p.hidden ? p : null)));
+  document.getElementById('topics').addEventListener('click', e => { if (e.target.closest('button')) show(null); });
+  document.addEventListener('pointerdown', e => { if (!e.target.closest('#drawer')) show(null); }, true);
+  document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; const d = drops.find(([, p]) => !p.hidden); if (d) { show(null); d[0].focus({preventScroll: true}); } });
+
+  const cards = () => [...document.querySelectorAll('#main .q')];
+  function currentIndex(){
+    const list = cards(); if (!list.length) return -1;
+    const line = bar.getBoundingClientRect().bottom + 24;
+    let idx = 0;
+    list.forEach((c, i) => { if (c.getBoundingClientRect().top <= line + 4) idx = i; });
+    return idx;
+  }
+  let raf = 0;
+  function update(){
+    raf = 0;
+    const list = cards();
+    const i = currentIndex();
+    pos.textContent = list.length ? `${i + 1} / ${list.length}` : '—';
+    document.getElementById('prev-q').disabled = i <= 0;
+    document.getElementById('next-q').disabled = i < 0 || i >= list.length - 1;
+  }
+  const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
+  function go(step){
+    const list = cards(); if (!list.length) return;
+    const before = list[0].getBoundingClientRect().top > bar.getBoundingClientRect().bottom + 28;
+    const i = before ? 0 : Math.min(list.length - 1, Math.max(0, currentIndex() + step));
+    list[i].scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  }
+  document.getElementById('prev-q').addEventListener('click', () => go(-1));
+  document.getElementById('next-q').addEventListener('click', () => go(1));
+  document.addEventListener('keydown', e => {
+    if (e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
+  });
+  window.addEventListener('scroll', schedule, {passive: true});
+  window.addEventListener('resize', schedule);
+  new MutationObserver(schedule).observe(document.getElementById('main'), {childList: true});
+  schedule();
+})();
+</script>
+</body></html>
